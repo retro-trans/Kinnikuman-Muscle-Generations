@@ -1,0 +1,32 @@
+{
+  "0x89a2298": {
+    "length": 6,
+    "sha1": "a613f86e62fb382fea8eb57c622c9c0122104221",
+    "en": "Test"
+  },
+  "0x89ac7b0": {
+    "length": 54,
+    "sha1": "e973bc7d8853a854f8c962e6e4ba91337b61a569",
+    "en": "Enter the Dream Tag Tournament with this team."
+  },
+  "0x89ad118": {
+    "length": 44,
+    "sha1": "267a748448adb4a7f88e8896a64ce713b47ec102",
+    "en": "You need 2 Kinkeshi for this battle."
+  },
+  "0x89ad2d8": {
+    "length": 44,
+    "sha1": "7cb7004fdb57f840f16f652fcbcd4dafb7e87078",
+    "en": "You need 3 Kinkeshi for this battle."
+  },
+  "0x89ad550": {
+    "length": 44,
+    "sha1": "7cb7004fdb57f840f16f652fcbcd4dafb7e87078",
+    "en": "You need 3 Kinkeshi for this battle."
+  },
+  "0x89ae5f8": {
+    "length": 28,
+    "sha1": "df812c92a28a44151239cd1dcc03148f742417b5",
+    "en": "Now Loading..."
+  }
+}

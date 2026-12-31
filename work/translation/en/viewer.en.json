@@ -1,0 +1,87 @@
+{
+  "0x89b4d04": {
+    "length": 31,
+    "sha1": "18bca9a187c552d1fb46ca3483a66b5aa5cef6e9",
+    "en": "Your Kinkeshi collection."
+  },
+  "0x89b4d24": {
+    "length": 39,
+    "sha1": "cdb4042f64c0536c7f5acb784dfc03e9f3d6506b",
+    "en": "The sealed Chojin sleep here."
+  },
+  "0x89b4d4c": {
+    "length": 31,
+    "sha1": "5e2d33c3ab194cc6446de40d14e0b91e58245655",
+    "en": "Press \u25cb for details."
+  },
+  "0x89b4d6c": {
+    "length": 35,
+    "sha1": "3a44a4b75757645cf818cb02534b41c448517b2e",
+    "en": "You don't own this Kinkeshi."
+  },
+  "0x89b4d90": {
+    "length": 19,
+    "sha1": "c089ee31853f352ce1c4002a19adcf31e748eed6",
+    "en": "Kinkeshi details."
+  },
+  "0x89b4da4": {
+    "length": 27,
+    "sha1": "41d8720fdf4f048074486de7284c179d1c739645",
+    "en": "Free a Chojin?"
+  },
+  "0x89b4dc0": {
+    "length": 31,
+    "sha1": "4ee91f81116f9c0ce64233daf7cebed7cf825b20",
+    "en": "Go forth to battle!"
+  },
+  "0x89b6ae8": {
+    "length": 7,
+    "sha1": "1816529efe187b0e6ba0110b84c121282820fe7f",
+    "en": "Rarity"
+  },
+  "0x89b6af0": {
+    "length": 7,
+    "sha1": "3ebc2056705d2920ba830c1d0aae5c34d1d6d66f",
+    "en": "Owned"
+  },
+  "0x89b6af8": {
+    "length": 11,
+    "sha1": "a9a8d7400db94b6b03a8bc94b9dc02f18e42eca7",
+    "en": "Kinkeshi"
+  },
+  "0x89b6b04": {
+    "length": 23,
+    "sha1": "cdc8be46c52a9018c6c058e113697ed31235e9f4",
+    "en": "Kinkeshi  %03d/%03d"
+  },
+  "0x89b6c20": {
+    "length": 11,
+    "sha1": "97a34a8cb10a2bff574f7978b0d56d77754cd5b0",
+    "en": "Rarity"
+  },
+  "0x89b6c2c": {
+    "length": 15,
+    "sha1": "cf5a9228c21d2a64abcbab45d11ce7429ffa164c",
+    "en": "Power"
+  },
+  "0x89b6c3c": {
+    "length": 11,
+    "sha1": "fe481d096d84b61fb7c81d8fe48c74c639e47b8c",
+    "en": "Origin"
+  },
+  "0x89b6c48": {
+    "length": 7,
+    "sha1": "f60a18934c75dbe48f4d3d8a8b2daca0b4b8a034",
+    "en": "Details"
+  },
+  "0x89b6c50": {
+    "length": 3,
+    "sha1": "8ed8820597be44bd5bfb096c924b62e59d5d3bbc",
+    "en": " "
+  },
+  "0x89b6b80": {
+    "length": 7,
+    "sha1": "870fab8084e784a72464e3dfbb27dda289783e97",
+    "en": "%02d"
+  }
+}

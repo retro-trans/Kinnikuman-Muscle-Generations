@@ -1,0 +1,676 @@
+{
+  "/PSP_GAME/USRDIR/all/FE200.bin": {
+    "source": "0494e05540a9229cbd3110f176135da0313a36ed0e8e41801bfbc268928b2afc",
+    "target": "b5be1563700cd2b0af0b46a1d5168a55f8d4625f35aa121cd3c83149b49deaff",
+    "members": {
+      "tt_01.gim": "99a983e9e2f434cf75d2dd23efe20b2ab4a33dd5f123d78ae9f6c38ba5a14e54",
+      "tt_02.gim": "c078033e3bb7601ebea2460ab6f72878a0b0a3b4e8cd37153e390961142938c3",
+      "tt_03.gim": "8bed023a46033b2f642a47f44912c57d64f466b0a53d2cc45bfb8b5f48a9405b",
+      "tt_04.gim": "4a173c5cd07a61f1d29a60cb5f6836d5a14582a40fdd0fd2b748d212063b79cc",
+      "tt_05.gim": "735eebcb28150eb5b838d3e39cc24043f9b819b5eefd100663b3928b5bdf7b81",
+      "tt_06.gim": "a62bfbbe6929edc41f2d3955e7e5e31425d72c773198fae12924aa4951e88c05",
+      "tt_07.gim": "4ed9496b5eeb156719d10d53a7ca8346b034fc627c061ba7bc25a3c4a8a47479",
+      "tt_08.gim": "1701a7bd56812f2130273974cdbc98aff1b0643b7cb13d7cb72a5d73c1f29ff1",
+      "tt_09.gim": "535859a0ddc38ea7512fb2ac6dd5c22395e6e1d096568b8f5a16db091e4640ef",
+      "tt_10.gim": "08a9698614d873bc3ad5e55f5f2b231dc1528fc1893798018c90a8e758853daa",
+      "tt_11.gim": "ddefeeeb564912438a041c0615d0fdb37c220e20568bc656d0b1084cd365b35a",
+      "tt_12.gim": "76e94fa468d462b08bfb33a8f7a4054c1948bc06a08d72cf5b94050de7bd244c",
+      "tt_13.gim": "b572674c8e1fbc824ce82e8268c7c284ea45fa86730b0030c52034d9419e84a4",
+      "tt_14.gim": "1a0ece6668b2536e9e85598ab93c1ef68d61c262446863ec6edbd54475dd72ce",
+      "tt_15.gim": "792651421864863ceae61acf2cb942cb93a9e3206dc6efe2c3ef3c0f233815f6"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/FE300.bin": {
+    "source": "7d31a4a54adb31ecf5bb19f01f89679e8298ff11ec7c12df2205382147b9bcd7",
+    "target": "2b23c667d0c43bd57e6d8bab9b9d1fc92f17a35097134ca20bc2f3b803d60dbd",
+    "members": {
+      "Bus_101.gim": "97019fa4419169e26d226b9c4dce30823a3b91dea5c04fc93113668b0acc1c83",
+      "Bus_102.gim": "da96817e750e93199cd4baf168d5b03066a8beb77afae97bce74e478aca617c3",
+      "Bus_103.gim": "cb1f89a6da4e5a47221d3973f4754196c1039eb406f72b2c7991082a277be60e",
+      "cm_701.gim": "a6122a1160c9c09de2f4d6fafb98f5ec0d8a9f88fdbeb7f82d1773454e636c61",
+      "Mm_018.gim": "a0aaeb4f91ceda61b4f63760245d38dad93364d0977fd6b0446f93916ba13667",
+      "Mm_217.gim": "fea2b10f2f820f7dc3fc3cabb2c8357af40ecc9d20740aa15d82f8208eaf5e46"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/FE400.bin": {
+    "source": "158cdc302b24f4c84f8f55d2d21d93963c69a54a6722d00ae74dcf6791a8c041",
+    "target": "2c9ea0fd3313330bff6b01ab5959db61854c7b6732f044f4ec11494b938e79be",
+    "members": {
+      "CS_001.gim": "8072e2430cc7542a6b01bfa584b396f8fe52acaa0f8f98de38741fcbd41ccdb4",
+      "TuBG_10.gim": "9e21283b85f6033a79d830c2745741d400fd60756a3ae6cf4448bb4c842d16a0",
+      "TuBG_11.gim": "2a1fe5be5812ee1056c9661657f69babe6db2654080aadbe1622932a3eae3baf",
+      "TuBG_12.gim": "c6a93127fff73638759a75a036ee719df41ac47077c24792a7ad405d2a0c572a",
+      "TuBG_13.gim": "2a388d8216ffe57caa8ad3fbdb5b15510816df08c9c812360e90082793bb7c71",
+      "TuBG_14.gim": "c0f894a85432c0b3d46262701c6b4aec9c1c35fe37cb82b809aa69ddb94c6fdd"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/FE500.bin": {
+    "source": "37a3516ec633fd5ddb7020e2317cfaa774337f85df9abf73700761881b1e2c94",
+    "target": "3671d2360d6f711484c6261516d0e1c9798faacc0cb747b085ca75874499c065",
+    "members": {
+      "Bt_004.gim": "143bfa58093bf65be8ff974b7b523c97c53cd19ec3ad59de12d302c75547b1e8"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/FE600.bin": {
+    "source": "3d33bb7a4bd2e506a0d62eb4604d2c3ce09fc05d1d202dc3057a7767f333d85a",
+    "target": "2cac6c58b9b505771c460d868b4a28bfa10c067f1e45dde2fc9e18b094456443",
+    "members": {
+      "Bskbg_08.gim": "6d7041830eb9f442b001523f53f555d4a968dba2cbcf7254735f7f50058d603d",
+      "Bskbg_09.gim": "796e800aec2235478bf50f0252ee6db587678412c4dbac1aede1ca7b2e4c2f9d",
+      "Bskbg_10.gim": "3e3d942b35b657257416719b76334c237d6c3e349161643539913b8025522fc8",
+      "Bskbg_13.gim": "e84a097b9fed38a7d598c6242b2f8f521d6e2b198694a21032e4b8dc31414e9a",
+      "Bskbg_14.gim": "72a0b633b96b0bc7c198b85b8ddce9386fa5a96c83d22c523806eec1cf1feba9",
+      "Bskbg_15.gim": "16b976bff5581dc90a573b320d6ea47c1351339a64eb9f7cfa9c482c81653664"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/FE620.bin": {
+    "source": "31f2a643c78e4507f8fb652ed30e71254e3aada6c9326cb71d88f5141c35be7e",
+    "target": "f438310ee13c7b526b05d6165306a56c8f7e94454cc703a6f2cb332b74796b34",
+    "members": {
+      "re_002.gim": "28efd407c8a239d561dfc83e832a2deb7f0603f31c2ac9a5bb2110a814da9af5",
+      "re_003.gim": "6d572ae56e68ee293eb6fe0b40bb0d003378e4af6772c70873e37375b81078f3",
+      "re_007.gim": "40142bd624eecef83b914501e3e0525372450865ceb8c6a8ef291e51a2a28196"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/FE631.bin": {
+    "source": "20cd8cb45a9c6f176cd2db1469e0b4baa261070f14f7ee25c76d265b5f8fab39",
+    "target": "bb3166a6411dea7003d4272abac1ec1edfa5085a396e6dc353c9046b0c5fc1ba",
+    "members": {
+      "re_001.gim": "857b31b851d42d0d833b92ef9b788a05ad583c1468ce58adb417fa1f40a74d03",
+      "re_005.gim": "fdb7b8bd7131b3a5a08e056c8b6c0ea0004a860fdcefeec50a8c1d6514d5ab6d",
+      "re_008.gim": "55d3a7cf18fc7e55bb5db34c9583e5609450ecb14b77b4834332a926347cb51a"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/FE650.bin": {
+    "source": "16ee8bc97a116930aa9cdd26ac804806c9dbeed033ed30ccc535ad312d40ea43",
+    "target": "8f81d3d393909ae2b52428874f1903e90455b653ce4e2a34ed290edec095cb13",
+    "members": {
+      "Sg_00.gim": "a7c194d8384dcfb31187e730311a7201f2c3f6852fb1be476d97f0e0084dee73",
+      "Vstbg_11.gim": "7824f3c7579c9b543cee441ed95ba8e07d43b377b99ff3466217da4bd5788643",
+      "Vstbg_12.gim": "d4bf69e8bb15300627f39ff9fdd1ca769357f7fc180368b1792ebfdfa692a031",
+      "Vstbg_13.gim": "cfd05b6b435a5f079006ac5d08575c22036a8ae9e7e107a21e195e1faf10b21b",
+      "Vstbg_14.gim": "0322c6675ba9f14ed1f2f4fa86f06b0b763dcfc1d184339ac65c530c226ae903",
+      "Vstbg_15.gim": "1aff98032dffe2a4c50da1785202d61dd31eb80fc80bdeee51a9694b6aa98e50"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/FE700.bin": {
+    "source": "293bd96035b3dacd124f3bc1ade99d7ad06bdf93ad1a27e02eb52e6aa9961adb",
+    "target": "7407605c56886de7db5787800b5f8b826dd5cb764cc98e65ee8f9044501a81ba",
+    "members": {
+      "re_002.gim": "28efd407c8a239d561dfc83e832a2deb7f0603f31c2ac9a5bb2110a814da9af5",
+      "re_006.gim": "ea471525c9b5e5a27855c68153a924931e4ddaa049254a6a6a92c1be427c8476"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/FE800.bin": {
+    "source": "8bf869304b44c6f102a340c5f7fc73bb6727cba68130040278d44d2d47099ada",
+    "target": "88830988f00632a78a706addb43872da6ebf37b3a0f7651d4b22176a8b33a67b",
+    "members": {
+      "K_vb_01.gim": "06593eb546c7abc330df998eb442155bb1c9db5574d8df8f03ef2fcd846e642e",
+      "K_vb_02.gim": "2cd093783c4f7b56ceaeb8584372b5e2edc2d6fd58fd0b9dd72e4b654376872b",
+      "K_vb_03.gim": "ff89e46dd0cbcdbe4ee0d8db92a7379519a2dfa905e0fb99e444212631ddfb4a",
+      "K_vb_04.gim": "f3de83cecf0398ebab55f4f8b316c01d7a1f4b6e680d0d1f3ae6a0003f815529",
+      "K_vb_05.gim": "3f013f095016e6933874a6eabb77cce01cbb039645c742fee135bfc483025f65",
+      "K_vb_06.gim": "3249988bd48313582aefcd156440d2a3ae11f7e0c2dbe2ab6d1797b5f1b49c85",
+      "K_vb_07.gim": "4b0bd7fabf3f24f1c8db9bc054cfe833bdad83a4cf61373769d09afb769274e5",
+      "K_vb_08.gim": "9c9ef4421a0119bae1f5471d18a3b1f4a4cfc0dc8485bcd6408a0eeaf277de83",
+      "K_vb_09.gim": "1ffe08f270d28e493a0f27d4b8484cc786379681c92699c61c04e07c8dd4dba0",
+      "K_vb_10.gim": "4e8a5461db9f2eaf53c82d0cc917f1d167501cc8ab4710090ce6d33a18a1b2f3"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/FE900.bin": {
+    "source": "e1b64541d19eb5b701fe559ab02deed879cbe565befc2d5f3f7cfb13116fd07c",
+    "target": "6f1da61d4ed6d5fa5f6bcf44f2c0b47fb4d48cd03e0c0733328a8a90dc61b656",
+    "members": {
+      "OpBg_10.gim": "8ef3fa5984fcf33c3806c396098463a78a90aa4aa4b44b02d35302f856e28c75",
+      "OpBg_11.gim": "cef5443ee71fc37615d0319106fb95215a7b9605df4ba733a65aaf8987bedc77",
+      "OpBg_12.gim": "eae80ab65e366876ca62278fe7f805f984abc5edc757cc98ad9691778efb4501",
+      "OpBg_13.gim": "e8a54dd9117a1edb5c7b3ba1b2358f372adac1a3c4c2fe2bc61261590cc19217",
+      "OpBg_14.gim": "19711a5263e6cf47c2b54efca78d9e0dec8d56d246841d5cdf46c3fe6c41c175",
+      "op_013.gim": "b55319adb533a3dbfb2369f8b8def77854ce5c0348c209d4a4c329a62ed7f436"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/FEA00.bin": {
+    "source": "e3b6ad047bcec0a59adb54fc1a67934fdeeba98c283e42efe9be1e13c50a7f1a",
+    "target": "f935bfbd8fd6b873f79af26ccbd22bfe24815a73e3287affa825452a7e5d9b0e",
+    "members": {
+      "T_Help01.gim": "4034c979d195670ef364eec4c70d76a2e4d78b7049a758d59b29c1b837e23284",
+      "T_Help02.gim": "5ce2fb42150d6c10a8e70543b3d73aebbf92992b1c8a5850b792a57195c363e0",
+      "T_Help03.gim": "28614a69df50551a99573d643abd564c6113ef3b02802115a9ac8bea65793031",
+      "T_Help04.gim": "c05e5b86cda80dda838232adbc390378f75975de19c21dd0372945f74884a532",
+      "T_Help05.gim": "ef495f7ffe3c15bf811197fe5291cb872da531d5fa02840f413e3a7fb7fc0d2d"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/GAME.bin.gz": {
+    "source": "6a660de2fef05e9bea6c8370cd4b10f7f363d716dbfe46a687f38621cce30428",
+    "target": "755c5c4db5f87bed5f9c033e3b053b90cc28e756e8153dc66ce28e9021e821ce",
+    "members": {
+      "cm_701.gim": "a6122a1160c9c09de2f4d6fafb98f5ec0d8a9f88fdbeb7f82d1773454e636c61",
+      "op_013.gim": "b55319adb533a3dbfb2369f8b8def77854ce5c0348c209d4a4c329a62ed7f436"
+    }
+  },
+  "/PSP_GAME/USRDIR/all/cmn.bin.gz": {
+    "source": "a9555c94c4973c41523ebef00efdcc909727bcd78dcef084abeb9858f2eeca5d",
+    "target": "2c3e55de152d504df3f56500de09c644d28e7e1be1ed312c21adbc6e95bc6d74",
+    "members": {
+      "Gi_All.gim": "829d2518c930f9a63b45579d7e1714b4039e7883cbfbe2be2c669f984bee9a41"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/effect/c_00.gim": {
+    "source": "adf2aabed531046a5d5cd24c0830b2c36667d994804d4ac180996966349386b5",
+    "target": "8116083019f93f70143165ade663c7d7fa7fa8994a31004bdf81c12da23f7c91",
+    "members": {
+      "c_00.gim": "8116083019f93f70143165ade663c7d7fa7fa8994a31004bdf81c12da23f7c91"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/effect/p_01.gim": {
+    "source": "e19d1c44ed081c168c0d55b2756d2065c6aefbf16e6317128e4a6967a64a9ced",
+    "target": "d49d7bcec744ab2f3e0af5ce95d3131a28585ec8dd497e9c958a5e16621f9860",
+    "members": {
+      "p_01.gim": "d49d7bcec744ab2f3e0af5ce95d3131a28585ec8dd497e9c958a5e16621f9860"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/effect/p_11.gim": {
+    "source": "5529ed6adc63d3ada2af6584ef863e7402d3f659df84a0363fcf367d1966f73a",
+    "target": "dfd1b345eee5d1512c7ef05660770ecb950d9870c4bfe7d41f8ec6fb028e61bd",
+    "members": {
+      "p_11.gim": "dfd1b345eee5d1512c7ef05660770ecb950d9870c4bfe7d41f8ec6fb028e61bd"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/effect/p_31.gim": {
+    "source": "30c45db4ec1f03e2420d45c0e4cd07b907be9b2453c492a666cc35faaa25c62a",
+    "target": "2d6fe797eed361f95a6a87e86337f70b13aafce06534a8ec9bc6d3f31c290c7b",
+    "members": {
+      "p_31.gim": "2d6fe797eed361f95a6a87e86337f70b13aafce06534a8ec9bc6d3f31c290c7b"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Bskbg_08.gim": {
+    "source": "ceae180e99629a24e1a474b28fdb3dd1e807470bc422985e55f620e1c5cfcff7",
+    "target": "6d7041830eb9f442b001523f53f555d4a968dba2cbcf7254735f7f50058d603d",
+    "members": {
+      "Bskbg_08.gim": "6d7041830eb9f442b001523f53f555d4a968dba2cbcf7254735f7f50058d603d"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Bskbg_09.gim": {
+    "source": "27d48b7b85b8d5112d451239f986c532cfd08c59f22ea21fcbf3bba687835041",
+    "target": "796e800aec2235478bf50f0252ee6db587678412c4dbac1aede1ca7b2e4c2f9d",
+    "members": {
+      "Bskbg_09.gim": "796e800aec2235478bf50f0252ee6db587678412c4dbac1aede1ca7b2e4c2f9d"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Bskbg_10.gim": {
+    "source": "9f3b8f4a14a7a9fdd6f1b71c51c9298af03d74eb79e2708aaab270fb573319a5",
+    "target": "3e3d942b35b657257416719b76334c237d6c3e349161643539913b8025522fc8",
+    "members": {
+      "Bskbg_10.gim": "3e3d942b35b657257416719b76334c237d6c3e349161643539913b8025522fc8"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Bskbg_13.gim": {
+    "source": "bfb325a9558bcea3da72c0fd5d75fdab2092e7d2a3a33c776e7affa1f1013f60",
+    "target": "e84a097b9fed38a7d598c6242b2f8f521d6e2b198694a21032e4b8dc31414e9a",
+    "members": {
+      "Bskbg_13.gim": "e84a097b9fed38a7d598c6242b2f8f521d6e2b198694a21032e4b8dc31414e9a"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Bskbg_14.gim": {
+    "source": "2b4472ff9f8c20f130310f3fe617b1dc341013cdb43a29273b1d87bdb177e885",
+    "target": "72a0b633b96b0bc7c198b85b8ddce9386fa5a96c83d22c523806eec1cf1feba9",
+    "members": {
+      "Bskbg_14.gim": "72a0b633b96b0bc7c198b85b8ddce9386fa5a96c83d22c523806eec1cf1feba9"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Bskbg_15.gim": {
+    "source": "27a3f1ace194c6a3a7d63bce65424a8891842ff25a8a32b6015269e16dbf5c9a",
+    "target": "16b976bff5581dc90a573b320d6ea47c1351339a64eb9f7cfa9c482c81653664",
+    "members": {
+      "Bskbg_15.gim": "16b976bff5581dc90a573b320d6ea47c1351339a64eb9f7cfa9c482c81653664"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Bt_004.gim": {
+    "source": "a4841677cfe20f73a7b8de4855c5f9a16feef4cf67743719ad2ab22cee315879",
+    "target": "143bfa58093bf65be8ff974b7b523c97c53cd19ec3ad59de12d302c75547b1e8",
+    "members": {
+      "Bt_004.gim": "143bfa58093bf65be8ff974b7b523c97c53cd19ec3ad59de12d302c75547b1e8"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Bus_101.gim": {
+    "source": "25d123b896e3d7b85f6e18ead0185c29f5292c6cee1cacb9db63766e4590c06e",
+    "target": "97019fa4419169e26d226b9c4dce30823a3b91dea5c04fc93113668b0acc1c83",
+    "members": {
+      "Bus_101.gim": "97019fa4419169e26d226b9c4dce30823a3b91dea5c04fc93113668b0acc1c83"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Bus_102.gim": {
+    "source": "3b73322aa4221dd89c910eac8b5ecfae3272ccad1b1dc76fe4c4a44280163206",
+    "target": "da96817e750e93199cd4baf168d5b03066a8beb77afae97bce74e478aca617c3",
+    "members": {
+      "Bus_102.gim": "da96817e750e93199cd4baf168d5b03066a8beb77afae97bce74e478aca617c3"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Bus_103.gim": {
+    "source": "f877ce2e86e51fff466916cd1574ef53b8d58ddc51a131186618873f1b278f2b",
+    "target": "cb1f89a6da4e5a47221d3973f4754196c1039eb406f72b2c7991082a277be60e",
+    "members": {
+      "Bus_103.gim": "cb1f89a6da4e5a47221d3973f4754196c1039eb406f72b2c7991082a277be60e"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/CS_001.gim": {
+    "source": "3f41366a99f4d282cc8b083a52c456095c9e9c3508a4bbb92bc2515845b1db00",
+    "target": "8072e2430cc7542a6b01bfa584b396f8fe52acaa0f8f98de38741fcbd41ccdb4",
+    "members": {
+      "CS_001.gim": "8072e2430cc7542a6b01bfa584b396f8fe52acaa0f8f98de38741fcbd41ccdb4"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/K_vb_01.gim": {
+    "source": "d00d656e7f77c7a4fc9b4fd91925c7f5dd5982135b45ce58e7140ec7d866e0fa",
+    "target": "06593eb546c7abc330df998eb442155bb1c9db5574d8df8f03ef2fcd846e642e",
+    "members": {
+      "K_vb_01.gim": "06593eb546c7abc330df998eb442155bb1c9db5574d8df8f03ef2fcd846e642e"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/K_vb_02.gim": {
+    "source": "457304a7448554681d65533b788f914e4976a7b2bfbb2648cf831d76e55b712f",
+    "target": "2cd093783c4f7b56ceaeb8584372b5e2edc2d6fd58fd0b9dd72e4b654376872b",
+    "members": {
+      "K_vb_02.gim": "2cd093783c4f7b56ceaeb8584372b5e2edc2d6fd58fd0b9dd72e4b654376872b"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/K_vb_03.gim": {
+    "source": "5f8353857b65a4979a9cc399406988ad5772acf820289c37f971d6f3dcf249c9",
+    "target": "ff89e46dd0cbcdbe4ee0d8db92a7379519a2dfa905e0fb99e444212631ddfb4a",
+    "members": {
+      "K_vb_03.gim": "ff89e46dd0cbcdbe4ee0d8db92a7379519a2dfa905e0fb99e444212631ddfb4a"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/K_vb_04.gim": {
+    "source": "6a204edae1d3577a0d701e6c7144543071e6795490ed3a37b42780c45c9c7565",
+    "target": "f3de83cecf0398ebab55f4f8b316c01d7a1f4b6e680d0d1f3ae6a0003f815529",
+    "members": {
+      "K_vb_04.gim": "f3de83cecf0398ebab55f4f8b316c01d7a1f4b6e680d0d1f3ae6a0003f815529"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/K_vb_05.gim": {
+    "source": "0d69451400229e155d566b555222f8f0589cb307072a945fa1d17a6bfd17a5c3",
+    "target": "3f013f095016e6933874a6eabb77cce01cbb039645c742fee135bfc483025f65",
+    "members": {
+      "K_vb_05.gim": "3f013f095016e6933874a6eabb77cce01cbb039645c742fee135bfc483025f65"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/K_vb_06.gim": {
+    "source": "bc4cfaa0722a832d4283f50fa2299b7d0c5b48cce8370f4ff20ae3cbc116e89a",
+    "target": "3249988bd48313582aefcd156440d2a3ae11f7e0c2dbe2ab6d1797b5f1b49c85",
+    "members": {
+      "K_vb_06.gim": "3249988bd48313582aefcd156440d2a3ae11f7e0c2dbe2ab6d1797b5f1b49c85"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/K_vb_07.gim": {
+    "source": "be5be42079fa6cd53c8a1112a4f1c489cb9f1aa92e71a672bb1906e07c5e2e0d",
+    "target": "4b0bd7fabf3f24f1c8db9bc054cfe833bdad83a4cf61373769d09afb769274e5",
+    "members": {
+      "K_vb_07.gim": "4b0bd7fabf3f24f1c8db9bc054cfe833bdad83a4cf61373769d09afb769274e5"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/K_vb_08.gim": {
+    "source": "edf3f885c0cdece81474c568e98254069add61f2e48f3feca4e8be1fb9c79c66",
+    "target": "9c9ef4421a0119bae1f5471d18a3b1f4a4cfc0dc8485bcd6408a0eeaf277de83",
+    "members": {
+      "K_vb_08.gim": "9c9ef4421a0119bae1f5471d18a3b1f4a4cfc0dc8485bcd6408a0eeaf277de83"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/K_vb_09.gim": {
+    "source": "847778d7717e0c17d85be0ae51652c038037ed31d9b3ab3549e62b306388777f",
+    "target": "1ffe08f270d28e493a0f27d4b8484cc786379681c92699c61c04e07c8dd4dba0",
+    "members": {
+      "K_vb_09.gim": "1ffe08f270d28e493a0f27d4b8484cc786379681c92699c61c04e07c8dd4dba0"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/K_vb_10.gim": {
+    "source": "f1bf542512e674bf31e1b490ea57a54d5fc356a11c91f24a45effde0e58371b3",
+    "target": "4e8a5461db9f2eaf53c82d0cc917f1d167501cc8ab4710090ce6d33a18a1b2f3",
+    "members": {
+      "K_vb_10.gim": "4e8a5461db9f2eaf53c82d0cc917f1d167501cc8ab4710090ce6d33a18a1b2f3"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Mm_018.gim": {
+    "source": "f81b951a60806de2aaf8f60ba6ad8a3dcd1ce81371449b8efc5b1e0d6d638576",
+    "target": "a0aaeb4f91ceda61b4f63760245d38dad93364d0977fd6b0446f93916ba13667",
+    "members": {
+      "Mm_018.gim": "a0aaeb4f91ceda61b4f63760245d38dad93364d0977fd6b0446f93916ba13667"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Mm_217.gim": {
+    "source": "80478db16a9b030e0937dd89f5dea6008de819e7121c19c23bf67ff1b6e8623d",
+    "target": "fea2b10f2f820f7dc3fc3cabb2c8357af40ecc9d20740aa15d82f8208eaf5e46",
+    "members": {
+      "Mm_217.gim": "fea2b10f2f820f7dc3fc3cabb2c8357af40ecc9d20740aa15d82f8208eaf5e46"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/OpBg_10.gim": {
+    "source": "6e26c40ef4cf4a891845287a6e2a06d0abf9c03d10acc895d496aaf0f5c3bdb9",
+    "target": "8ef3fa5984fcf33c3806c396098463a78a90aa4aa4b44b02d35302f856e28c75",
+    "members": {
+      "OpBg_10.gim": "8ef3fa5984fcf33c3806c396098463a78a90aa4aa4b44b02d35302f856e28c75"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/OpBg_11.gim": {
+    "source": "67ab00416abbbff4d16672a7946d036632892c32eee27c04bae4eed340b162f6",
+    "target": "cef5443ee71fc37615d0319106fb95215a7b9605df4ba733a65aaf8987bedc77",
+    "members": {
+      "OpBg_11.gim": "cef5443ee71fc37615d0319106fb95215a7b9605df4ba733a65aaf8987bedc77"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/OpBg_12.gim": {
+    "source": "cb6ae7dd9421faca28bf78d43e2dd1fbc94981d52237b20a77799383c0f5b0ee",
+    "target": "eae80ab65e366876ca62278fe7f805f984abc5edc757cc98ad9691778efb4501",
+    "members": {
+      "OpBg_12.gim": "eae80ab65e366876ca62278fe7f805f984abc5edc757cc98ad9691778efb4501"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/OpBg_13.gim": {
+    "source": "fdc587144aba3bb72279c17c04fc3539fc6d07337a6b185a60758cf63df5bd34",
+    "target": "e8a54dd9117a1edb5c7b3ba1b2358f372adac1a3c4c2fe2bc61261590cc19217",
+    "members": {
+      "OpBg_13.gim": "e8a54dd9117a1edb5c7b3ba1b2358f372adac1a3c4c2fe2bc61261590cc19217"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/OpBg_14.gim": {
+    "source": "19711a5263e6cf47c2b54efca78d9e0dec8d56d246841d5cdf46c3fe6c41c175",
+    "target": "19711a5263e6cf47c2b54efca78d9e0dec8d56d246841d5cdf46c3fe6c41c175",
+    "members": {
+      "OpBg_14.gim": "19711a5263e6cf47c2b54efca78d9e0dec8d56d246841d5cdf46c3fe6c41c175"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Sg_00.gim": {
+    "source": "fe6fed489d818d0bbc852d2d455640824933fdc45b1d46b658f354c2311496db",
+    "target": "a7c194d8384dcfb31187e730311a7201f2c3f6852fb1be476d97f0e0084dee73",
+    "members": {
+      "Sg_00.gim": "a7c194d8384dcfb31187e730311a7201f2c3f6852fb1be476d97f0e0084dee73"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/T_Help01.gim": {
+    "source": "87675443f6ba5a104e1fcb4e5a2e24d32d8076256d5a1e511b7708515a216437",
+    "target": "4034c979d195670ef364eec4c70d76a2e4d78b7049a758d59b29c1b837e23284",
+    "members": {
+      "T_Help01.gim": "4034c979d195670ef364eec4c70d76a2e4d78b7049a758d59b29c1b837e23284"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/T_Help02.gim": {
+    "source": "e702c2436343e29c82e68a1ac38a3b5e32f37d4ebe06f3fdc3530126166bfbba",
+    "target": "5ce2fb42150d6c10a8e70543b3d73aebbf92992b1c8a5850b792a57195c363e0",
+    "members": {
+      "T_Help02.gim": "5ce2fb42150d6c10a8e70543b3d73aebbf92992b1c8a5850b792a57195c363e0"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/T_Help03.gim": {
+    "source": "6895863e56069a61c9f24ed6899604c9ab7b2d4495c8e462d21c70eb59a77a19",
+    "target": "28614a69df50551a99573d643abd564c6113ef3b02802115a9ac8bea65793031",
+    "members": {
+      "T_Help03.gim": "28614a69df50551a99573d643abd564c6113ef3b02802115a9ac8bea65793031"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/T_Help04.gim": {
+    "source": "ed6d0a1c93b02ef04808adfc8d3a454fc28f45cdccabd884e631c6ffc5fa1107",
+    "target": "c05e5b86cda80dda838232adbc390378f75975de19c21dd0372945f74884a532",
+    "members": {
+      "T_Help04.gim": "c05e5b86cda80dda838232adbc390378f75975de19c21dd0372945f74884a532"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/T_Help05.gim": {
+    "source": "3c1939607bbf84f0e047c60a97254d4e2b48550c1248112f1caa49f0b991f237",
+    "target": "ef495f7ffe3c15bf811197fe5291cb872da531d5fa02840f413e3a7fb7fc0d2d",
+    "members": {
+      "T_Help05.gim": "ef495f7ffe3c15bf811197fe5291cb872da531d5fa02840f413e3a7fb7fc0d2d"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/TuBG_10.gim": {
+    "source": "2565aa4dae1411871be1c0b06a0fea4f31ea4d7a1e9e486599caad3fece73068",
+    "target": "9e21283b85f6033a79d830c2745741d400fd60756a3ae6cf4448bb4c842d16a0",
+    "members": {
+      "TuBG_10.gim": "9e21283b85f6033a79d830c2745741d400fd60756a3ae6cf4448bb4c842d16a0"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/TuBG_11.gim": {
+    "source": "f027d02df58107a69d3bcafe17a8027705c009842999906d5b527e0e2eaf330a",
+    "target": "2a1fe5be5812ee1056c9661657f69babe6db2654080aadbe1622932a3eae3baf",
+    "members": {
+      "TuBG_11.gim": "2a1fe5be5812ee1056c9661657f69babe6db2654080aadbe1622932a3eae3baf"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/TuBG_12.gim": {
+    "source": "d46daad8c6f4a84c09054cf3fe9d7cb00f803cbd836d1ab11815b05a9e4258ce",
+    "target": "c6a93127fff73638759a75a036ee719df41ac47077c24792a7ad405d2a0c572a",
+    "members": {
+      "TuBG_12.gim": "c6a93127fff73638759a75a036ee719df41ac47077c24792a7ad405d2a0c572a"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/TuBG_13.gim": {
+    "source": "ac464811c24d9f54bed8e188d15143ae9d9c046d3084371099881664227d35ab",
+    "target": "2a388d8216ffe57caa8ad3fbdb5b15510816df08c9c812360e90082793bb7c71",
+    "members": {
+      "TuBG_13.gim": "2a388d8216ffe57caa8ad3fbdb5b15510816df08c9c812360e90082793bb7c71"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/TuBG_14.gim": {
+    "source": "ce4e984a0046b1f15f80f57bf58a0deac944b424302408cee8b5f07cac1f7a79",
+    "target": "c0f894a85432c0b3d46262701c6b4aec9c1c35fe37cb82b809aa69ddb94c6fdd",
+    "members": {
+      "TuBG_14.gim": "c0f894a85432c0b3d46262701c6b4aec9c1c35fe37cb82b809aa69ddb94c6fdd"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Vstbg_11.gim": {
+    "source": "3ebe62424aaa0c300dcfbfd8e803fd1b0a949c34b316c293c5357d6775578877",
+    "target": "7824f3c7579c9b543cee441ed95ba8e07d43b377b99ff3466217da4bd5788643",
+    "members": {
+      "Vstbg_11.gim": "7824f3c7579c9b543cee441ed95ba8e07d43b377b99ff3466217da4bd5788643"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Vstbg_12.gim": {
+    "source": "26c6f7780536e7c56f8f611e0b95f335c597310d1df1be1533b33a20eb30c337",
+    "target": "d4bf69e8bb15300627f39ff9fdd1ca769357f7fc180368b1792ebfdfa692a031",
+    "members": {
+      "Vstbg_12.gim": "d4bf69e8bb15300627f39ff9fdd1ca769357f7fc180368b1792ebfdfa692a031"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Vstbg_13.gim": {
+    "source": "9d7245d95b33cc7123cce7dfce5575620532d685a7df8ea909bf3cf8f168290c",
+    "target": "cfd05b6b435a5f079006ac5d08575c22036a8ae9e7e107a21e195e1faf10b21b",
+    "members": {
+      "Vstbg_13.gim": "cfd05b6b435a5f079006ac5d08575c22036a8ae9e7e107a21e195e1faf10b21b"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Vstbg_14.gim": {
+    "source": "8893ccdfdfecd9a306d03d18a61a0deac47e6bd5de2066cf732d8e6e735fc61f",
+    "target": "0322c6675ba9f14ed1f2f4fa86f06b0b763dcfc1d184339ac65c530c226ae903",
+    "members": {
+      "Vstbg_14.gim": "0322c6675ba9f14ed1f2f4fa86f06b0b763dcfc1d184339ac65c530c226ae903"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/Vstbg_15.gim": {
+    "source": "afcb3bf72442fa814c72468dbe6547c1ae5bea06ab3cdd69237cdb25202c22de",
+    "target": "1aff98032dffe2a4c50da1785202d61dd31eb80fc80bdeee51a9694b6aa98e50",
+    "members": {
+      "Vstbg_15.gim": "1aff98032dffe2a4c50da1785202d61dd31eb80fc80bdeee51a9694b6aa98e50"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/cm_701.gim": {
+    "source": "31f6e81225d0fdc00ca163dc3eb80aaeeea9c7bd2919e065fb2cdf31b0046c90",
+    "target": "a6122a1160c9c09de2f4d6fafb98f5ec0d8a9f88fdbeb7f82d1773454e636c61",
+    "members": {
+      "cm_701.gim": "a6122a1160c9c09de2f4d6fafb98f5ec0d8a9f88fdbeb7f82d1773454e636c61"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/op_013.gim": {
+    "source": "7be04ae0887a20c1e079e8e596ba30766af7223601d27c0be753d23f55722abf",
+    "target": "b55319adb533a3dbfb2369f8b8def77854ce5c0348c209d4a4c329a62ed7f436",
+    "members": {
+      "op_013.gim": "b55319adb533a3dbfb2369f8b8def77854ce5c0348c209d4a4c329a62ed7f436"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/re_001.gim": {
+    "source": "76a4ea97bdea6914553361bf88989d757b8db80856075bd0b96ede661feefe45",
+    "target": "857b31b851d42d0d833b92ef9b788a05ad583c1468ce58adb417fa1f40a74d03",
+    "members": {
+      "re_001.gim": "857b31b851d42d0d833b92ef9b788a05ad583c1468ce58adb417fa1f40a74d03"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/re_002.gim": {
+    "source": "226ddc116e9438b332c677ade391463f8663e19498c66a05a587a2fd4f963dca",
+    "target": "28efd407c8a239d561dfc83e832a2deb7f0603f31c2ac9a5bb2110a814da9af5",
+    "members": {
+      "re_002.gim": "28efd407c8a239d561dfc83e832a2deb7f0603f31c2ac9a5bb2110a814da9af5"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/re_003.gim": {
+    "source": "f41683c818a5e33075bb53d1188e4543d3e3c5f78cb74d36f225d0b9b6fec08a",
+    "target": "6d572ae56e68ee293eb6fe0b40bb0d003378e4af6772c70873e37375b81078f3",
+    "members": {
+      "re_003.gim": "6d572ae56e68ee293eb6fe0b40bb0d003378e4af6772c70873e37375b81078f3"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/re_005.gim": {
+    "source": "d4a9ed0bc3d52505e8af294bed6536abefad672b7cec62192689a1ab54ad4e69",
+    "target": "fdb7b8bd7131b3a5a08e056c8b6c0ea0004a860fdcefeec50a8c1d6514d5ab6d",
+    "members": {
+      "re_005.gim": "fdb7b8bd7131b3a5a08e056c8b6c0ea0004a860fdcefeec50a8c1d6514d5ab6d"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/re_006.gim": {
+    "source": "a76423405c96b445691a5aeea6f00deb89f09b2ee96e371c519fa148e19db23e",
+    "target": "ea471525c9b5e5a27855c68153a924931e4ddaa049254a6a6a92c1be427c8476",
+    "members": {
+      "re_006.gim": "ea471525c9b5e5a27855c68153a924931e4ddaa049254a6a6a92c1be427c8476"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/re_007.gim": {
+    "source": "32987491d1f5e5cdf6c868fae437a5d5c4a74e32319a1f7be3593e0e6b6082a1",
+    "target": "40142bd624eecef83b914501e3e0525372450865ceb8c6a8ef291e51a2a28196",
+    "members": {
+      "re_007.gim": "40142bd624eecef83b914501e3e0525372450865ceb8c6a8ef291e51a2a28196"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/re_008.gim": {
+    "source": "c17e7f6b79b4e800fdcf9a90dcddab8ab0da948e83efc8674a729c7441d6923d",
+    "target": "55d3a7cf18fc7e55bb5db34c9583e5609450ecb14b77b4834332a926347cb51a",
+    "members": {
+      "re_008.gim": "55d3a7cf18fc7e55bb5db34c9583e5609450ecb14b77b4834332a926347cb51a"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_01.gim": {
+    "source": "7f657bf4e45160cef7ba64c779a3293a033313e6a3b24c5d0cda38a3a4d2c087",
+    "target": "99a983e9e2f434cf75d2dd23efe20b2ab4a33dd5f123d78ae9f6c38ba5a14e54",
+    "members": {
+      "tt_01.gim": "99a983e9e2f434cf75d2dd23efe20b2ab4a33dd5f123d78ae9f6c38ba5a14e54"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_02.gim": {
+    "source": "eb03de510d919c6c913d7ae375cb367ce4aae4f2c2dc8494a2268ce049f7d270",
+    "target": "c078033e3bb7601ebea2460ab6f72878a0b0a3b4e8cd37153e390961142938c3",
+    "members": {
+      "tt_02.gim": "c078033e3bb7601ebea2460ab6f72878a0b0a3b4e8cd37153e390961142938c3"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_03.gim": {
+    "source": "e25eba5cdddee01217a4e6a464a4087af223af7e9fbb05ebed17e068aabc99aa",
+    "target": "8bed023a46033b2f642a47f44912c57d64f466b0a53d2cc45bfb8b5f48a9405b",
+    "members": {
+      "tt_03.gim": "8bed023a46033b2f642a47f44912c57d64f466b0a53d2cc45bfb8b5f48a9405b"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_04.gim": {
+    "source": "c0d9114302c34f1c39cea7c0aa5b59967c999fb40f534f5440eb4f3379decf67",
+    "target": "4a173c5cd07a61f1d29a60cb5f6836d5a14582a40fdd0fd2b748d212063b79cc",
+    "members": {
+      "tt_04.gim": "4a173c5cd07a61f1d29a60cb5f6836d5a14582a40fdd0fd2b748d212063b79cc"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_05.gim": {
+    "source": "e952be29239f62536f69c96588a8168e10a1a4b538891f3af9e3738416d6a2b5",
+    "target": "735eebcb28150eb5b838d3e39cc24043f9b819b5eefd100663b3928b5bdf7b81",
+    "members": {
+      "tt_05.gim": "735eebcb28150eb5b838d3e39cc24043f9b819b5eefd100663b3928b5bdf7b81"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_06.gim": {
+    "source": "71ab139b735d11645880c329306ceb8e77b737a0f12960e1facc0794f7bfa82b",
+    "target": "a62bfbbe6929edc41f2d3955e7e5e31425d72c773198fae12924aa4951e88c05",
+    "members": {
+      "tt_06.gim": "a62bfbbe6929edc41f2d3955e7e5e31425d72c773198fae12924aa4951e88c05"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_07.gim": {
+    "source": "6c5b929b768fc448e8fedd0ff8fd1d348cc6de79610af9cb42f7a6aec65f7bee",
+    "target": "4ed9496b5eeb156719d10d53a7ca8346b034fc627c061ba7bc25a3c4a8a47479",
+    "members": {
+      "tt_07.gim": "4ed9496b5eeb156719d10d53a7ca8346b034fc627c061ba7bc25a3c4a8a47479"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_08.gim": {
+    "source": "e4e6fce51cc52cdbf236ff65a76a965c7ade30799a091b425b940722d39d7c24",
+    "target": "1701a7bd56812f2130273974cdbc98aff1b0643b7cb13d7cb72a5d73c1f29ff1",
+    "members": {
+      "tt_08.gim": "1701a7bd56812f2130273974cdbc98aff1b0643b7cb13d7cb72a5d73c1f29ff1"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_09.gim": {
+    "source": "fee0d0d736ed9bd8793f1c0565c196164b5a922c37cc46a731ba91e77221eb8f",
+    "target": "535859a0ddc38ea7512fb2ac6dd5c22395e6e1d096568b8f5a16db091e4640ef",
+    "members": {
+      "tt_09.gim": "535859a0ddc38ea7512fb2ac6dd5c22395e6e1d096568b8f5a16db091e4640ef"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_10.gim": {
+    "source": "bfa35b95541a3e6d8b3af7158beec1895139502edf39f715773d0b59f46e30b0",
+    "target": "08a9698614d873bc3ad5e55f5f2b231dc1528fc1893798018c90a8e758853daa",
+    "members": {
+      "tt_10.gim": "08a9698614d873bc3ad5e55f5f2b231dc1528fc1893798018c90a8e758853daa"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_11.gim": {
+    "source": "c54f4755f3812857102b311351b1084d30958c11184abcea484d5636bddb359a",
+    "target": "ddefeeeb564912438a041c0615d0fdb37c220e20568bc656d0b1084cd365b35a",
+    "members": {
+      "tt_11.gim": "ddefeeeb564912438a041c0615d0fdb37c220e20568bc656d0b1084cd365b35a"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_12.gim": {
+    "source": "ae4f8bb491a8e9ae43cba91d55abd16f7e5667f73afdf2c46c60a8ad22e30abe",
+    "target": "76e94fa468d462b08bfb33a8f7a4054c1948bc06a08d72cf5b94050de7bd244c",
+    "members": {
+      "tt_12.gim": "76e94fa468d462b08bfb33a8f7a4054c1948bc06a08d72cf5b94050de7bd244c"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_13.gim": {
+    "source": "f79bef4c280df0eb378998b5f08d44d28006e6fae3c9ca8113a678a02c32d485",
+    "target": "b572674c8e1fbc824ce82e8268c7c284ea45fa86730b0030c52034d9419e84a4",
+    "members": {
+      "tt_13.gim": "b572674c8e1fbc824ce82e8268c7c284ea45fa86730b0030c52034d9419e84a4"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_14.gim": {
+    "source": "133fa471137be5d9d45874d1e1e5e8340627e6468198a3968250198c5fe1a2a8",
+    "target": "1a0ece6668b2536e9e85598ab93c1ef68d61c262446863ec6edbd54475dd72ce",
+    "members": {
+      "tt_14.gim": "1a0ece6668b2536e9e85598ab93c1ef68d61c262446863ec6edbd54475dd72ce"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/fe/texture/tt_15.gim": {
+    "source": "2e6c5983c27e591e482e3190248fb84ecb56a2cb8f83c7f38562f315ce445d94",
+    "target": "792651421864863ceae61acf2cb942cb93a9e3206dc6efe2c3ef3c0f233815f6",
+    "members": {
+      "tt_15.gim": "792651421864863ceae61acf2cb942cb93a9e3206dc6efe2c3ef3c0f233815f6"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/info/CS_001.gim": {
+    "source": "3f41366a99f4d282cc8b083a52c456095c9e9c3508a4bbb92bc2515845b1db00",
+    "target": "8072e2430cc7542a6b01bfa584b396f8fe52acaa0f8f98de38741fcbd41ccdb4",
+    "members": {
+      "CS_001.gim": "8072e2430cc7542a6b01bfa584b396f8fe52acaa0f8f98de38741fcbd41ccdb4"
+    }
+  },
+  "/PSP_GAME/USRDIR/assets/info/Gi_All.gim": {
+    "source": "e16191f86e47ad70f026c71ee41f1d7ae48e15b1e6ee7d590c0e98fbb261fe9d",
+    "target": "829d2518c930f9a63b45579d7e1714b4039e7883cbfbe2be2c669f984bee9a41",
+    "members": {
+      "Gi_All.gim": "829d2518c930f9a63b45579d7e1714b4039e7883cbfbe2be2c669f984bee9a41"
+    }
+  }
+}

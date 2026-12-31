@@ -1,0 +1,17 @@
+work/source/
+work/emulator/
+work/output/
+work/ui/
+work/translation/**
+!work/translation/en/
+!work/translation/en/*.en.json
+__pycache__/
+incoming/
+
+work/playtests/
+*.iso
+*.xdelta
+*.zip
+*.ppst
+.env
+docs/social-preview.png

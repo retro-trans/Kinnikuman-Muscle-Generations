@@ -1,0 +1,658 @@
+{
+  "0x89acbec": {
+    "length": 7,
+    "sha1": "641d38d2800ab1e0f5456db2fe729a281bd2f607",
+    "en": "Save"
+  },
+  "0x89acbf4": {
+    "length": 15,
+    "sha1": "044f23a3f241ff1fcbac3766a9b3fd78d919e941",
+    "en": "Autosave"
+  },
+  "0x89acc04": {
+    "length": 7,
+    "sha1": "b77cbfda1a4fc01d826010d1cf202d539af65461",
+    "en": "Load"
+  },
+  "0x89acc0c": {
+    "length": 11,
+    "sha1": "c0b915d3bab65e85b1b2951dabeb301372802ec2",
+    "en": "Delete Data"
+  },
+  "0x89acc18": {
+    "length": 11,
+    "sha1": "3246776369d40c52fc4717adff3dcca0cab8c924",
+    "en": "Controls"
+  },
+  "0x89acc24": {
+    "length": 11,
+    "sha1": "9942ec57039380d4324f827c10f0265a5f2db52e",
+    "en": "Profiles"
+  },
+  "0x89acc30": {
+    "length": 19,
+    "sha1": "9f742ae715e10f31442d0a4300ed7e5d6d2595f4",
+    "en": "Credits"
+  },
+  "0x89acc44": {
+    "length": 7,
+    "sha1": "4bd1c725ca766a17866241d31eca4a32687f4a1e",
+    "en": "On"
+  },
+  "0x89acc4c": {
+    "length": 7,
+    "sha1": "443146b3007b86e3550e36a8fccf6a716def40b9",
+    "en": "Off"
+  },
+  "0x89acc54": {
+    "length": 11,
+    "sha1": "5446aef7f3d7f7c545ff63115a4297feaa63462b",
+    "en": "Type 1"
+  },
+  "0x89acc60": {
+    "length": 11,
+    "sha1": "944823f9989aafb520a50ee8140e648bd9cf0236",
+    "en": "Type 2"
+  },
+  "0x89acc6c": {
+    "length": 11,
+    "sha1": "7a762d038cbb3b074a9c3bf43e3189d9a94a461d",
+    "en": "Type 3"
+  },
+  "0x89acc78": {
+    "length": 11,
+    "sha1": "add15880c393e77a9bc2c512b0cf41c010bc198e",
+    "en": "Type 4"
+  },
+  "0x89acc84": {
+    "length": 11,
+    "sha1": "98371a90f75569773f9f1316e64ee6fb6d1483d5",
+    "en": "Type 5"
+  },
+  "0x89acc90": {
+    "length": 11,
+    "sha1": "cd9206a599d46435bbd70623cfa07466368cbb9b",
+    "en": "Type 6"
+  },
+  "0x89acc9c": {
+    "length": 11,
+    "sha1": "1f43c0745700917fcd0216e44ee9183d5b9d5de2",
+    "en": "Type 7"
+  },
+  "0x89acca8": {
+    "length": 11,
+    "sha1": "5f344b0a3588f76f67b5465659c9327e776121bb",
+    "en": "Type 8"
+  },
+  "0x89accb4": {
+    "length": 7,
+    "sha1": "cc3b1a5a94f8a7de62d710fcdb6d5817a14dd8fd",
+    "en": "Strike"
+  },
+  "0x89accbc": {
+    "length": 7,
+    "sha1": "c4cfae250b82adfdcf1fe45db151f3c6c7ba390d",
+    "en": "Grab"
+  },
+  "0x89accc4": {
+    "length": 7,
+    "sha1": "7d4a3d6638404984673b0881736f58f0fb45a03b",
+    "en": "Guard"
+  },
+  "0x89acccc": {
+    "length": 11,
+    "sha1": "50e037731925e920f55cd5f05656cb8a7a798504",
+    "en": "Jump"
+  },
+  "0x89accd8": {
+    "length": 7,
+    "sha1": "5044f477f0eaaaf7226f4ddaddf899c67ca1b1d8",
+    "en": "Skill"
+  },
+  "0x89acce0": {
+    "length": 7,
+    "sha1": "a4ca0cc9ae1ba22b4e28a460aaf578bba39d0e05",
+    "en": "Special"
+  },
+  "0x89acce8": {
+    "length": 11,
+    "sha1": "e812a4fc77e469063f6dd53297d50d618bb7271e",
+    "en": "Step"
+  },
+  "0x89accf4": {
+    "length": 7,
+    "sha1": "b054fe2a8150d9c858b951cbce5d9a058acd3092",
+    "en": "Tag"
+  },
+  "0x89accfc": {
+    "length": 7,
+    "sha1": "66ef4c458d05927a92a95733f6b5f5df65a27075",
+    "en": "Move"
+  },
+  "0x89c0854": {
+    "length": 11,
+    "sha1": "7e4fdc59dec6eb52d3da941cce65f5ae29d5e9dd",
+    "en": "Wireless"
+  },
+  "0x89c0860": {
+    "length": 7,
+    "sha1": "8e332c5ed8cbd9cf1ce8bedea00a5dc442f3a2d5",
+    "en": "Mode"
+  },
+  "0x89c0868": {
+    "length": 11,
+    "sha1": "8e3df4b8e0e54282ba6863c9e3af70d929a5ea3f",
+    "en": "Victory"
+  },
+  "0x89c0874": {
+    "length": 7,
+    "sha1": "b6ed3a9ba6adc2bc9065a2d6b236ffa6b3664379",
+    "en": "Battle"
+  },
+  "0x89c087c": {
+    "length": 15,
+    "sha1": "9af38d24c5e0d6468c13c5ede15157085bc07af6",
+    "en": "Dream Tag"
+  },
+  "0x89c088c": {
+    "length": 15,
+    "sha1": "fedc5bb8d02244387afcba1d86f0b3a32199c863",
+    "en": "Tournament"
+  },
+  "0x89c089c": {
+    "length": 11,
+    "sha1": "f7e48ae2aacd9834555e786f4808ba3eb19d911c",
+    "en": "Kinkeshi"
+  },
+  "0x89c08a8": {
+    "length": 15,
+    "sha1": "65b4ab34b21403282c012ca107f0c802326e180d",
+    "en": "Collection"
+  },
+  "0x89c08bc": {
+    "length": 11,
+    "sha1": "270ca55e8bff06586b87ab2367d66d141a8e30fa",
+    "en": "Options"
+  },
+  "0x89c0968": {
+    "length": 15,
+    "sha1": "8c54db50c5c29768e18ab801d4bd40d868d7d941",
+    "en": "Mantaro Kinniku"
+  },
+  "0x89c0978": {
+    "length": 19,
+    "sha1": "4c994dc5079d277c9dce5728a57ade5aeaccf52d",
+    "en": "Terry the Kid"
+  },
+  "0x89c098c": {
+    "length": 11,
+    "sha1": "013e31f2036c5cf76d95ad52bacf63f3b31ac895",
+    "en": "Seiuchin"
+  },
+  "0x89c0998": {
+    "length": 11,
+    "sha1": "ff1ee559c0da68f0c176aeebf97c3b0261728b82",
+    "en": "Gazelleman"
+  },
+  "0x89c09a4": {
+    "length": 15,
+    "sha1": "b6ab7a09575d8acecfa1beac791b6e8400dab536",
+    "en": "Kevin Mask"
+  },
+  "0x89c09b4": {
+    "length": 11,
+    "sha1": "a0cb36a02bf528b3d42a16a141168c0a42400fc0",
+    "en": "Jade"
+  },
+  "0x89c09c0": {
+    "length": 19,
+    "sha1": "2175c9bb72063cf02dac46a92ae1abb7c65a7bd0",
+    "en": "Check Mate"
+  },
+  "0x89c09d4": {
+    "length": 15,
+    "sha1": "43025eaf5ceabacf7bbb26ce2e995ecb0cef7afe",
+    "en": "Scarface"
+  },
+  "0x89c09e4": {
+    "length": 11,
+    "sha1": "5a81d0584f4d6a1cc3bf0005a3d7fe714ef43daa",
+    "en": "Hanzo"
+  },
+  "0x89c09f0": {
+    "length": 19,
+    "sha1": "a9870e105d4c17365cee8e1ecdacade648b070cd",
+    "en": "Bone Cold"
+  },
+  "0x89c0a04": {
+    "length": 11,
+    "sha1": "5fbdb091cdeb0a808514f5436771024a723a8bd3",
+    "en": "Kinnikuman"
+  },
+  "0x89c0a10": {
+    "length": 11,
+    "sha1": "c8f2918dc48d1e94c0186268031371feaf769a27",
+    "en": "Terryman"
+  },
+  "0x89c0a1c": {
+    "length": 15,
+    "sha1": "4fce050e5b42a1cb47f807434db7e6004c02e4c6",
+    "en": "Ramenman"
+  },
+  "0x89c0a2c": {
+    "length": 19,
+    "sha1": "d1c08e5a1aecd621f894e0ca315c6027098e4457",
+    "en": "Buffaloman"
+  },
+  "0x89c0a40": {
+    "length": 15,
+    "sha1": "f9256bf872f5a536cdc9b92fe74852ec711874fb",
+    "en": "Robin Mask"
+  },
+  "0x89c0a50": {
+    "length": 15,
+    "sha1": "806518c8c07166db43660f31c062a4f574938ff3",
+    "en": "Brocken Jr."
+  },
+  "0x89c0a60": {
+    "length": 15,
+    "sha1": "51992a6f21376fb4ca844a14dff677e92ef60edc",
+    "en": "Sunshine"
+  },
+  "0x89c0a70": {
+    "length": 15,
+    "sha1": "d07dce8108f145c38d105d3581a0bb9287b9ead2",
+    "en": "Warsman"
+  },
+  "0x89c0a80": {
+    "length": 15,
+    "sha1": "7fd2b471b3dd7b60f0d1a5ad43b6baa94d930a14",
+    "en": "The Ninja"
+  },
+  "0x89c0a90": {
+    "length": 11,
+    "sha1": "f58f7afc73f254a4d4063e6fa1f2320e8989f9db",
+    "en": "Kinkotsuman"
+  },
+  "0x89c0a9c": {
+    "length": 15,
+    "sha1": "337f571ee0a05f816c2b485fc1a5ec5fb8a5cad6",
+    "en": "Ashuraman"
+  },
+  "0x89c0aac": {
+    "length": 19,
+    "sha1": "358a2c07f8db8ecbddc0469786dad79cbdb541c1",
+    "en": "Canadianman"
+  },
+  "0x89c0ac0": {
+    "length": 15,
+    "sha1": "204f4f72ee556afac241fd95801a4f2f8c814a31",
+    "en": "Specialman"
+  },
+  "0x89c0ad0": {
+    "length": 15,
+    "sha1": "da98c84e6756644f2d766520afbf42d6d1fc70fa",
+    "en": "Black Hole"
+  },
+  "0x89c0ae0": {
+    "length": 11,
+    "sha1": "951cacefedd66d7552c94cfb5ddad24d9110a306",
+    "en": "Pentagon"
+  },
+  "0x89c0aec": {
+    "length": 11,
+    "sha1": "d5d64e4739dac886e12f56962ad6c204c22dd676",
+    "en": "Wolfman"
+  },
+  "0x89c0af8": {
+    "length": 11,
+    "sha1": "b151ab50f8fdd582d624834b40d6f4b9e5669bb6",
+    "en": "Geronimo"
+  },
+  "0x89c0b04": {
+    "length": 19,
+    "sha1": "04eab945bb534eec685e4c7997885701453e0be8",
+    "en": "Neptuneman"
+  },
+  "0x89c0b18": {
+    "length": 19,
+    "sha1": "eec58600ce8e22017fa147cc985bba2fba1faef4",
+    "en": "Big the Budo"
+  },
+  "0x89c0b2c": {
+    "length": 11,
+    "sha1": "e614ae1006deac69885db8e86d76eae3c1daa426",
+    "en": "Kamehame"
+  },
+  "0x89c0b38": {
+    "length": 11,
+    "sha1": "bfbda3942242d73b7c13d6a0aa989813f52a72b3",
+    "en": "AkumaShogun"
+  },
+  "0x89c0b44": {
+    "length": 15,
+    "sha1": "65b4a6e3134aacea5c9c1d570fc5bc6fb60abe19",
+    "en": "Great I"
+  },
+  "0x89c0b54": {
+    "length": 15,
+    "sha1": "31f762dee8d1bf2d46b3ecbac0d63d4424eb3335",
+    "en": "Great II"
+  },
+  "0x89c0b64": {
+    "length": 15,
+    "sha1": "bb79536688b260e6aef9e65026a303e09c278625",
+    "en": "Mongolman"
+  },
+  "0x89c0b74": {
+    "length": 11,
+    "sha1": "6c225e56d21f747de8619bc8c2ed95225ee24aaa",
+    "en": "Barracuda"
+  },
+  "0x89c0b80": {
+    "length": 15,
+    "sha1": "6f97950b0f19ec95885d19276bf8a41b149a8b6d",
+    "en": "Neptune King"
+  },
+  "0x89c0b90": {
+    "length": 19,
+    "sha1": "a232180266cf509e5444173d2379d1908e4ebd9f",
+    "en": "New Sunshine"
+  },
+  "0x89c0ba4": {
+    "length": 15,
+    "sha1": "afac9525015dd49c38ac6a068d0942281377d82d",
+    "en": "Battle Suguru"
+  },
+  "0x89c0bb4": {
+    "length": 7,
+    "sha1": "069480f9e9855525d33f244f26308d89a513d73f",
+    "en": "Quarrel"
+  },
+  "0x89c0bbc": {
+    "length": 19,
+    "sha1": "b5fe119c8120dedcdff04205c9826b3d11717a74",
+    "en": "Possessed Buffalo"
+  },
+  "0x89c0bd0": {
+    "length": 15,
+    "sha1": "86de7182dd94e475b9f857ebce3ac740de636a7d",
+    "en": "Goldman"
+  },
+  "0x89c0be0": {
+    "length": 11,
+    "sha1": "c64673b2dbaaccc20e48dcdda2001ff75111c64f",
+    "en": "Mayumi"
+  },
+  "0x89c0bec": {
+    "length": 7,
+    "sha1": "3ba83ac118392af0ac2e829f8fc8665e9e8e5e29",
+    "en": "Chair"
+  },
+  "0x89c0bf4": {
+    "length": 15,
+    "sha1": "c1439931e98e7e315e06520935fdce1e37c3c950",
+    "en": "Ilyukhin"
+  },
+  "0x89c0c04": {
+    "length": 19,
+    "sha1": "d85f05bc816373a38a6f4a19c2b28eafe2488ffa",
+    "en": "Ricardo (Justice)"
+  },
+  "0x89c0c18": {
+    "length": 15,
+    "sha1": "e14acba6271aabc2f766aae67e9a0a93abdf2f8b",
+    "en": "New Mantaro"
+  },
+  "0x89c0c28": {
+    "length": 7,
+    "sha1": "a3695ec6b2a9968186e94602a643d9bf86459638",
+    "en": "Chloe"
+  },
+  "0x89c0c30": {
+    "length": 19,
+    "sha1": "f1530f680535f81aa300472e09bc1a60c15edc90",
+    "en": "Ricardo (Evil)"
+  },
+  "0x89c0c44": {
+    "length": 11,
+    "sha1": "c257024f12cba46f589835102ea081fa917489b6",
+    "en": "Soldier"
+  },
+  "0x89c0c50": {
+    "length": 19,
+    "sha1": "4d0019c025524728f45316e47ecceaeaf01d5a0a",
+    "en": "Screw Kid"
+  },
+  "0x89c0c64": {
+    "length": 11,
+    "sha1": "76f5d6814438bdee76bcef35b921343cfe0f8caf",
+    "en": "Kendaman"
+  },
+  "0x89be5f0": {
+    "length": 19,
+    "sha1": "ba26616a82bec6953f28dbd7f5932486085bd4eb",
+    "en": "Are you sure?"
+  },
+  "0x89be604": {
+    "length": 27,
+    "sha1": "88782fe3614773a62491ff969bc85f478e5b5abe",
+    "en": " Yes                 No "
+  },
+  "0x89be620": {
+    "length": 15,
+    "sha1": "f5db8c0c99b6a393466f1130e9a858cece87e190",
+    "en": " Close "
+  },
+  "0x89be630": {
+    "length": 15,
+    "sha1": "1764bf15cd93e9256106110f7b561ddc2cf20eb9",
+    "en": " Cancel "
+  },
+  "0x89be644": {
+    "length": 27,
+    "sha1": "b2b5ad11c9f5160632a9856ed0ea4ac0c261e1bd",
+    "en": "Leaving this mode."
+  },
+  "0x89be660": {
+    "length": 47,
+    "sha1": "d2997a6886ce6020792e738266417e4e81294a6c",
+    "en": "If you bet Kinkeshi and quit the match,"
+  },
+  "0x89be690": {
+    "length": 35,
+    "sha1": "7d455f9bdbf88b411f60280cdc7a99c4be673cdd",
+    "en": "your bet will be void."
+  },
+  "0x89be6b4": {
+    "length": 39,
+    "sha1": "6253ad59304ec03eb5d5ef2b4867c4ba6118a827",
+    "en": "Bet Kinkeshi on this match?"
+  },
+  "0x89be6dc": {
+    "length": 35,
+    "sha1": "f17f3560cf25174710e2b6040d8d93bc27f0eadd",
+    "en": "Cancel your Kinkeshi bet?"
+  },
+  "0x89be700": {
+    "length": 31,
+    "sha1": "e1956a419c475070cd4b090044f79f9824754c22",
+    "en": "Bet this Kinkeshi?"
+  },
+  "0x89be720": {
+    "length": 27,
+    "sha1": "827357213ab4e1d8c177ccd69e0f9b08c88dfc22",
+    "en": "Not enough Kinkeshi."
+  },
+  "0x89be73c": {
+    "length": 35,
+    "sha1": "e356a38e29813f5ee23b0c37604c16e7b0027044",
+    "en": "Canceling the Kinkeshi match."
+  },
+  "0x89be760": {
+    "length": 19,
+    "sha1": "7be60851d54780979da615ea2135f6c5df58fe75",
+    "en": "Disconnected."
+  },
+  "0x89be774": {
+    "length": 35,
+    "sha1": "4353d524e1afaeff7fa6d61a59d8ecd4bdba5133",
+    "en": "Your opponent canceled"
+  },
+  "0x89be798": {
+    "length": 23,
+    "sha1": "fd18892cb874d3532e2c1031e2cc62667bc77581",
+    "en": "the Kinkeshi match."
+  },
+  "0x89be7b0": {
+    "length": 27,
+    "sha1": "e7b4c6c9ea8a3d6e480a1aed2942dcc1856b5fbb",
+    "en": "Connection error."
+  },
+  "0x89be7cc": {
+    "length": 39,
+    "sha1": "266e7920984b8b73e951697f46fbc333defbd326",
+    "en": "Your opponent lacks enough Kinkeshi."
+  },
+  "0x89be7f4": {
+    "length": 39,
+    "sha1": "6471ac4e631f59167dd438cdeb436ef9e3461b5c",
+    "en": "Kinkeshi match canceled."
+  },
+  "0x89be81c": {
+    "length": 39,
+    "sha1": "477179be46aa9cc82f806afe05cd79807b9fab8f",
+    "en": "Kinkeshi match canceled."
+  },
+  "0x89be844": {
+    "length": 27,
+    "sha1": "1eed0eea365afb1005dc1cefd9d6581705b112d5",
+    "en": "Starting the tournament."
+  },
+  "0x89be860": {
+    "length": 35,
+    "sha1": "4fb0255a2f1bf6d00a578f52b2f34a31f2b68d54",
+    "en": "Starting with this team."
+  },
+  "0x89be884": {
+    "length": 35,
+    "sha1": "d0adb51a1021dc0236a13fc8a23aed2c99ea89fb",
+    "en": "Starting with this fighter."
+  },
+  "0x89be8a8": {
+    "length": 39,
+    "sha1": "1d513d5c1c808999935025e5095f1f94b2db60cf",
+    "en": "Starting with this lineup."
+  },
+  "0x89be8d0": {
+    "length": 47,
+    "sha1": "1c2a5dcbbbb11e5c47d81e9c20a128c85d3efea0",
+    "en": "You got the Part 30 Medal (ID-418)!"
+  },
+  "0x89be900": {
+    "length": 55,
+    "sha1": "b4255df5498b84cd16efe1a2fac926edcd58077e",
+    "en": "You can now choose 2P colors."
+  },
+  "0x89be938": {
+    "length": 35,
+    "sha1": "8a74a71a799325db0663dd8a401b6938acaaaad5",
+    "en": "You collected every Kinkeshi!"
+  },
+  "0x89be95c": {
+    "length": 43,
+    "sha1": "99d88ed403447155d56403500e7dbfc4cf6c8cf6",
+    "en": "Press \u25a1 when choosing a fighter"
+  },
+  "0x89be988": {
+    "length": 51,
+    "sha1": "7f03112379a2e777061c3f789adf69fa8707b7bc",
+    "en": "Kinnikuman Soldier is now playable!"
+  },
+  "0x89be9bc": {
+    "length": 55,
+    "sha1": "01eccf8740e36104c1f29fe3a29066035d71c11e",
+    "en": "to fight in 2P colors."
+  },
+  "0x89be9f4": {
+    "length": 23,
+    "sha1": "01708c290fa2e358d469a0335dedcdf68bbcb714",
+    "en": "Joining lobby..."
+  },
+  "0x89bea0c": {
+    "length": 23,
+    "sha1": "53cc73de14d2f4d195ba10566ca3663c1c8535d7",
+    "en": "Disconnecting..."
+  },
+  "0x89bea24": {
+    "length": 31,
+    "sha1": "0c4397b1c4ebbc61684461fe5bae9e8002fbb9da",
+    "en": " (sending challenge...)"
+  },
+  "0x89bea44": {
+    "length": 31,
+    "sha1": "12249ccce923d8b486c7a9b43f5634d3d5c6794f",
+    "en": " challenged you."
+  },
+  "0x89bea64": {
+    "length": 31,
+    "sha1": "cd0973073d5039348b4b3a9b2e3a9d51a6902723",
+    "en": "Canceling match..."
+  },
+  "0x89bea84": {
+    "length": 31,
+    "sha1": "3d49dbd22ec518b7033172e1f14e6abedb786bf9",
+    "en": "Challenge canceled."
+  },
+  "0x89beaa4": {
+    "length": 23,
+    "sha1": "0f181b38de5a96cb76abeb51be66b54657ea4270",
+    "en": "Start the match?"
+  },
+  "0x89beabc": {
+    "length": 31,
+    "sha1": "a86af765970d6365fee693746fc8b40c3124d458",
+    "en": "Match canceled."
+  },
+  "0x89beadc": {
+    "length": 27,
+    "sha1": "a0fc7ee1b16943d93f57b5ed46732796f2eaf413",
+    "en": "No response."
+  },
+  "0x89beaf8": {
+    "length": 31,
+    "sha1": "8cd5cade90939bb3ad7402b6ef3428f337dbc442",
+    "en": "Exchanging match data..."
+  },
+  "0x89beb18": {
+    "length": 27,
+    "sha1": "20b4394f05b97cf085e617a697b1027803378b44",
+    "en": "Setting up match..."
+  },
+  "0x89beb34": {
+    "length": 35,
+    "sha1": "6a73f8c5898b8a07c9cd66d8146211e0a6c5a712",
+    "en": "Waiting for opponent..."
+  },
+  "0x89beb58": {
+    "length": 47,
+    "sha1": "f5366d2ffff0bbc230b59d5b2e32999e339d076c",
+    "en": "The WLAN switch is off."
+  },
+  "0x89beb88": {
+    "length": 31,
+    "sha1": "923d20b940c44e58baf3fef96a33cb12ef04f288",
+    "en": "To play wirelessly,"
+  },
+  "0x89beba8": {
+    "length": 47,
+    "sha1": "c2a4266d5d199aa101fd18b3c9742a805a9d436c",
+    "en": "turn on the WLAN switch."
+  },
+  "0x89bebd8": {
+    "length": 47,
+    "sha1": "f5be9b5eb011261ef97367fcd49c584ca43e89d5",
+    "en": "The WLAN switch was turned off."
+  }
+}
+

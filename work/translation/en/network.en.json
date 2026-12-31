@@ -1,0 +1,42 @@
+{
+  "0x89b8190": {
+    "length": 19,
+    "sha1": "37abfb028af795f24c5cb8217eb56cbe20a3a2a7",
+    "en": "You are \u3000\u3000"
+  },
+  "0x89b81a4": {
+    "length": 19,
+    "sha1": "bef66794c7567f03229e1a5652b5e0003081f950",
+    "en": "Your turn."
+  },
+  "0x89b81b8": {
+    "length": 23,
+    "sha1": "05c4aa5d161ac83a6f8e71a6f8229a212fc0c6e4",
+    "en": "\u3000\u3000 has control."
+  },
+  "0x89b81e8": {
+    "length": 23,
+    "sha1": "2bffe5d2e9cae49eb118c8152885aca6b763238e",
+    "en": "Please wait."
+  },
+  "0x89bf904": {
+    "length": 19,
+    "sha1": "37abfb028af795f24c5cb8217eb56cbe20a3a2a7",
+    "en": "You are \u3000\u3000"
+  },
+  "0x89bf918": {
+    "length": 23,
+    "sha1": "8c7ac87184a59bed1bee6ff415f6737eaf8f6d0e",
+    "en": "\u3000\u3000 is choosing."
+  },
+  "0x89bf930": {
+    "length": 23,
+    "sha1": "2bffe5d2e9cae49eb118c8152885aca6b763238e",
+    "en": "Please wait."
+  },
+  "0x89bf948": {
+    "length": 23,
+    "sha1": "604c3366b60986c8aa523430f73c400f4b1fedb6",
+    "en": "\u3000\u3000 has control."
+  }
+}

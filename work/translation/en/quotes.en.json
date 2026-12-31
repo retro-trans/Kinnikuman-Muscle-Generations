@@ -1,0 +1,693 @@
+{
+  "Q01": {
+    "speaker": "Suguru Kinniku",
+    "lines": [
+      "God gave us Chojin our extraordinary fighting skills",
+      "so we could help people. That's why we have to come",
+      "running whenever humanity's in danger!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE101.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_01_15.gim"
+    ],
+    "source_sha256": "539d967ea4fe857b06720457ba4c0694a046dcd95d13aa7c6eceee2c1902e95a",
+    "top": 168,
+    "width": 383,
+    "result_sha256": "9cfaa7f9745d6e0b1d9ab9c3a774a731cefd05509015cb6cbf039713ce16b8f3"
+  },
+  "Q02": {
+    "speaker": "Suguru Kinniku",
+    "lines": [
+      "Deep within the body of every heir to the Kinniku",
+      "throne lies an incredible power known as",
+      "Burning Inner Strength!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE102.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_02_15.gim"
+    ],
+    "source_sha256": "d0d94460542223b0ce21fb95abb6d34307222563e5595197e75b5bc2316387bd",
+    "top": 168,
+    "width": 348,
+    "result_sha256": "c4e1d3e444eb2a042d540064534108df7ed9f6a8eabf5157b891fca4533b52b5"
+  },
+  "Q03": {
+    "speaker": "Suguru Kinniku",
+    "lines": [
+      "I don't fight to set records.",
+      "I fight for peace in the universe!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE103.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_03_15.gim"
+    ],
+    "source_sha256": "293025e49ef4cc0824484df45aed34f8675a2fe81c3b4b48e063cd32d2df2226",
+    "top": 182,
+    "width": 227,
+    "result_sha256": "4527213b2df0c30c3e3d0eb9a917b426887c701d28963d3144619c1a9e7ce27a"
+  },
+  "Q04": {
+    "speaker": "Suguru Kinniku",
+    "lines": [
+      "This is one of the Kinniku clan's 48 Killer Moves...",
+      "the Five-Point Crush, also known as the Kinniku Buster!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE104.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_04_15.gim"
+    ],
+    "source_sha256": "452a1268c0c6f56dbbd309eaee0514e61cfecca685c161f39ec375997e5fb104",
+    "top": 182,
+    "width": 400,
+    "result_sha256": "0f8a970cd574d457fa5bbd48e34b7117547da245cfa12700ae101a4e1457b413"
+  },
+  "Q05": {
+    "speaker": "Suguru Kinniku",
+    "lines": [
+      "There is one perfect thing in this world...",
+      "the friendship of the Justice Chojin..."
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE105.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_05_15.gim"
+    ],
+    "source_sha256": "f94534dc3a5b982bb564b5106804ed12ac95b94f03c77a00e9ad6a9bfe67116b",
+    "top": 194,
+    "width": 288,
+    "result_sha256": "488d488b29b3f08645c48cac94b57cf520d92142b3e7682dbaff179cda916f2a"
+  },
+  "Q06": {
+    "speaker": "Suguru Kinniku",
+    "lines": [
+      "Friendship is a slow-growing plant. Before it can bloom,",
+      "it has to weather one trial after another",
+      "and take every blow that hardship deals it..."
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE106.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_06_15.gim"
+    ],
+    "source_sha256": "27ad38a6aa079e05c04a4f55a51b79cc3561b1abccdb45d6169ec4242bc037de",
+    "top": 168,
+    "width": 399,
+    "result_sha256": "08919570faecb3b5b6932338a529f6472cb14ba957ff4d7c2b0fc17a72929151"
+  },
+  "Q07": {
+    "speaker": "Suguru Kinniku",
+    "lines": [
+      "Three hundred years of beef bowls!",
+      "Fast! Tasty! And oh so cheap!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE107.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_07_15.gim"
+    ],
+    "source_sha256": "d9961b6ae24314f9543ef0cb123d3a9a28909d40e16e9bf34fb7dd79001687d6",
+    "top": 182,
+    "width": 253,
+    "result_sha256": "79a057dc88f44c83a8be692cbb48bbf2ba01a3779eef57288e5e1051b0f74030"
+  },
+  "Q08": {
+    "speaker": "Suguru Kinniku",
+    "lines": [
+      "You can't be a superhero without love in your heart!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE108.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_08_15.gim"
+    ],
+    "source_sha256": "25c61f87ce93dec85a390e9addd92b665254b9494bcad6daddc5474676636402",
+    "top": 194,
+    "width": 370,
+    "result_sha256": "54553aac8d7b2438644a478094aa115d2d3027b1ca01301a22485791c9714905"
+  },
+  "Q09": {
+    "speaker": "Mantaro Kinniku",
+    "lines": [
+      "Ka, ka, ka! That's the KA in my ka-ru-bi beef bowl!",
+      "Ru ru ru! That's the RU in my ka-ru-bi beef bowl!",
+      "Bing, bing, bing! That's the BI in my ka-ru-bi beef bowl!",
+      "Haaah, ahh, ahh, ahh! Boom, boom!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE109.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_09_15.gim"
+    ],
+    "source_sha256": "9c6eab9303ee3ef8eee1d8ee0c268427eb180ae11f373031ef294a63c1ffab93",
+    "top": 150,
+    "width": 393,
+    "result_sha256": "cf5d930f94b4a3a780571aebc445a0a7fbe74243bc234d3886fcde7f2044cae3"
+  },
+  "Q10": {
+    "speaker": "Mantaro Kinniku",
+    "lines": [
+      "You can't be a true superhero",
+      "without love in your heart!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE110.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_10_15.gim"
+    ],
+    "source_sha256": "485917dbcc2cdcabb079ae2d3654cf5f866e9ec05bf7a7bbc4d1e8e1557cc511",
+    "top": 182,
+    "width": 211,
+    "result_sha256": "efa7019330291dca703993a7883fc08433076847a7a56eb4387531128fd95d70"
+  },
+  "Q11": {
+    "speaker": "Kevin Mask",
+    "lines": [
+      "You must really want to beat me, Mantaro...",
+      "But I want this win even more than you do.",
+      "In the ring, the crown goes to the man",
+      "who wants it most!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE111.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_11_15.gim"
+    ],
+    "source_sha256": "13569527bae0caf7eae9da7c78e5723960d57b5e0a9f854816d5f67fe7325650",
+    "top": 150,
+    "width": 308,
+    "result_sha256": "e430e577d33b22cb5f36e37866a3e681128b2e8e1ac45dfbd65b16858a286e97"
+  },
+  "Q12": {
+    "speaker": "Akuma Shogun",
+    "lines": [
+      "You've beaten the Seven Devil Chojin and the Devil Knights.",
+      "Now I'll grant you the honor of fighting me...",
+      "Akuma Shogun!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE112.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_12_15.gim"
+    ],
+    "source_sha256": "052e7f1799d8d03ba48347bba00f9e138b6676c7c79b76194509b8daafbfcec1",
+    "top": 164,
+    "width": 429,
+    "result_sha256": "0fceb25c43c3ad067d5cc7849a1c7d3e9d8ba16808abed36fa8ad4498f13eaeb"
+  },
+  "Q13": {
+    "speaker": "Neptuneman",
+    "lines": [
+      "I told you what happens when you turn your back",
+      "on the enemy... You die!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE113.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_13_15.gim"
+    ],
+    "source_sha256": "24bee4f25d93a73d230986e8db88f8f079dfbb9e93dbe9d63ef93a06e1dea606",
+    "top": 182,
+    "width": 353,
+    "result_sha256": "772d864a7054a59bf046671581d43cc4e311b5b7479875ed451fc9a8403af5c6"
+  },
+  "Q14": {
+    "speaker": "Ashuraman",
+    "lines": [
+      "We may both have ten million power,",
+      "but we original Devil Chojin are a different breed",
+      "from the ones today! Our training is different!",
+      "Our spirit! Our ideals! Our resolve!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE114.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_14_15.gim"
+    ],
+    "source_sha256": "ea46d004db6e4160def09f9ecd8dffb40c2d1daee4ab26eac15cba9580037454",
+    "top": 149,
+    "width": 345,
+    "result_sha256": "4e44c7214276365f1b830fe106ebb89e7b6fead9df071dece342789fa988109b"
+  },
+  "Q15": {
+    "speaker": "The Stray Devils",
+    "lines": [
+      "\"Listen, Sunshine! Don't feel bad about hurting me.",
+      "Laugh at me for letting my guard down!",
+      "That's what a Devil Chojin does!\"",
+      "\"Right! I'm a cold-blooded, cruel, heartless Devil Chojin!\""
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE115.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_15_15.gim"
+    ],
+    "source_sha256": "a1dd303e807e0de42c033fe612ad45494aef049fe9ab8973585cce6c016459f8",
+    "top": 140,
+    "width": 408,
+    "result_sha256": "443541eeac2326ac4d3e8cc3ba3e323fb3052e76a01b756b3b019c5318011114"
+  },
+  "Q16": {
+    "speaker": "Muscle Brothers",
+    "lines": [
+      "\"How could I forget the color of his hair?!",
+      "There's no mistake! That's my tag partner,",
+      "Kinnikuman Great!\"",
+      "\"Th... Thank you, Kinnikuman!\""
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE116.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_16_15.gim"
+    ],
+    "source_sha256": "6fba01e317e99f3def9d8e25604783c70e52c2c805d4da6eed7d44843eef7507",
+    "top": 136,
+    "width": 301,
+    "result_sha256": "55add8ffc83ca35604739d2540b52e853ac6605fd69327c675d0044075490820"
+  },
+  "Q17": {
+    "speaker": "Muscle Brothers",
+    "lines": [
+      "\"With all due respect, I can't just back down",
+      "after being humiliated in front of my master!\"",
+      "\"Kinnikuman! During this tag tournament, I'm not",
+      "your master! I'm your partner, Kinnikuman Great!\""
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE117.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_17_15.gim"
+    ],
+    "source_sha256": "d4a4d3483e11442d7993960ed5e9571fd01f01474ea99429bafafcd95d421a60",
+    "top": 130,
+    "width": 358,
+    "result_sha256": "523e7c3b94e03557d6be8c48a06c64116f9fe70e025a0074e3083816a0882a0a"
+  },
+  "Q18": {
+    "speaker": "20 Million Powers",
+    "lines": [
+      "\"Now that we know you're Devils...\"",
+      "\"We're not afraid anymore!\"",
+      "\"Because we're experts at slaying Devils!\"",
+      "\"We're Justice Chojin!\""
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE118.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_18_15.gim"
+    ],
+    "source_sha256": "fd563da3d949458c9f53bec2cb870444be14553fb794b2141db3081a3be59c62",
+    "top": 151,
+    "width": 302,
+    "result_sha256": "30d3006e092ba2eca0ed35a5ec025a3b40e927834ecff9c075e194221eb34ff1"
+  },
+  "Q19": {
+    "speaker": "Hell Missionaries",
+    "lines": [
+      "\"This Neptune Mask is the symbol of the greatest",
+      "masked Chojin in history.\"",
+      "\"The greatest in history! That's right... I'm the greatest!",
+      "With this golden left arm of mine, I'll strip the masks",
+      "off every weakling in the world!\""
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE119.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_19_15.gim"
+    ],
+    "source_sha256": "c35bcb47f0a4b5c7efa18d17ca01936b9b955c7d1ecfaa1d76bbe3d8a76725d7",
+    "top": 113,
+    "width": 390,
+    "result_sha256": "679e81d1d696a91e1717acf970f88e844c5acf533a843b77f0ea645dcc70c88f"
+  },
+  "Q20": {
+    "speaker": "Meat",
+    "lines": [
+      "I've seen more battles than I can count.",
+      "Let me put that experience to work as your adviser...",
+      "Together we'll bring justice back to this world",
+      "before it disappears for good!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE120.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_20_15.gim"
+    ],
+    "source_sha256": "cea833440b86758cdf27c2d842c4006ef961d85216e2612b93fee29c5d09a9be",
+    "top": 149,
+    "width": 374,
+    "result_sha256": "5b697f72409c440ad8f8d0ddc0a53da0a812c2be1ee7061030c05f80c52163a2"
+  },
+  "Q21": {
+    "speaker": "Meat",
+    "lines": [
+      "The Prince has plenty of finishers. The Kinniku Buster,",
+      "the Kinniku Driver, the Chojin Hanging...",
+      "But my favorite isn't any of those. It's the backdrop!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE121.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_21_15.gim"
+    ],
+    "source_sha256": "f2d8ac7e6cd2d9bf4703f7cae3fe42cc49e3b1eda776ede99ace1b0453f3a3e2",
+    "top": 168,
+    "width": 390,
+    "result_sha256": "fe2ca9ee3f706f25f0fc1f6fc536b3b39346545d88b01cb6d78367e90c2cf67e"
+  },
+  "Q22": {
+    "speaker": "Ataru Kinniku",
+    "lines": [
+      "A man shouldn't talk too much!",
+      "Just keep quiet and see the outcome for yourself!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE122.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_22_15.gim"
+    ],
+    "source_sha256": "df545a1741b8270bcff7f5caeaf640bb8c8cadad2e386314f1cfcaa91cf2ce25",
+    "top": 182,
+    "width": 354,
+    "result_sha256": "cf6a0f9702212b0e52992166d07c33eda66767416c2a6d9e2fd55764b5760dcd"
+  },
+  "Q23": {
+    "speaker": "Ataru Kinniku",
+    "lines": [
+      "True Friendship Power can only be born when",
+      "each Chojin stands on his own two feet",
+      "and holds fast to his convictions!"
+    ],
+    "archive": "/PSP_GAME/USRDIR/all/FE123.bin",
+    "loose_files": [
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_01.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_02.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_03.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_04.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_05.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_06.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_07.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_08.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_09.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_10.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_11.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_12.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_13.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_14.gim",
+      "/PSP_GAME/USRDIR/assets/fe/texture/Ws_23_15.gim"
+    ],
+    "source_sha256": "4e9c139d9f04dad37995670ec0d1461254f9eda869499954e4d64efccca29218",
+    "top": 166,
+    "width": 329,
+    "result_sha256": "4043c61a9eb8b1497287967bb80db3b772bb03f3ef13dd2c5d994e8caac490af"
+  }
+}

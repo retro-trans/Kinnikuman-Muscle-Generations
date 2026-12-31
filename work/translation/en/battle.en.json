@@ -1,0 +1,2109 @@
+{
+  "0x89a0e34": {
+    "length": 27,
+    "sha1": "efc6be805eb7cb16f08e51f2d6120286d194663c",
+    "en": "New Generations",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0e50": {
+    "length": 11,
+    "sha1": "202737d5291987ae1e4a103e1e86e06b0e8a7a8e",
+    "en": "Legends",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0e5c": {
+    "length": 27,
+    "sha1": "52223969ef20f0b1116fe658fb5fa0905474bbaa",
+    "en": "Over Generations",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0e78": {
+    "length": 15,
+    "sha1": "08986191755f49232cc0bbe438d0f35d0d19361e",
+    "en": "Team AHO",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0e88": {
+    "length": 23,
+    "sha1": "703761feb1ae66095fa3e64883d5b63054d91d35",
+    "en": "Generation Ex",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0ea0": {
+    "length": 15,
+    "sha1": "703b3f33f6b74ea939d91271ae0114fd50252ee8",
+    "en": "No Respect",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0eb0": {
+    "length": 19,
+    "sha1": "2731950f899d9a3fd6d5717f96645e4e957d29bf",
+    "en": "Machineguns",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0ec4": {
+    "length": 19,
+    "sha1": "fc67e4defd7c32c5704a4337256ba205e1bb9be6",
+    "en": "20 Million Powers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0ed8": {
+    "length": 11,
+    "sha1": "b4130718d58965fc4386ca15587018d47504b913",
+    "en": "Blood Oath",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0ee4": {
+    "length": 15,
+    "sha1": "a15d4cc45220f60dbd0b2b6c893d332b36906fe2",
+    "en": "Master & Pupil",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0ef4": {
+    "length": 27,
+    "sha1": "6a15f4d4ed84f145b2f00a5710c3219a4bd5d0be",
+    "en": "Old Fashioned",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0f10": {
+    "length": 19,
+    "sha1": "35c85942769d0f360ab89fefb7804416aaa104ab",
+    "en": "Tegatanas",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0f24": {
+    "length": 23,
+    "sha1": "ebb0ff18aecfc393a682ba9cfa041b75f6f899f8",
+    "en": "True 20 Million Powers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0f3c": {
+    "length": 19,
+    "sha1": "616ed10e960ec8d557658620908d32433c0656a7",
+    "en": "Blue Impulse",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0f50": {
+    "length": 19,
+    "sha1": "7220292c2dcfe3ebf8aaaa474a21307ce54f8244",
+    "en": "M&K Machineguns",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0f64": {
+    "length": 27,
+    "sha1": "b1811f8de790505a4a833fa261651f3d4bd639e5",
+    "en": "Dangerous Busters",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0f80": {
+    "length": 15,
+    "sha1": "933e5fe1737397ad0bfd557ad947d402aee45962",
+    "en": "Team Oyakodon",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0f90": {
+    "length": 19,
+    "sha1": "fd8c359a01e723031752b183692bf020e316dc1d",
+    "en": "Cup Ramens",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0fa4": {
+    "length": 23,
+    "sha1": "a45fa8830d1518d56e8b3c44ccf558c4abb3b16e",
+    "en": "Great Texans",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0fbc": {
+    "length": 23,
+    "sha1": "d81857292ef9ec9651e47876d6439110b154e977",
+    "en": "Stray d.M.p",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0fd4": {
+    "length": 19,
+    "sha1": "0502339090091660734524ead9e37973f5da4b2b",
+    "en": "Dynasties",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0fe8": {
+    "length": 15,
+    "sha1": "439dacd01e54c856900a71519a82948b526fdb1b",
+    "en": "Red Rains",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a0ff8": {
+    "length": 19,
+    "sha1": "5ca1afa78760256d95a86df06be6aa43cf86b0e1",
+    "en": "New Nightmares",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a100c": {
+    "length": 15,
+    "sha1": "495a7970e47e7857c2692193fa70551526ce56f7",
+    "en": "Chojin Ninjas",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a101c": {
+    "length": 27,
+    "sha1": "f2f40d0df7350034b060517fb6c7258dc046ba70",
+    "en": "Natural Born Killers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1038": {
+    "length": 19,
+    "sha1": "7b3885dc8a72f431b9d60dba3f7f947d13f764a6",
+    "en": "Family Feud",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a104c": {
+    "length": 15,
+    "sha1": "2f540c0898cc2a8b1de7080ccea2b06f9f67e5fd",
+    "en": "Devil Knights",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a105c": {
+    "length": 23,
+    "sha1": "af377aa4f53d93369613dd12c07158b732d2aaa1",
+    "en": "Oriental Method",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1074": {
+    "length": 15,
+    "sha1": "aa11e21e52ca487c57509dd7d09cc5100dff3e57",
+    "en": "Claw Hands",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1084": {
+    "length": 23,
+    "sha1": "32af74d9a95b99ddd15a80d3c333c7a3b9acd6c6",
+    "en": "Pulverizers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a109c": {
+    "length": 23,
+    "sha1": "75302ab8e78cc915d85ffc1150b07676d03fe675",
+    "en": "Voltage Squad",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a10b4": {
+    "length": 31,
+    "sha1": "6539c4dba30461a3ba90b0db5c859177ffd05dde",
+    "en": "Brutality Corp.",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a10d4": {
+    "length": 23,
+    "sha1": "f8ad2f731bbdcb5f556f98e9e03f6d5a5cced41e",
+    "en": "Supernovas",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a10ec": {
+    "length": 19,
+    "sha1": "69b7ad59e5943fb81d13e24764fd150c5883080f",
+    "en": "Beef Hurricanes",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1100": {
+    "length": 19,
+    "sha1": "0098aa2d290eda829a9bfb5a264b00f944b6e678",
+    "en": "Big Surprise",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1114": {
+    "length": 27,
+    "sha1": "b5cdf2e083c1a97512ea6d63a02e44c99b373f0c",
+    "en": "Beauty Blondes",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1130": {
+    "length": 19,
+    "sha1": "16dbcc3e3c20db6d61e661ec649148e12a9b0538",
+    "en": "Gladiators",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1144": {
+    "length": 19,
+    "sha1": "517f3f8391905962b720492184775b36f0debe18",
+    "en": "Raging Spirits",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1158": {
+    "length": 19,
+    "sha1": "5d056ed78be61eb62688932894d5094c34daae14",
+    "en": "The Hercules",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a116c": {
+    "length": 19,
+    "sha1": "5a35b950c358f9a83cfa4751fbab69cd0b3ec660",
+    "en": "Innocent Boys",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1180": {
+    "length": 27,
+    "sha1": "0e3865f833eac823e0f49a0e9ab15da48c2df71b",
+    "en": "Chojin Mat Magicians",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a119c": {
+    "length": 23,
+    "sha1": "3c393dea14fcece14c845b436e1e5f8c8a04a4a9",
+    "en": "Generations of Might",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a11b4": {
+    "length": 19,
+    "sha1": "dffd14ad394d081207a9b71f60a16e955af4af27",
+    "en": "Rain Skies",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a11c8": {
+    "length": 19,
+    "sha1": "59144a23916639e54f650b63614bcfd4f45966c3",
+    "en": "The Futures",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a11dc": {
+    "length": 15,
+    "sha1": "bda2b061217595c0319d3b5e32ea068c3a2776a9",
+    "en": "Passion Duo",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a11ec": {
+    "length": 19,
+    "sha1": "f41192625844adfb4904266684fa071a3f80f9b7",
+    "en": "Animal Ones",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1200": {
+    "length": 19,
+    "sha1": "6b420eda4d63417f9846dc68214f5224c0d24b64",
+    "en": "Handsome Towers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1214": {
+    "length": 19,
+    "sha1": "6cf7e9b3aa6f8813d4e2198a3957576a2eab7d3a",
+    "en": "China-Germany Duo",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1228": {
+    "length": 27,
+    "sha1": "e4d368209b6dfc5ffe00a82f4a6d6623d0430e1e",
+    "en": "Dangerous Troopers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1244": {
+    "length": 15,
+    "sha1": "f50b13706d76110754f6f7789c689f740c86c68e",
+    "en": "Lightnings",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1254": {
+    "length": 11,
+    "sha1": "904e3899e9f4c9858eb453e74c650d2e02e71713",
+    "en": "Team Japan",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1260": {
+    "length": 15,
+    "sha1": "3a416f23af48345a506f2e4b9820a90fe7a77745",
+    "en": "Ganryu Island",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1270": {
+    "length": 19,
+    "sha1": "433747b29c15709a84790547bd4d8ed31e66bdc6",
+    "en": "Muscle Brothers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1284": {
+    "length": 15,
+    "sha1": "1fefaaf928c21d8b9c0a42da466b4c0656f64e9e",
+    "en": "Justice Chojin",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1294": {
+    "length": 19,
+    "sha1": "843dc825893fff10378743a16f24ce51e5654928",
+    "en": "New Machineguns",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a12a8": {
+    "length": 19,
+    "sha1": "4d2ac84674415193212bcc8ae5ec9d0f536e2e3a",
+    "en": "Muscle Greats",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a12bc": {
+    "length": 19,
+    "sha1": "51bb86a95de03fb6713e24ad615d4df728531e9c",
+    "en": "Black Precious",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a12d0": {
+    "length": 15,
+    "sha1": "b495090d792f874552feecf1ddc71e88c8f79aec",
+    "en": "Devil & Vassal",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a12e0": {
+    "length": 31,
+    "sha1": "138ad4b9a40ef359bcec466b5453cf08d6dea78f",
+    "en": "Most Dangerous Duo",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1300": {
+    "length": 23,
+    "sha1": "b427ba374516a86179d22a7c236b5a64b70a1a22",
+    "en": "Stray Devils",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1318": {
+    "length": 15,
+    "sha1": "c2d0b9be4bdd4c79603b153ee8c239792f0e239b",
+    "en": "Devil Academy",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1328": {
+    "length": 19,
+    "sha1": "95b1dbc121db4ac79902ed5f22a9b56effabdb39",
+    "en": "Big Bombers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a133c": {
+    "length": 23,
+    "sha1": "7f5635954300706fb88fa96eb49908869b42a2bb",
+    "en": "Unsung Heroes",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1354": {
+    "length": 19,
+    "sha1": "c120337bc8510487b03af03c03cfbbda66d9490f",
+    "en": "4-D Duo",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1368": {
+    "length": 23,
+    "sha1": "94195bd496b8b458f7118ba45ae4fbfbcd83d754",
+    "en": "Hell Missionaries",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1380": {
+    "length": 27,
+    "sha1": "63f4feb41d36374b14520f3a9ead1fe50de78e70",
+    "en": "Marvelous Generals",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a139c": {
+    "length": 23,
+    "sha1": "a2233a986ec929b7aa2de17edbdb04d752197dc3",
+    "en": "Max 20 Million Powers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a13b4": {
+    "length": 23,
+    "sha1": "5991127fb8bf3de6b65d5b25c1b8b362cb281757",
+    "en": "Old Hands",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a13cc": {
+    "length": 19,
+    "sha1": "d4edee638f1393a4d6bc3ab2ce380b5fa0f11bc4",
+    "en": "Hell's Preachers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a13e0": {
+    "length": 23,
+    "sha1": "76a3a2fc6b8e241ca94d69178d5192c070483354",
+    "en": "Union Jacks",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a13f8": {
+    "length": 23,
+    "sha1": "ef5287df57c44c78e123775304d8ea7b77427250",
+    "en": "B-Evolutions",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1410": {
+    "length": 23,
+    "sha1": "a2bee12e85900fabcd1cccc8d694467c4fb957e5",
+    "en": "Guillotine Hurricanes",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1428": {
+    "length": 15,
+    "sha1": "63096b02437da35f6176fa60884cf61c48e83282",
+    "en": "Devil Emperors",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1438": {
+    "length": 19,
+    "sha1": "4e779d670d2d0878ae50ddecdcfef7bdac8d465d",
+    "en": "Hell's Mirage",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a144c": {
+    "length": 31,
+    "sha1": "8b28dfa467926e7e5f28d86d7470dd4085532fa2",
+    "en": "General Expansion",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a146c": {
+    "length": 15,
+    "sha1": "3dd470f7652cc086fabac7f1b4aadbb866972b8a",
+    "en": "Killer Games",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a147c": {
+    "length": 15,
+    "sha1": "019b31789419d56fa41e0804329b7b1dc5d279f0",
+    "en": "Blitz Squad",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a148c": {
+    "length": 19,
+    "sha1": "276fcea39abcd5cf2d0f41f599142aabf2d9e26a",
+    "en": "Hellfire KKD",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a14a0": {
+    "length": 15,
+    "sha1": "587988797c2ba36b1d3fb1ae18283a56f115596c",
+    "en": "Brotherhood",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a14b0": {
+    "length": 23,
+    "sha1": "081b14945a6dc21ec12ef57b70ceb1000c02ba24",
+    "en": "Blood Tie-Up",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a14c8": {
+    "length": 23,
+    "sha1": "9fbc0797b188d6ee232c02b5a79ca86846a86164",
+    "en": "Oyakodon 25 Years On",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a14e0": {
+    "length": 15,
+    "sha1": "5514b83d4742b852124639661c4845c6105c5920",
+    "en": "Adrenalines",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a14f0": {
+    "length": 27,
+    "sha1": "ad1b69c272985395f0254fb38e5209f38f46171a",
+    "en": "Hell Expansions",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a150c": {
+    "length": 27,
+    "sha1": "f41f5c8fcaa86eeeccc8056ac03d7b4bbe2be7e6",
+    "en": "Super Trinities",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1528": {
+    "length": 19,
+    "sha1": "80e932df78410a0aad1a58112beb55d9acf1024f",
+    "en": "The Commandos",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a153c": {
+    "length": 23,
+    "sha1": "2eefef067c981b6ae7dbad2702c29e332376f165",
+    "en": "Combat Ninjas",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1554": {
+    "length": 19,
+    "sha1": "a82f7a7a2f94995f5a56c00c69c085ffb3e196e6",
+    "en": "Team Soldier",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1568": {
+    "length": 23,
+    "sha1": "9ec8dac207198138e3daf6745d92ee92e929cfcd",
+    "en": "The Gladiators",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1580": {
+    "length": 19,
+    "sha1": "976a3ec2cdb202e6d0ecb40455cbca8af9db0876",
+    "en": "Bad Tie-Up",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1594": {
+    "length": 27,
+    "sha1": "a2ce1b32d84ec9c2be6c0cbde9e694faaaabea2d",
+    "en": "Blood Association",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a15b0": {
+    "length": 27,
+    "sha1": "a2d778d6c318b4c35b48ae6ef0a8ea826e3898c0",
+    "en": "Bad Association",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a15cc": {
+    "length": 27,
+    "sha1": "c5afeb865d602a97fff0e7f720d2957c6d909d7e",
+    "en": "Blood Agreement",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a15e8": {
+    "length": 23,
+    "sha1": "ce3c12ecc90bf403dde227e15f693f5866f48ace",
+    "en": "Bad Agreement",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89a1600": {
+    "length": 23,
+    "sha1": "b4c97a438b9ca677e1b23f5bab88662bb5890e96",
+    "en": "Muscle Millennium",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1618": {
+    "length": 31,
+    "sha1": "574c979205eecc80e9272da29d2fa2339949cd89",
+    "en": "Texas Cloverleaf",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1638": {
+    "length": 23,
+    "sha1": "0ee3983ce79e029556f030b53a454f917446e05e",
+    "en": "Ice Rock Driver",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1650": {
+    "length": 15,
+    "sha1": "e024760759a7e287f0aa54076736dd1eefc3aeeb",
+    "en": "Savanna Heat",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1660": {
+    "length": 19,
+    "sha1": "40ac9b78c1c3a4f825eb7e9d36f4097e7ca34952",
+    "en": "Big Ben Edge",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1674": {
+    "length": 19,
+    "sha1": "b153665a09c9ec7e56a66af5d72048404232c984",
+    "en": "Red Rain of Berlin",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1688": {
+    "length": 27,
+    "sha1": "8e0dc1151c1789bed8db07ec06e0c3d586932d72",
+    "en": "Blast to Stallion Drop",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a16a4": {
+    "length": 35,
+    "sha1": "8665811aaf1b466cef342b065851432772ca0c04",
+    "en": "Ultimate Scar Buster",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a16c8": {
+    "length": 11,
+    "sha1": "4ae6e326b4bc1125468cecd932cfa03887d38e82",
+    "en": "Bell Split",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a16d4": {
+    "length": 23,
+    "sha1": "c91c4a7cef87b8d68b14566b97795bfbfae487d0",
+    "en": "Shooting Arrow",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a16ec": {
+    "length": 19,
+    "sha1": "b91dc9955ebf99fde98c4799df4cd160695c55e2",
+    "en": "Muscle Spark",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1700": {
+    "length": 23,
+    "sha1": "d3c1312e045a0f99767d60133cbe9612db7240a1",
+    "en": "Spinning Toe Hold",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1718": {
+    "length": 11,
+    "sha1": "bb6d77b2a84e432e25d3a0721a3f75103d1c8fc5",
+    "en": "Kowloon",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1724": {
+    "length": 19,
+    "sha1": "98de5baa7e4ae273f4c80553abdfd55d3d62d048",
+    "en": "Chojin Cross Drop",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1738": {
+    "length": 19,
+    "sha1": "20cb9ab77561a89628f9ac84f4eed9a74da00252",
+    "en": "Robin Special",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a174c": {
+    "length": 15,
+    "sha1": "4552bacbc739ab4ab642e1b4af4002d720ab5b96",
+    "en": "Hell Tour",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a175c": {
+    "length": 27,
+    "sha1": "cb8973279d3c0c39349d56c8277dafc48aae3be5",
+    "en": "Twin Screwdriver",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1778": {
+    "length": 19,
+    "sha1": "050ab8196dc568adb3c875923963c0af6236734c",
+    "en": "Spiderweb Bind",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a178c": {
+    "length": 27,
+    "sha1": "3837eef7f8f9ea0b1b896c1e9cb6cf25633578d9",
+    "en": "Shooting Rifle",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a17a8": {
+    "length": 23,
+    "sha1": "0490f8a64bf34d7fc092dcc276f8d5760038e99d",
+    "en": "Improved Ashura Buster",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a17c0": {
+    "length": 51,
+    "sha1": "cf9e1c7370fc839cea8e595195b564e83f99b8ef",
+    "en": "Maple Deathlock + Canadian Backbreaker",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a17f4": {
+    "length": 19,
+    "sha1": "8d7373087e48ab80483b88fac1729fad0f8def99",
+    "en": "Touchdown of Glory",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1808": {
+    "length": 19,
+    "sha1": "e9c6b6f75f7d1dc5fb2f8bd07e4899f760cbd993",
+    "en": "Black Hole Suction",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a181c": {
+    "length": 19,
+    "sha1": "5910042893b11968fbf211721ec8d698606ff893",
+    "en": "Space Rush",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1830": {
+    "length": 11,
+    "sha1": "399e7cbdbae6021e553b5389bfc8e1a4f60c3cd6",
+    "en": "Palm Twist",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a183c": {
+    "length": 19,
+    "sha1": "ed22eb728e36763c3a1d844e085a8dc1a973bb61",
+    "en": "Apache War Cry",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1850": {
+    "length": 63,
+    "sha1": "e1567241cf697c2cef543ec8717603eb13881c9d",
+    "en": "Magnetic Quarrel Bomber to Double Leg Suplex",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1890": {
+    "length": 23,
+    "sha1": "585b817545351237dd477bb796344880a83cd57e",
+    "en": "Megaton King Drop",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a18a8": {
+    "length": 27,
+    "sha1": "3865ca5542909df10554aa69bb8b1098da1b56ba",
+    "en": "Triple Beefcake",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a18c4": {
+    "length": 15,
+    "sha1": "3c55086084e110e24efb99a2603d94313eb107fc",
+    "en": "Nine Hell Seals",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a18d4": {
+    "length": 15,
+    "sha1": "f7bfb075b8625a204868d41532f5f9476d3a3651",
+    "en": "Cursed Roller",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a18e4": {
+    "length": 47,
+    "sha1": "fdc935d2cc63d69c8de897e4eca20bed2b93f5fd",
+    "en": "Quarrel Bomber to Double Leg Suplex",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1914": {
+    "length": 35,
+    "sha1": "f482a9b05070fc77304b58ea548c424a6bda5702",
+    "en": "Hurricane Mixer's Death Course",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1938": {
+    "length": 19,
+    "sha1": "74098ec767aefdabe6a15b2bf6d5dbba8a6a7a5a",
+    "en": "Iron Claw",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a194c": {
+    "length": 19,
+    "sha1": "576b2672c318aa29f3f500a7fd2130f6fecec1fa",
+    "en": "Killer Keylock",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1960": {
+    "length": 19,
+    "sha1": "813fbcd41fbf2f7ac1eebaf44224449afc23b1d1",
+    "en": "The Turbulence",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1974": {
+    "length": 23,
+    "sha1": "940ddddf09c230bf326fdd6c0527b73a2670d1f5",
+    "en": "Torture Slash",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a198c": {
+    "length": 19,
+    "sha1": "8cbc505e6c6e525e8cbd2dd860bfb2a693d4614c",
+    "en": "Muscle Millennium",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a19a0": {
+    "length": 27,
+    "sha1": "ff4f3859710fe9cd5fea250fe9516564203f68b7",
+    "en": "Ataru's Muscle Spark",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a19bc": {
+    "length": 19,
+    "sha1": "aad18fd47b9af3c4ae4cb476d6363cda5e8e2d5a",
+    "en": "Four-Point Screw",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a19d0": {
+    "length": 23,
+    "sha1": "637dead23716b02ad3a5faac79f3aa1baf405f06",
+    "en": "Kendama Headbutt",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a19e8": {
+    "length": 15,
+    "sha1": "596caa3a482480d723d1eb5acb1f9dfbdb094726",
+    "en": "Cross Bomber",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a19f8": {
+    "length": 19,
+    "sha1": "61ea866a8d62beffab88c5de6c1e50afaa56ab39",
+    "en": "Double German",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1a0c": {
+    "length": 35,
+    "sha1": "2f33838392d15c286a81eb8a0ba7f700fda5b5a8",
+    "en": "Rainbow Bridge Suplex",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1a30": {
+    "length": 35,
+    "sha1": "0bcc1d7a44f2ac7ed7ea5063884337768fd87b6a",
+    "en": "Buster Variation Part 6",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1a54": {
+    "length": 23,
+    "sha1": "98a7d7cf40c8b652f9597a649710d3e04251c36d",
+    "en": "Long Horn Train",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1a6c": {
+    "length": 19,
+    "sha1": "422c56f4af1a4d8e1fe96c2c5ebcb786f0668f32",
+    "en": "M&K Connection",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1a80": {
+    "length": 27,
+    "sha1": "0dc6e7f24f00d8e9f8729ff73e9f9a19ed5a7df3",
+    "en": "Muscle Collaboration",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1a9c": {
+    "length": 23,
+    "sha1": "2a743a47542efcc1196cd80791033de8d9c03178",
+    "en": "Texas El Dorado",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1ab4": {
+    "length": 15,
+    "sha1": "250c525fc3074210a42ed15bb315502676e19c63",
+    "en": "Thames Torrent",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1ac4": {
+    "length": 19,
+    "sha1": "d57cf99b9e064e3e27663905f1c84e41cd4dfc5f",
+    "en": "Berlin Red Deluge",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1ad8": {
+    "length": 23,
+    "sha1": "ecb4a22610c2fe80409947771cef917bc548d2d1",
+    "en": "Hell Combination",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1af0": {
+    "length": 19,
+    "sha1": "efd685869379fd4d9e6d220c7db9442c6c0faeeb",
+    "en": "Magnet Storm Crash",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1b04": {
+    "length": 35,
+    "sha1": "e33ccdf9ef05463547a95555b9ca718fb3976ddd",
+    "en": "Shooting Lucky Strike",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1b28": {
+    "length": 23,
+    "sha1": "c9c38c428d8489e5984f3874444fa58465663e30",
+    "en": "Muscle Docking",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1b40": {
+    "length": 23,
+    "sha1": "7a7c4ae0dd5a6483783655dd19da50ad9a042bea",
+    "en": "Tower of Babel",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1b58": {
+    "length": 35,
+    "sha1": "80033887c6276f5c73139aff90a5f5ad31f97317",
+    "en": "North American Corporation",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1b7c": {
+    "length": 19,
+    "sha1": "6bc89ba09cd271d8eb4a2693bcd931124a782d0a",
+    "en": "4-D Fusion",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1b90": {
+    "length": 31,
+    "sha1": "3d71b2386130b114f9e5978df89073625b140920",
+    "en": "Most Dangerous Rush",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1bb0": {
+    "length": 11,
+    "sha1": "46d5adcfe37e2134aba2b5cad86c27ad7af00f64",
+    "en": "In Sync",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1bbc": {
+    "length": 11,
+    "sha1": "11a2dbdc5378b0b05a10a34c24d0e03207ef48e9",
+    "en": "Devil Heart",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1bc8": {
+    "length": 15,
+    "sha1": "d299336e06e3ae9175291ef126904408429af36c",
+    "en": "Duet Enzuigiri",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1bd8": {
+    "length": 23,
+    "sha1": "93f5e5b11738e3531f6ac3ee33b2488b03c09c15",
+    "en": "Skull Castanets",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1bf0": {
+    "length": 19,
+    "sha1": "d7ee57ce3934c7b7a696ba203ae1f721a4b74e92",
+    "en": "Mask the End",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a1c04": {
+    "length": 15,
+    "sha1": "797083c42d1f14255c16c0b182df062779d32980",
+    "en": "Hell Screw",
+    "category": "finisher",
+    "encoding": "cp932"
+  },
+  "0x89a4c64": {
+    "length": 11,
+    "sha1": "6dbaf89b4efcfba29c95efc315769980c0149a65",
+    "en": "Tag!",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89a4cfc": {
+    "length": 11,
+    "sha1": "a5ea09b78477e0a32849a5f12d97acfe9c43f7d8",
+    "en": "%3d wins",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89a4d28": {
+    "length": 15,
+    "sha1": "fe7167c65b86b66cbb0f2558d1c0f7a99ded3020",
+    "en": "Denen Coliseum",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89a4d38": {
+    "length": 7,
+    "sha1": "49bdf4548f5c915e61b62d5be7aee4558518b99d",
+    "en": "Shinobu",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89a4d40": {
+    "length": 19,
+    "sha1": "8efb7b451c5969c0ec90b89085971da03c9f69c7",
+    "en": "Grand Canyon",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89a4d54": {
+    "length": 15,
+    "sha1": "68b849e2e7bb69658221071950e82328f6575d4d",
+    "en": "Five Rings",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89a4d64": {
+    "length": 15,
+    "sha1": "650d04cdcf4adee08fe5fb4a0fede490506fd71e",
+    "en": "Japan Alps",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89a4d74": {
+    "length": 23,
+    "sha1": "b179dcc392a8c5d7dded1a6c747664ccbcd229c9",
+    "en": "Tournament Mountain",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89a4d8c": {
+    "length": 15,
+    "sha1": "eadd7298d0e7502f6f7b232013d9ff5d43f047df",
+    "en": "Colosseum",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89a5418": {
+    "length": 55,
+    "sha1": "89efa4dc0166f6e7186ea900c5a921f80b57c050",
+    "en": "Kinnikuman Muscle Generations",
+    "category": "save",
+    "encoding": "utf8"
+  },
+  "0x89a5450": {
+    "length": 63,
+    "sha1": "5c2987f5ca3550fc43a88ca046f04da19efbafc3",
+    "en": "Fighters: %d\nKinkeshi completion: %03d\uff05",
+    "category": "save",
+    "encoding": "cp932"
+  },
+  "0x89ab4a8": {
+    "length": 11,
+    "sha1": "b8be441222c9429d7b40555d53e732c27cf76c84",
+    "en": "No data",
+    "category": "collection",
+    "encoding": "cp932"
+  },
+  "0x89ab530": {
+    "length": 15,
+    "sha1": "c1439931e98e7e315e06520935fdce1e37c3c950",
+    "en": "Ilyukhin",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab540": {
+    "length": 15,
+    "sha1": "86de7182dd94e475b9f857ebce3ac740de636a7d",
+    "en": "Goldman",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab550": {
+    "length": 11,
+    "sha1": "a35d36987d8aad5d37b3195beaa8480e0ac3ca73",
+    "en": "Jade\t",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab55c": {
+    "length": 19,
+    "sha1": "2175c9bb72063cf02dac46a92ae1abb7c65a7bd0",
+    "en": "Check Mate",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab570": {
+    "length": 15,
+    "sha1": "43025eaf5ceabacf7bbb26ce2e995ecb0cef7afe",
+    "en": "Scarface",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab580": {
+    "length": 11,
+    "sha1": "84495ed8f758008b662fc830431ac83b2af7d435",
+    "en": "Hanzo\t",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab58c": {
+    "length": 15,
+    "sha1": "c64f42900f933c28041b6aa49096ef0470cfd177",
+    "en": "Bone Cold",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab59c": {
+    "length": 15,
+    "sha1": "4fce050e5b42a1cb47f807434db7e6004c02e4c6",
+    "en": "Ramenman",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab5ac": {
+    "length": 15,
+    "sha1": "9d48da63a582640e07de35f9858d8a8a2de77cd8",
+    "en": "The Ninja\t",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab5bc": {
+    "length": 19,
+    "sha1": "9e8b41b3e37b2d06327e7fa7bfd43e9f6ba73122",
+    "en": "Prince Kamehame",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab5d0": {
+    "length": 11,
+    "sha1": "0902e11e5d21eed7a3390682f33158cb6be77074",
+    "en": "Barracuda\t",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab5dc": {
+    "length": 23,
+    "sha1": "ec4057d4b781942bd4a67c220fe7bc25f9ff59f7",
+    "en": "Battle Suguru",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab5f4": {
+    "length": 7,
+    "sha1": "0216e2075ced1b06a35636254caf5881383768a0",
+    "en": "Brawl\t",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab5fc": {
+    "length": 27,
+    "sha1": "8d5b1127dc71ea0f483444a2708198b8dae41adb",
+    "en": "Possessed Buffaloman",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab618": {
+    "length": 31,
+    "sha1": "00de59bb23b674096344c97373e3fe291d4f2d12",
+    "en": "Mantaro (New Outfit)",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab638": {
+    "length": 7,
+    "sha1": "a3695ec6b2a9968186e94602a643d9bf86459638",
+    "en": "Chloe",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab640": {
+    "length": 11,
+    "sha1": "c64673b2dbaaccc20e48dcdda2001ff75111c64f",
+    "en": "Mayumi",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab64c": {
+    "length": 7,
+    "sha1": "3ba83ac118392af0ac2e829f8fc8665e9e8e5e29",
+    "en": "Chair",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab654": {
+    "length": 15,
+    "sha1": "51992a6f21376fb4ca844a14dff677e92ef60edc",
+    "en": "Sunshine",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab664": {
+    "length": 19,
+    "sha1": "8a658621dde964d8531ec20dc946699075e37ee3",
+    "en": "Neptune King",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab678": {
+    "length": 19,
+    "sha1": "7c4a1c1958bd053d0f1fcf10117c1a188a81f101",
+    "en": "Screw Kid",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab68c": {
+    "length": 11,
+    "sha1": "76f5d6814438bdee76bcef35b921343cfe0f8caf",
+    "en": "Kendaman",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab698": {
+    "length": 19,
+    "sha1": "358a2c07f8db8ecbddc0469786dad79cbdb541c1",
+    "en": "Canadianman",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab6ac": {
+    "length": 15,
+    "sha1": "204f4f72ee556afac241fd95801a4f2f8c814a31",
+    "en": "Specialman",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab6bc": {
+    "length": 15,
+    "sha1": "da98c84e6756644f2d766520afbf42d6d1fc70fa",
+    "en": "Black Hole",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab6cc": {
+    "length": 11,
+    "sha1": "951cacefedd66d7552c94cfb5ddad24d9110a306",
+    "en": "Pentagon",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab6d8": {
+    "length": 19,
+    "sha1": "04eab945bb534eec685e4c7997885701453e0be8",
+    "en": "Neptuneman",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab6ec": {
+    "length": 19,
+    "sha1": "eec58600ce8e22017fa147cc985bba2fba1faef4",
+    "en": "Big the Budo",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab700": {
+    "length": 27,
+    "sha1": "54b36ebc926399112b0723edb0a2712673bc1c6c",
+    "en": "Kinnikuman Great II",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab71c": {
+    "length": 11,
+    "sha1": "bfbda3942242d73b7c13d6a0aa989813f52a72b3",
+    "en": "AkumaShogun",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab728": {
+    "length": 31,
+    "sha1": "09305645f34f083465af215b25e890b4a112ca19",
+    "en": "Ricardo (Lord of Darkness)",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab748": {
+    "length": 11,
+    "sha1": "f58f7afc73f254a4d4063e6fa1f2320e8989f9db",
+    "en": "Kinkotsuman",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ab754": {
+    "length": 23,
+    "sha1": "05f7cc9273f70e1b2aa53f19e38d2bab935dcec8",
+    "en": "Kinnikuman Soldier",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89ac9e0": {
+    "length": 27,
+    "sha1": "8f1da51fcdf313a6e0071200c9e0851aa1ec4ae1",
+    "en": "View Collection",
+    "category": "collection",
+    "encoding": "cp932"
+  },
+  "0x89ac9fc": {
+    "length": 15,
+    "sha1": "0c30e3d931b2b5d814aa9392356874f66f4e2bba",
+    "en": "Free Chojin",
+    "category": "collection",
+    "encoding": "cp932"
+  },
+  "0x89ae1fc": {
+    "length": 11,
+    "sha1": "8baea9c56dfd1a94876194d10dd0cf113f720b2a",
+    "en": "Start",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae208": {
+    "length": 19,
+    "sha1": "4e76ffb5db0eee10b19825c9d05acbfe82d566e2",
+    "en": "Stage",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae21c": {
+    "length": 11,
+    "sha1": "5e72c97f5248663fd76e47908f14b03787316884",
+    "en": "Time",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae228": {
+    "length": 11,
+    "sha1": "52f624e718d4b937105fbf4d618f12eda261d402",
+    "en": "Rounds",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae234": {
+    "length": 7,
+    "sha1": "0da1d5781802a3ef89fd4b05c5d5d875b5c9d4de",
+    "en": "Ring",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae23c": {
+    "length": 7,
+    "sha1": "e317be69cb3178e417ca3e80b9fbf3132db45b87",
+    "en": "Ropes",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae244": {
+    "length": 15,
+    "sha1": "8ab3d6a2017b0e20d30930a648af872c22c9c63e",
+    "en": "CPU Level",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae254": {
+    "length": 11,
+    "sha1": "52d9013c2a0065793c829a708f2dbe8e4f234a4d",
+    "en": "Random",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89ae260": {
+    "length": 15,
+    "sha1": "fe7167c65b86b66cbb0f2558d1c0f7a99ded3020",
+    "en": "Denen Coliseum",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89ae270": {
+    "length": 7,
+    "sha1": "49bdf4548f5c915e61b62d5be7aee4558518b99d",
+    "en": "Shinobu",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89ae278": {
+    "length": 19,
+    "sha1": "8efb7b451c5969c0ec90b89085971da03c9f69c7",
+    "en": "Grand Canyon",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89ae28c": {
+    "length": 15,
+    "sha1": "68b849e2e7bb69658221071950e82328f6575d4d",
+    "en": "Five Rings",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89ae29c": {
+    "length": 15,
+    "sha1": "650d04cdcf4adee08fe5fb4a0fede490506fd71e",
+    "en": "Japan Alps",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89ae2ac": {
+    "length": 23,
+    "sha1": "b179dcc392a8c5d7dded1a6c747664ccbcd229c9",
+    "en": "Tournament Mountain",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89ae2c4": {
+    "length": 15,
+    "sha1": "eadd7298d0e7502f6f7b232013d9ff5d43f047df",
+    "en": "Colosseum",
+    "category": "stage",
+    "encoding": "cp932"
+  },
+  "0x89ae2d4": {
+    "length": 7,
+    "sha1": "f1074f842be1ae083eeb70f6bfc3ba158557a367",
+    "en": "30 min",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae2dc": {
+    "length": 7,
+    "sha1": "98b221e3832ce48fd8effd48e9d6bd58c6ac71fa",
+    "en": "60 min",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae2e4": {
+    "length": 7,
+    "sha1": "811c7049ffff52c59e7c7ffdfd91986ece15557d",
+    "en": "No cap",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae2ec": {
+    "length": 11,
+    "sha1": "b8dcbd4d9242f6e500b24a5618d494667a3a6688",
+    "en": "1 round",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae2f8": {
+    "length": 11,
+    "sha1": "1ac8a2a17bd2b913a96cdd3575bdae9a903b869a",
+    "en": "3 rounds",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae304": {
+    "length": 7,
+    "sha1": "7f96f9603944cc06ad11ba61d01952675e545b88",
+    "en": "Dummy",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae30c": {
+    "length": 7,
+    "sha1": "675c6067f7ac25fd1a0c7725d973036a0d595ec4",
+    "en": "Normal",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae314": {
+    "length": 15,
+    "sha1": "28913d646a0f79db8a588064278851fad9d74f17",
+    "en": "Concrete",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae324": {
+    "length": 7,
+    "sha1": "673f2c47654634e855111037fd82d9e9177b1915",
+    "en": "Ice",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae32c": {
+    "length": 11,
+    "sha1": "e37c57cdc8571150861ca48d0c468c5938d11185",
+    "en": "Barbed",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae338": {
+    "length": 7,
+    "sha1": "e7eec07351037abefbb02620d5b4252b789f8962",
+    "en": "Shock",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae340": {
+    "length": 11,
+    "sha1": "a3b243fc1da02897bcf8a0dc554e1eaef2a20dfd",
+    "en": "Easy",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae34c": {
+    "length": 7,
+    "sha1": "c770685c42a015deda81f20b7cfde55881edd044",
+    "en": "Normal",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89ae354": {
+    "length": 11,
+    "sha1": "8b74c6bf2b114d1ce308d0ff5adede105ee8378b",
+    "en": "Hard",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89af6c8": {
+    "length": 51,
+    "sha1": "53d99775df6fb8100b6a7ee718201bbb41ec442e",
+    "en": "Can I really take Great's place?",
+    "category": "tournament",
+    "encoding": "cp932"
+  },
+  "0x89af6fc": {
+    "length": 51,
+    "sha1": "feb8345139b271c93c86ae6f357af3095048e463",
+    "en": "Gah! Neptuneman under Budo's mask?!",
+    "category": "tournament",
+    "encoding": "cp932"
+  },
+  "0x89af730": {
+    "length": 47,
+    "sha1": "6ef9601ee1c808f53f0483de4687537fff143793",
+    "en": "Take a good look! This is the second Great!",
+    "category": "tournament",
+    "encoding": "cp932"
+  },
+  "0x89af760": {
+    "length": 51,
+    "sha1": "7dbb95c47858a16a8ac3aca59ee72247a0c1f6db",
+    "en": "Let the semifinalists draw for matchups!",
+    "category": "tournament",
+    "encoding": "cp932"
+  },
+  "0x89b02b4": {
+    "length": 35,
+    "sha1": "a4e7e5c2ef347a6d79a477b7a0f490dc80dc682b",
+    "en": "Fight another player wirelessly.",
+    "category": "network",
+    "encoding": "cp932"
+  },
+  "0x89b6e1c": {
+    "length": 7,
+    "sha1": "b23a0b26b613b614887d89de4df4b479315f980d",
+    "en": "Name",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6e24": {
+    "length": 11,
+    "sha1": "2fd4d234cb9ce6d3e6556284631dea33f4aa89dd",
+    "en": "Locked",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6e30": {
+    "length": 11,
+    "sha1": "155c35e5fd7b5f9138af97268b44735dbff11ba6",
+    "en": "Unlocked",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6e3c": {
+    "length": 11,
+    "sha1": "ba3bba5f89b4358a64467bca29c175633f9f1e7a",
+    "en": "Blocked",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6e48": {
+    "length": 11,
+    "sha1": "2c6ba6dd37d16deff1a67477af9a2ac6c1dff4ff",
+    "en": "Ready",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6f58": {
+    "length": 15,
+    "sha1": "fdf2d6207374143c2a1db7d6d1975a061f9a6dd7",
+    "en": "Status",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6f68": {
+    "length": 15,
+    "sha1": "3d4cb90b2a5ed578ca1c9abd699e44ea3d84c25a",
+    "en": "Requires",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6f78": {
+    "length": 7,
+    "sha1": "8dd189d099aad8e677b484d97ab78663aa864c47",
+    "en": "Free",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6f80": {
+    "length": 7,
+    "sha1": "44f812c85dc89d4f55982a0c3bce1bc9b092a8da",
+    "en": "Locked",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6f88": {
+    "length": 11,
+    "sha1": "03d9704266778e3e8f17d9f904c98945dd14b8e7",
+    "en": "None",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6f94": {
+    "length": 11,
+    "sha1": "719ccc3c6215a1d277128a07dee464a70bb30bcd",
+    "en": "GOT IT!",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6fa0": {
+    "length": 43,
+    "sha1": "849714c584671709e2704d49ed4352ee5846f77c",
+    "en": "Press Triangle! Hee hee hee!",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b6fcc": {
+    "length": 31,
+    "sha1": "b5e8275fc13091afb1c7a27cef4afa2272f84eb8",
+    "en": "Press Triangle...",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b71e0": {
+    "length": 11,
+    "sha1": "719ccc3c6215a1d277128a07dee464a70bb30bcd",
+    "en": "GOT IT!",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b7358": {
+    "length": 19,
+    "sha1": "e4a547628e4be95e0dcb365b02071c73ad70232b",
+    "en": " unlocked!",
+    "category": "unlock",
+    "encoding": "cp932"
+  },
+  "0x89b83f4": {
+    "length": 15,
+    "sha1": "7fd0a7bc4053eebda8dda38947626ae7543b5b64",
+    "en": "Singles",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b8404": {
+    "length": 15,
+    "sha1": "9109cdb4704698528d821e624d69effc78b6485f",
+    "en": "Tag Team",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b8414": {
+    "length": 19,
+    "sha1": "2f09b0f8c5a23362ffb9613643adbf9e914ceeda",
+    "en": "Tournament",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b8428": {
+    "length": 23,
+    "sha1": "028b47a7c9c189aa5fdd6f8dbe8ef570462e14be",
+    "en": "Elimination",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b8440": {
+    "length": 19,
+    "sha1": "23cab74352cb48fa864e8cbc72b67adc00e1a3c3",
+    "en": "Survival",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b8454": {
+    "length": 23,
+    "sha1": "e38eadb6beeb57f2b319a6a6bab737a6b739f77d",
+    "en": "Singles Tournament",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b846c": {
+    "length": 19,
+    "sha1": "9d40bb78b0dc7011e278f6b0a610d1608f9cebb0",
+    "en": "Tag Tournament",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b8480": {
+    "length": 19,
+    "sha1": "29cbd84d3d357261e1ab367061f64ce54b0a809e",
+    "en": "Tournament Dummy",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b8494": {
+    "length": 7,
+    "sha1": "7593cdfb33330f459cc5747d8b80f6650df1a2e7",
+    "en": "4",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b849c": {
+    "length": 7,
+    "sha1": "5748037e1fd59473e3e2fe3534f744edabf87498",
+    "en": "6",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b84a4": {
+    "length": 7,
+    "sha1": "8c7a70177f2edac8a827a8447beca4d85e2f49e6",
+    "en": "8",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b84ac": {
+    "length": 19,
+    "sha1": "f7906e9ee3e9d61efc59fe4f774f2ff469b41ce9",
+    "en": "Entry Dummy",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b84c0": {
+    "length": 23,
+    "sha1": "5d5ccc8c0d5695d8fe3b1e1961823864a7efeee0",
+    "en": "1P vs CPU",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b84d8": {
+    "length": 23,
+    "sha1": "f12453628bf7c66794bcd8d83c40fea8de6b7fd6",
+    "en": "CPU vs CPU",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b84f0": {
+    "length": 19,
+    "sha1": "8c6508d865d6e83d1b00eeec5471a229ee6b8701",
+    "en": "Control Dummy",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89b8828": {
+    "length": 11,
+    "sha1": "8baea9c56dfd1a94876194d10dd0cf113f720b2a",
+    "en": "Start",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89b8834": {
+    "length": 19,
+    "sha1": "4e76ffb5db0eee10b19825c9d05acbfe82d566e2",
+    "en": "Stage",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89b8848": {
+    "length": 11,
+    "sha1": "5e72c97f5248663fd76e47908f14b03787316884",
+    "en": "Time",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89b8854": {
+    "length": 11,
+    "sha1": "dd7d7795d2241aea8e7219480e453d8d973c27ab",
+    "en": "Rounds",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89b8860": {
+    "length": 7,
+    "sha1": "0da1d5781802a3ef89fd4b05c5d5d875b5c9d4de",
+    "en": "Ring",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89b8868": {
+    "length": 7,
+    "sha1": "e317be69cb3178e417ca3e80b9fbf3132db45b87",
+    "en": "Ropes",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89b8870": {
+    "length": 15,
+    "sha1": "8ab3d6a2017b0e20d30930a648af872c22c9c63e",
+    "en": "CPU Level",
+    "category": "settings",
+    "encoding": "cp932"
+  },
+  "0x89bc6c8": {
+    "length": 19,
+    "sha1": "433747b29c15709a84790547bd4d8ed31e66bdc6",
+    "en": "Muscle Brothers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89bc6dc": {
+    "length": 19,
+    "sha1": "c120337bc8510487b03af03c03cfbbda66d9490f",
+    "en": "4-D Duo",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89bc6f0": {
+    "length": 31,
+    "sha1": "138ad4b9a40ef359bcec466b5453cf08d6dea78f",
+    "en": "Most Dangerous Duo",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89bc710": {
+    "length": 19,
+    "sha1": "fc67e4defd7c32c5704a4337256ba205e1bb9be6",
+    "en": "20 Million Powers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89bc724": {
+    "length": 15,
+    "sha1": "a15d4cc45220f60dbd0b2b6c893d332b36906fe2",
+    "en": "Master & Pupil",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89bc734": {
+    "length": 23,
+    "sha1": "94195bd496b8b458f7118ba45ae4fbfbcd83d754",
+    "en": "Hell Missionaries",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89bc74c": {
+    "length": 19,
+    "sha1": "843dc825893fff10378743a16f24ce51e5654928",
+    "en": "New Machineguns",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89bc760": {
+    "length": 19,
+    "sha1": "95b1dbc121db4ac79902ed5f22a9b56effabdb39",
+    "en": "Big Bombers",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89bc774": {
+    "length": 15,
+    "sha1": "3dd470f7652cc086fabac7f1b4aadbb866972b8a",
+    "en": "Killer Games",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89bc784": {
+    "length": 23,
+    "sha1": "b427ba374516a86179d22a7c236b5a64b70a1a22",
+    "en": "Stray Devils",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89bc79c": {
+    "length": 19,
+    "sha1": "2731950f899d9a3fd6d5717f96645e4e957d29bf",
+    "en": "Machineguns",
+    "category": "team",
+    "encoding": "cp932"
+  },
+  "0x89bc7b0": {
+    "length": 7,
+    "sha1": "3ba83ac118392af0ac2e829f8fc8665e9e8e5e29",
+    "en": "Chair",
+    "category": "unlock name",
+    "encoding": "cp932"
+  },
+  "0x89bede0": {
+    "length": 11,
+    "sha1": "8baea9c56dfd1a94876194d10dd0cf113f720b2a",
+    "en": "Start",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89bedec": {
+    "length": 11,
+    "sha1": "20570f610c3fa571df68ab9377d3eb52e72c3be1",
+    "en": "Settings",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89bedf8": {
+    "length": 23,
+    "sha1": "7cc547567b24b3caccfc2a3ad49a23030a78ebbf",
+    "en": "Command Menu Dummy",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89bee10": {
+    "length": 11,
+    "sha1": "b36c98569a90e3e4c91c610a1a0b07d6b74fc237",
+    "en": "Skip",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89bee1c": {
+    "length": 11,
+    "sha1": "3a637ff3e5c828c75bcda210bb06273f89afb860",
+    "en": "Watch",
+    "category": "battle",
+    "encoding": "cp932"
+  },
+  "0x89acf74": {
+    "length": 47,
+    "sha1": "1abfe171b0a4a2b6b921c36535b410d43d3d4635",
+    "en": "This battle requires 2 Kinkeshi.",
+    "category": "network",
+    "encoding": "cp932"
+  },
+  "0x89acfa4": {
+    "length": 47,
+    "sha1": "e7b7d540407af2206c89822ddd180e52e3b23821",
+    "en": "This battle requires 1 Kinkeshi.",
+    "category": "network",
+    "encoding": "cp932"
+  },
+  "0x89ad148": {
+    "length": 47,
+    "sha1": "e7b7d540407af2206c89822ddd180e52e3b23821",
+    "en": "This battle requires 1 Kinkeshi.",
+    "category": "network",
+    "encoding": "cp932"
+  },
+  "0x89ad6a0": {
+    "length": 47,
+    "sha1": "9caec74c4a9b056ba93cfa46b691b3740cfa140b",
+    "en": "This battle requires 5 Kinkeshi.",
+    "category": "network",
+    "encoding": "cp932"
+  },
+  "0x89ad99c": {
+    "length": 47,
+    "sha1": "9caec74c4a9b056ba93cfa46b691b3740cfa140b",
+    "en": "This battle requires 5 Kinkeshi.",
+    "category": "network",
+    "encoding": "cp932"
+  },
+  "0x89ad178": {
+    "length": 35,
+    "sha1": "6a73f8c5898b8a07c9cd66d8146211e0a6c5a712",
+    "en": "Waiting for your opponent...",
+    "category": "network",
+    "encoding": "cp932"
+  },
+  "0x89ad5a0": {
+    "length": 35,
+    "sha1": "6a73f8c5898b8a07c9cd66d8146211e0a6c5a712",
+    "en": "Waiting for your opponent...",
+    "category": "network",
+    "encoding": "cp932"
+  },
+  "0x89ad9ec": {
+    "length": 35,
+    "sha1": "6a73f8c5898b8a07c9cd66d8146211e0a6c5a712",
+    "en": "Waiting for your opponent...",
+    "category": "network",
+    "encoding": "cp932"
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "S000": {
+    "sha1": "c85a73032558c7dd808cc91c13d5e593d0f970bb",
+    "offset": 360,
+    "en": "What?! Do you know who this is?!"
+  },
+  "S001": {
+    "sha1": "805081974f5a33a451e0bcd652bce125793c5a2c",
+    "offset": 401,
+    "en": "You think that team can win, fool?!"
+  },
+  "S002": {
+    "sha1": "04f0ed35d30ca3937e1beb52b03e28690cca0667",
+    "offset": 450,
+    "en": "Ha ha! Still wet behind the ears!"
+  },
+  "S003": {
+    "sha1": "197bba3a70e8e2e99bb57c9141f88dc5ec63c412",
+    "offset": 467,
+    "en": "Down with Kinnikuman!"
+  },
+  "S004": {
+    "sha1": "491956887b101f5393085ff587155fcd4c31d93f",
+    "offset": 488,
+    "en": "Let's go, Kinnikuman!"
+  },
+  "S005": {
+    "sha1": "c262d34dc32edf7a6f84edf5a88aadeeddb93696",
+    "offset": 515,
+    "en": "I still aim to beat Kinnikuman!"
+  },
+  "S006": {
+    "sha1": "9e029d8f7aace582cf841421669ab91715a64eaf",
+    "offset": 550,
+    "en": "Master & Pupil... A tough pair to beat."
+  },
+  "S007": {
+    "sha1": "6d26feae7bd6ec6e7fbdb219c703f6998b132301",
+    "offset": 585,
+    "en": "Today I win, Kinnikuman!"
+  },
+  "S008": {
+    "sha1": "3a6b7d9a29ae2a291ee1482ef47887bfd994120d",
+    "offset": 626,
+    "en": "Come at me any way you like!"
+  },
+  "S009": {
+    "sha1": "d0eef5bd14b9a3655db37b18b4ee62e2b0c1eaf7",
+    "offset": 661,
+    "en": "Magnet Power will crush your GUTS!"
+  },
+  "S010": {
+    "sha1": "b4663e3c689411882b9bcac760f4a13d64489e97",
+    "offset": 712,
+    "en": "Shut your big mouth!"
+  },
+  "S011": {
+    "sha1": "e6424c958b29bb3ab7a17efc0f35fa4a871b7228",
+    "offset": 737,
+    "en": "I'm not the Terryman you knew!"
+  },
+  "S012": {
+    "sha1": "2a047cadccdafb6d37ace7338795cea9ac10b154",
+    "offset": 774,
+    "en": "Master! Leave this to me!"
+  },
+  "S013": {
+    "sha1": "c0fdc69ca09230a756e6decd9778530fc2171483",
+    "offset": 807,
+    "en": "We'll show you our power!"
+  },
+  "S014": {
+    "sha1": "1bc4c02b45da1f0f013b06b1c48396ba1cf91819",
+    "offset": 836,
+    "en": "Such bloodlust! It's like lightning!"
+  },
+  "S015": {
+    "sha1": "468214e1d9e7d1bc07d36028d1490f1cbe6b6681",
+    "offset": 881,
+    "en": "Even Kinnikuman is just an ant to us!"
+  },
+  "S016": {
+    "sha1": "a1b861d86e3c5508320af89a0882e38f387dab73",
+    "offset": 930,
+    "en": "Great, let's slay some devils!"
+  },
+  "S017": {
+    "sha1": "17aa985f354cd04147eafd3b6838b287055f6247",
+    "offset": 967,
+    "en": "Wh-why is Great so relentless?!"
+  },
+  "S018": {
+    "sha1": "b305d85ff7a7c58afc055f584c0af5ba4770186b",
+    "offset": 1014,
+    "en": "I'll send you to hell!"
+  },
+  "S019": {
+    "sha1": "e901b74a13b4a7440a18868033b85466629e135d",
+    "offset": 1035,
+    "en": "I'll show you Japan's fighting spirit!"
+  },
+  "S020": {
+    "sha1": "4fb31d76c28581eba9dca43d4c4c8077c09d3532",
+    "offset": 1058,
+    "en": "Buffaloman! A worthy opponent!"
+  },
+  "S021": {
+    "sha1": "39deea047ba4ba0eb6ed7501b54c888976318d41",
+    "offset": 1103,
+    "en": "We were allies. No mercy now!"
+  },
+  "S022": {
+    "sha1": "74b27178aab519466d08c3ef3315a36ce38893f5",
+    "offset": 1130,
+    "en": "Payback for the Chojin Olympics!"
+  },
+  "S023": {
+    "sha1": "7a0d9de4ebe7a58563a8e902a5f0fce9aaf4ad94",
+    "offset": 1165,
+    "en": "Tough or not, the 4-D Duo will fall!"
+  },
+  "S024": {
+    "sha1": "b3a458ee1f738a5684b7ed9ad69fbf05d5038750",
+    "offset": 1214,
+    "en": "Even Perfect Chojin can't beat 4-D!"
+  },
+  "S025": {
+    "sha1": "8116841f7337ee6574af1b745958c13b193a424a",
+    "offset": 1253,
+    "en": "Your 4-D moves are child's play!"
+  },
+  "S026": {
+    "sha1": "10c7de48f58982a0a37adf2ec906bf60c9854a5c",
+    "offset": 1294,
+    "en": "I'll bury you in the fourth dimension!"
+  },
+  "S027": {
+    "sha1": "b37e0b11f4c38dd560f841076fcf93b27dcba54b",
+    "offset": 1321,
+    "en": "Sorry, Pentagon. I'm winning this!"
+  },
+  "S028": {
+    "sha1": "df012270da87bc86871e46456cfdfbc9cf3f23eb",
+    "offset": 1358,
+    "en": "Let me show you real technique!"
+  },
+  "S029": {
+    "sha1": "7d67406ce2d710c2a5e8b1603a79e73bf7be3e4d",
+    "offset": 1391,
+    "en": "No one can match my skill!"
+  },
+  "S030": {
+    "sha1": "d9cd61fd4a99aed9ed2ea26038060318623e276f",
+    "offset": 1418,
+    "en": "Our 4-D moves will bury you!"
+  },
+  "S031": {
+    "sha1": "712680829cca63e6efac47abb142a8554bdd6478",
+    "offset": 1445,
+    "en": "You'll never get up again!"
+  },
+  "S032": {
+    "sha1": "9f5fbf94e664cdc771043fa41c552d7599f735b9",
+    "offset": 1482,
+    "en": "The Devil Knights can't beat us!"
+  },
+  "S033": {
+    "sha1": "21f49bce8128002579c3d9f42e7580adecfa61c3",
+    "offset": 1521,
+    "en": "Ka ka ka! Can soldiers beat knights?"
+  },
+  "S034": {
+    "sha1": "94f18d72af281ee4cefa4b8c0d7de6e48fb736d5",
+    "offset": 1570,
+    "en": "Beat 20 Million Powers to advance!"
+  },
+  "S035": {
+    "sha1": "1bc5353527e02e58867b6cc0da9f52fd1f87d289",
+    "offset": 1615,
+    "en": "I hate fighting fellow Justice Chojin."
+  },
+  "S036": {
+    "sha1": "4f533b394f3f69f0ac0e47e282695a09622470fd",
+    "offset": 1664,
+    "en": "Robin and Warsman seem different!"
+  },
+  "S037": {
+    "sha1": "a1463423498b02f430db43ffb60f56ec82cd0037",
+    "offset": 1711,
+    "en": "Still playing Idol Chojin, Warsman?!"
+  },
+  "S038": {
+    "sha1": "5bcc8abe4a5fafa72f1204d943f855f317bd51cb",
+    "offset": 1762,
+    "en": "Can they beat the Perfect Chojin?!"
+  },
+  "S039": {
+    "sha1": "3a672f4c3a65115bc4f522b6a368a10c5f738385",
+    "offset": 1809,
+    "en": "You have no masks! So you must die!"
+  },
+  "S040": {
+    "sha1": "6e307f5a789e8b2d629a6c13b0fa8e52321d2328",
+    "offset": 1858,
+    "en": "Behold the German spirit!"
+  },
+  "S041": {
+    "sha1": "42f61e04c7d84b62265bdadc8d7f76758e9f457f",
+    "offset": 1883,
+    "en": "See the power of the new me!"
+  },
+  "S042": {
+    "sha1": "096c368b0aeb47788357e872a5b17904b379450a",
+    "offset": 1920,
+    "en": "Sorry, but this match is mine!"
+  },
+  "S043": {
+    "sha1": "bb6d98dcc7dea54c195c91411aceb2d7edd290c1",
+    "offset": 1943,
+    "en": "Watch what experience can do!"
+  },
+  "S044": {
+    "sha1": "06cc9829b25580ea03db41bb0847c8d60778f623",
+    "offset": 1968,
+    "en": "You can't just barge into our ring!"
+  },
+  "S045": {
+    "sha1": "08949546407d84cb4e06078fc121e9615b881130",
+    "offset": 2013,
+    "en": "Hold that match!"
+  },
+  "S046": {
+    "sha1": "27b90300172ae33690b6258acc4963ece67d2d4b",
+    "offset": 2040,
+    "en": "We can't lose to Devil Chojin!"
+  },
+  "S047": {
+    "sha1": "5240285d0cf3b2f79deaa8da9c8b0957b9da711f",
+    "offset": 2077,
+    "en": "Weaklings like you don't belong here!"
+  },
+  "S048": {
+    "sha1": "8d373487f6fcfd92b9d7042afdb63978feff599e",
+    "offset": 2118,
+    "en": "Tough, but Mongolman and I can win!"
+  },
+  "S049": {
+    "sha1": "d8db5e8a0de2eab0054a680d7db39e1cdbd8be4e",
+    "offset": 2167,
+    "en": "Watch their power and skill. Let's go!"
+  },
+  "S050": {
+    "sha1": "91a5d0e0c02d8ebb4801fc9fb7c1e9883f4d43ed",
+    "offset": 2212,
+    "en": "10M power+10M moves=20M Powers!"
+  },
+  "S051": {
+    "sha1": "54c7c35b14b534c73bc0f8890a87dbeae9f03b22",
+    "offset": 2257,
+    "en": "Heh. Strength is everything."
+  },
+  "S052": {
+    "sha1": "86a8a7b2e091609e2bcdc292a4dad7fefbdda849",
+    "offset": 2290,
+    "en": "You're no match for us now."
+  },
+  "S053": {
+    "sha1": "9d776c73f2fd11f8c7f30aa5b93a723936c71428",
+    "offset": 2321,
+    "en": "Uraaaah!"
+  },
+  "S054": {
+    "sha1": "0d0bfe794563d36b04715755ff730b13b8db8170",
+    "offset": 2338,
+    "en": "Weak Chojin should just drop out."
+  },
+  "S055": {
+    "sha1": "fddd47a9262ab996c4d5fa3673360c5c8c10fbcc",
+    "offset": 2381,
+    "en": "I won't be outmuscled!"
+  },
+  "S056": {
+    "sha1": "37a4b8dc4f2fee6cd578649ddacab7a670a46a8d",
+    "offset": 2404,
+    "en": "Winner goes to round two!"
+  },
+  "S057": {
+    "sha1": "b1017e10e2b5a717b5384b49d0792f50ff24737d",
+    "offset": 2433,
+    "en": "We're in the Tag Tournament after all!"
+  },
+  "S058": {
+    "sha1": "9eae3e2b896f03ac7717ed2d365fa1b3e2be5a0d",
+    "offset": 2484,
+    "en": "Justice Chojin slay devils!"
+  },
+  "S059": {
+    "sha1": "ac1398fc5c78a6d801677e70fb6fa6917eff81ae",
+    "offset": 2513,
+    "en": "Hate us! We wear it like a medal!"
+  },
+  "S060": {
+    "sha1": "09e24d2f3e1fc426a419030a8076b871bc8a1863",
+    "offset": 2556,
+    "en": "Lucky you! You face the favorites!"
+  },
+  "S061": {
+    "sha1": "246e128cf60aad3187bcd0ea84e8fd44517bb4fd",
+    "offset": 2605,
+    "en": "Our equals? We're Perfect Chojin!"
+  },
+  "S062": {
+    "sha1": "f6a6e09e433c4e6fbbd48e1d47b37be5e2a8b926",
+    "offset": 2656,
+    "en": "You'll see who's got more experience!"
+  },
+  "S063": {
+    "sha1": "6677271ae7dfd02489b91563297aa8d42f5cb92c",
+    "offset": 2677,
+    "en": "Geronimo! Go all out from the start!"
+  },
+  "S064": {
+    "sha1": "139e1b91d3222da561b4bbf26c1c79d09a9cab22",
+    "offset": 2716,
+    "en": "We won't ease up in the final!"
+  },
+  "S065": {
+    "sha1": "7e4e7f7e35cc306de941f23e8f61f6f695585607",
+    "offset": 2743,
+    "en": "Watch our teamwork!"
+  },
+  "S066": {
+    "sha1": "e97c32dd2276076ea9237a20c16a6e6b83a0b110",
+    "offset": 2782,
+    "en": "Our teamwork beats Perfect Chojin!"
+  },
+  "S067": {
+    "sha1": "a4dd53e344b7a11e11e85a0760a6b1152e26ceef",
+    "offset": 2833,
+    "en": "I'll kill you both at once!"
+  },
+  "S068": {
+    "sha1": "2d2c048e5e746fdae6b55592b0b4e1a414767c57",
+    "offset": 2870,
+    "en": "Team up all you like, devils!"
+  },
+  "S069": {
+    "sha1": "5c82f1c4b98223aa137e17ba7381c88e80cbc7a7",
+    "offset": 2919,
+    "en": "I'm a cruel, cold-blooded Devil Chojin!"
+  },
+  "S070": {
+    "sha1": "b4acb04c33648a380692038b73af2f0c003d8a4b",
+    "offset": 2960,
+    "en": "Let's see you lowly Chojin struggle!"
+  },
+  "S071": {
+    "sha1": "75e857d3edca3a0e2737b1aa0cd1112d9ed48c98",
+    "offset": 2997,
+    "en": "Geronimo and I will win that title!"
+  },
+  "S072": {
+    "sha1": "f442d687b48cd5c2272717e3b06c01de6d3dfc37",
+    "offset": 3046,
+    "en": "Lowly Chojin bore me!"
+  },
+  "S073": {
+    "sha1": "47a4150e49dfc68bdc91726e5b5d5197f5d0a53c",
+    "offset": 3083,
+    "en": "Perfect Chojin? No sweat!"
+  },
+  "S074": {
+    "sha1": "7cf0c0a84c9722a2cb9dc1dc4e18e8c4bd071f06",
+    "offset": 3114,
+    "en": "Beat us and you're free!"
+  },
+  "S075": {
+    "sha1": "1b8d0751ef6b912626d4e3f5c0e30270e9220c5b",
+    "offset": 3161,
+    "en": "We're Perfect! We might beat the boss!"
+  },
+  "S076": {
+    "sha1": "a121d563108cb2f538877b3ed98b7aba95432a62",
+    "offset": 3206,
+    "en": "Prince Ashuraman's three masks..."
+  },
+  "S077": {
+    "sha1": "f2b8426f96568d22ce641d97231d0d8ed80dd9b9",
+    "offset": 3245,
+    "en": "Devils don't know the word defeat!"
+  },
+  "S078": {
+    "sha1": "91963f3fea1ad5a9a9cdf451a1bf27233842ea35",
+    "offset": 3273,
+    "en": "Sorry, Specialman. This one's mine!"
+  },
+  "S079": {
+    "sha1": "1304c9ce49c8903947981ecaee21b3d07ebf8b5b",
+    "offset": 3316,
+    "en": "I won't make it easy for you, Terry!"
+  },
+  "S080": {
+    "sha1": "08a78ff24dc0e8b65b21a15efa91f5fd2a1ac53a",
+    "offset": 3353,
+    "en": "I'll crush those Perfect Chojin!"
+  },
+  "S081": {
+    "sha1": "b1ee1327ae7a002dde0b8750eb9251cd436b6af5",
+    "offset": 3398,
+    "en": "This is your grave!"
+  },
+  "S082": {
+    "sha1": "0d2c6bf37fc9a70cb68b4510e7e918aa5dc9455f",
+    "offset": 3425,
+    "en": "Go easy on us, would you?"
+  },
+  "S083": {
+    "sha1": "ee8a16e490f47078dbec8cdf56503fd25b9be8a6",
+    "offset": 3458,
+    "en": "Victory's ours. Sure, let's shake."
+  },
+  "S084": {
+    "sha1": "afce978910df4e9fbeb2a71b196cd09338631247",
+    "offset": 3505,
+    "en": "See what we Idol Chojin can do!"
+  },
+  "S085": {
+    "sha1": "d17d7aa0c7720d5ca93f3182af3b9e4674ce9855",
+    "offset": 3544,
+    "en": "An ant can't beat an elephant!"
+  },
+  "S086": {
+    "sha1": "de4cfcd64ffb179c9958121232f4df8c0b9ace76",
+    "offset": 3583,
+    "en": "Weak?! Take that back!"
+  },
+  "S087": {
+    "sha1": "0dd74d5b2b599dd8baf445a7c23b4cb3985c60e2",
+    "offset": 3622,
+    "en": "Weak teams should sit this one out!"
+  },
+  "S088": {
+    "sha1": "d965c518ff7273ab8bbf8364b233aab29ad90e5e",
+    "offset": 3665,
+    "en": "Even Devil Chojin are ants!"
+  },
+  "S089": {
+    "sha1": "9af1d75e10f9f8e73ae379857270015892e2d212",
+    "offset": 3698,
+    "en": "Any tough Chojin will do! I'll draw blood!"
+  }
+}

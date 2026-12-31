@@ -1,0 +1,837 @@
+{
+  "AN001": {
+    "sha256": "9a1c78368a1f7337db89914ee7bdaf732534e9232e56da5a788f2f48c22aba90",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Welcome to Denen Coliseum!"
+      ],
+      [
+        4.0,
+        9.0,
+        "We're in for a red-hot match today!"
+      ],
+      [
+        9.0,
+        11.517,
+        "Go red corner! Go blue corner!"
+      ]
+    ]
+  },
+  "AN005": {
+    "sha256": "6c63a248ebf631b95fdf91ebf0dccaa2bc17df2e3b7109e7183d37a200d201fa",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Welcome to Shinobu!"
+      ],
+      [
+        4.0,
+        8.0,
+        "Here comes the fight you've all been waiting for!"
+      ],
+      [
+        8.0,
+        12.214,
+        "This place is overwhelming. I think I just wet myself!"
+      ]
+    ]
+  },
+  "AN006": {
+    "sha256": "5fdf21375c7f021e472c3b23bc4427379261537980bddf31aab9fd55b24e71ae",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Welcome to Five Rings!"
+      ],
+      [
+        4.0,
+        9.0,
+        "It's finally time for the showdown of a lifetime!"
+      ],
+      [
+        9.0,
+        11.703,
+        "Kimiko! Hey, are you watching?"
+      ]
+    ]
+  },
+  "AN010": {
+    "sha256": "9fc9fbff41276811c4b58dc18a7ceb560490f39885adc9825ecd735d46db7deb",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Welcome to the Japan Alps!"
+      ],
+      [
+        4.0,
+        9.0,
+        "The opening bell is about to set off a fierce battle!"
+      ],
+      [
+        9.0,
+        13.978,
+        "Just thinking about what's coming scares me. I'm terrified!"
+      ]
+    ]
+  },
+  "AN014": {
+    "sha256": "3d22a0d71f40b97caf0d894da64078538e08206e701b9e5f095e54252ec1b8b6",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Welcome to Tournament Mountain!"
+      ],
+      [
+        4.0,
+        9.0,
+        "This crowd is on fire. They can't wait another second!"
+      ],
+      [
+        9.0,
+        11.935,
+        "Bring on the bell!"
+      ]
+    ]
+  },
+  "AN015": {
+    "sha256": "516781c468539a57686e00a1c6b4393b5999920c271b641c81a2dbb837e337b2",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Welcome to the Grand Canyon!"
+      ],
+      [
+        4.0,
+        10.0,
+        "They're about to put their lives on the line!"
+      ],
+      [
+        10.0,
+        14.489,
+        "I can tell this match will go down in history!"
+      ]
+    ]
+  },
+  "AN019": {
+    "sha256": "f46503593eac9c305a39ed508e84e28727e22535cbd32d0fd6484062bdec7716",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Welcome to the Colosseum!"
+      ],
+      [
+        4.0,
+        10.0,
+        "Everyone here is waiting for the bell to start a classic!"
+      ],
+      [
+        10.0,
+        13.746,
+        "I'm so excited! My heart's pounding!"
+      ]
+    ]
+  },
+  "AN021": {
+    "sha256": "725616fdd19198b9caf467fd52fb908fb3d564e2d44d02103e68a4c22937a3fa",
+    "cues": [
+      [
+        0.0,
+        5.0,
+        "Hello, everyone! The big brawl is finally here!"
+      ],
+      [
+        5.0,
+        11.0,
+        "Round one of the Chojin Tournament is about to begin!"
+      ],
+      [
+        11.0,
+        15.186,
+        "We've waited so long for this! Here we go!"
+      ]
+    ]
+  },
+  "AN023": {
+    "sha256": "ce68950cca55b33e691c016e4ec456574b9d8bfb29693f15b4c5f4b4df70d4a7",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "I sense something big today. Power against power!"
+      ],
+      [
+        4.0,
+        9.5,
+        "Round two of the Chojin Tournament is about to begin!"
+      ],
+      [
+        9.5,
+        13.282,
+        "One good hit could blow my wig right off!"
+      ]
+    ]
+  },
+  "AN024": {
+    "sha256": "f0fd5eadba9506cd359ee831b09226ef72b6b79fdd133748b31c5439bb4e7ce9",
+    "cues": [
+      [
+        0.0,
+        4.7,
+        "The roar from this crowd is deafening!"
+      ],
+      [
+        4.7,
+        11.0,
+        "All eyes are on round three of the Chojin Tournament!"
+      ],
+      [
+        11.0,
+        14.396,
+        "I'd pawn my wig to see this!"
+      ]
+    ]
+  },
+  "AN027": {
+    "sha256": "7def7fc45bf5e5fa9e5c530683e16928419181290ea15fb259e7da30452e1ba2",
+    "cues": [
+      [
+        0.0,
+        5.3,
+        "What a tournament! Every match has been a thriller!"
+      ],
+      [
+        5.3,
+        12.0,
+        "Next up, round four of the Chojin Tournament!"
+      ],
+      [
+        12.0,
+        16.672,
+        "Look how grim the Chojin are getting!"
+      ]
+    ]
+  },
+  "AN029": {
+    "sha256": "81641e19eb9f9b33522eb87615d7413eb591731d8427c87b5d9523b354669b6e",
+    "cues": [
+      [
+        0.0,
+        5.0,
+        "So far, not one fighter has given an inch!"
+      ],
+      [
+        5.0,
+        11.0,
+        "Round five of the Chojin Tournament is next!"
+      ],
+      [
+        11.0,
+        14.907,
+        "Neither side looks ready to back down!"
+      ]
+    ]
+  },
+  "AN031": {
+    "sha256": "7b1be93f590f0d90c3fe5919c278cad8213c0736c07b3dd7cb8b9d3bbfebc92b",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "We can feel every hit up here in the booth!"
+      ],
+      [
+        4.0,
+        10.0,
+        "Next up, round six of the Chojin Tournament!"
+      ],
+      [
+        10.0,
+        14.582,
+        "Something's about to happen. My heart's racing!"
+      ]
+    ]
+  },
+  "AN033": {
+    "sha256": "cd6d86436b471f141dafb6120b6f85e4f08196232398d7901168dae213031f53",
+    "cues": [
+      [
+        0.0,
+        5.0,
+        "We're about to see Chojin history in the making!"
+      ],
+      [
+        5.0,
+        12.0,
+        "At last! The Chojin Tournament final is about to begin!"
+      ],
+      [
+        12.0,
+        18.065,
+        "They're staring each other down! Feel that tension!"
+      ]
+    ]
+  },
+  "AN034": {
+    "sha256": "7d2c119dbbaa1f88710a7585f92b6b6c34449c8d8533caac58408d69efedd673",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "We can feel the heat all the way up here in the booth!"
+      ],
+      [
+        4.0,
+        10.0,
+        "The first elimination bout is about to begin!"
+      ],
+      [
+        10.0,
+        14.211,
+        "I've been waiting for this! Here we go!"
+      ]
+    ]
+  },
+  "AN035": {
+    "sha256": "1354c74dc3e4584639c5e9b88b1a0947f093eb3700bc5847fd64c68ee8e096b4",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "What a match that was! And look who's up next!"
+      ],
+      [
+        6.0,
+        11.0,
+        "The second elimination bout is about to begin!"
+      ],
+      [
+        11.0,
+        15.093,
+        "These Chojin sure are intimidating!"
+      ]
+    ]
+  },
+  "AN037": {
+    "sha256": "f02301c1584a4d97bea68b01c64c9241d6aae2f29944fdb3dc68e4c03a568f25",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "Both men enter the ring looking nervous but excited!"
+      ],
+      [
+        6.0,
+        11.5,
+        "The third elimination bout is about to begin!"
+      ],
+      [
+        11.5,
+        14.814,
+        "Give it all you've got, both teams!"
+      ]
+    ]
+  },
+  "AN040": {
+    "sha256": "27c3b0aa4339b8f45fc0a996f0e538151452650321bb2693aa7950871e795c01",
+    "cues": [
+      [
+        0.0,
+        5.0,
+        "Which team will take it? It's still anyone's guess!"
+      ],
+      [
+        5.0,
+        10.0,
+        "The fourth elimination bout is about to begin!"
+      ],
+      [
+        10.0,
+        13.514,
+        "Come on! You can do it!"
+      ]
+    ]
+  },
+  "AN042": {
+    "sha256": "b74f71e455688401bd7261c6ed400d9880f66187b4cd0454621d451c91e3cb8e",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Both teams look grimmer with every bout."
+      ],
+      [
+        4.0,
+        10.0,
+        "Next up, the fifth elimination bout!"
+      ],
+      [
+        10.0,
+        13.653,
+        "What a match! It fills you with hope!"
+      ]
+    ]
+  },
+  "AN044": {
+    "sha256": "ce1b875792cfe67d62423f5727458b9494e18bcd3b4c2a39e60240ad5f6735ed",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "Pride and team victory are on the line. They can't lose!"
+      ],
+      [
+        6.0,
+        11.0,
+        "Here comes the sixth elimination bout!"
+      ],
+      [
+        11.0,
+        16.393,
+        "Time to dig deep! This one could decide it all!"
+      ]
+    ]
+  },
+  "AN046": {
+    "sha256": "15be5c5548c14d3fc82e0cfe7961fd0b562551d07831488a7e5bc3f7431dd6ed",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "Incredible! One classic after another. No time to relax!"
+      ],
+      [
+        6.0,
+        13.0,
+        "And it's still going! The seventh elimination bout is next!"
+      ],
+      [
+        13.0,
+        17.879,
+        "They're ready to tear into each other. Ring that bell!"
+      ]
+    ]
+  },
+  "AN047": {
+    "sha256": "e2416f88f985ac53daec91b3e64872667c6cc74af4b2f02b82bd7036bffe182f",
+    "cues": [
+      [
+        0.0,
+        5.0,
+        "Neither team will budge as we enter the home stretch!"
+      ],
+      [
+        5.0,
+        10.0,
+        "The eighth elimination bout is about to begin!"
+      ],
+      [
+        10.0,
+        13.653,
+        "What a match! It fills you with hope!"
+      ]
+    ]
+  },
+  "AN049": {
+    "sha256": "2719b923379b113d294a4b985c2c66751539465d65bf9001e67d397c2b621e8b",
+    "cues": [
+      [
+        0.0,
+        5.0,
+        "Will it all end here? One team's down to its captain."
+      ],
+      [
+        5.0,
+        10.5,
+        "The other side still has fighters in reserve!"
+      ],
+      [
+        10.5,
+        15.929,
+        "Time to dig deep! This one could decide it all!"
+      ]
+    ]
+  },
+  "AN052": {
+    "sha256": "f68192de0945061e72a4aa2816fc0d4384570db8a5f10b89ef4cc07c5c235bc4",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "The captain hangs on by a thread!"
+      ],
+      [
+        4.0,
+        10.0,
+        "Another nail-biter coming up! We're about to start!"
+      ],
+      [
+        10.0,
+        15.604,
+        "What a match that was! I can't wait for the next one!"
+      ]
+    ]
+  },
+  "AN053": {
+    "sha256": "3d31b4e9728000652c1734098461cea73aa8d1c8ca5e64e5698099efad331b09",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "It's finally come down to this. Captain against captain!"
+      ],
+      [
+        6.0,
+        12.0,
+        "The final elimination bout is about to begin!"
+      ],
+      [
+        12.0,
+        17.787,
+        "Which team will Lady Luck smile on? What a tense match!"
+      ]
+    ]
+  },
+  "AN054": {
+    "sha256": "ef20fef291b20c33771d80ca4ee0daab44bca4155739036e7626942cdf3ba477",
+    "cues": [
+      [
+        0.0,
+        2.2,
+        "There's the bell!"
+      ],
+      [
+        2.2,
+        5.062,
+        "How will this one play out?"
+      ]
+    ]
+  },
+  "AN055": {
+    "sha256": "d468cc6c3298d624dea71a207b2ba4a743bb48bdd4d1cede06442324fdc4493d",
+    "cues": [
+      [
+        0.0,
+        2.0,
+        "They're sizing each other up."
+      ],
+      [
+        2.0,
+        4.598,
+        "Looking for an opening?"
+      ]
+    ]
+  },
+  "AN060": {
+    "sha256": "34cbc5f2f5f01dbc2e853af978b86686c52e73b814170ecbd8261454ed45ed50",
+    "cues": [
+      [
+        0.0,
+        1.625,
+        "What an attack!"
+      ]
+    ]
+  },
+  "AN067": {
+    "sha256": "793459bca372603fd9e88d15d6014c429179028d7d8899608d4ed45908faeb17",
+    "cues": [
+      [
+        0.0,
+        1.3,
+        "He's got him!"
+      ],
+      [
+        1.3,
+        3.158,
+        "No escape now!"
+      ]
+    ]
+  },
+  "AN082": {
+    "sha256": "97f95f67cadca235d4b83f8df2705f309ff7d2401aad5b09bd2c5d93a8ac73df",
+    "cues": [
+      [
+        0.0,
+        1.115,
+        "Off the ropes!"
+      ]
+    ]
+  },
+  "AN083": {
+    "sha256": "e598af4f2aeeda6412dc75992a29e6bbfe5e118c27e4dc4b31afe16cc638ded1",
+    "cues": [
+      [
+        0.0,
+        2.0,
+        "Beautiful move!"
+      ],
+      [
+        2.0,
+        4.412,
+        "Can he get up?"
+      ]
+    ]
+  },
+  "AN091": {
+    "sha256": "43c12dfa4da4d00d115a89b073dd7207c88427afbeb2e55e8a9c7f0bdfb8556a",
+    "cues": [
+      [
+        0.0,
+        1.3,
+        "A finisher?!"
+      ],
+      [
+        1.3,
+        2.276,
+        "Go!"
+      ]
+    ]
+  },
+  "AN098": {
+    "sha256": "13ecbc51166de155edbd4afaadd3c73d6a6fa83422a444f011023967adf7ed78",
+    "cues": [
+      [
+        0.0,
+        1.997,
+        "What a move!"
+      ]
+    ]
+  },
+  "AN102": {
+    "sha256": "f1f612ee4dae4f688220036bde5a390f333c975aac5bda2efc9c8fbc7bc3f50b",
+    "cues": [
+      [
+        0.0,
+        1.4,
+        "That hurt!"
+      ],
+      [
+        1.4,
+        3.204,
+        "Can he hold on?"
+      ]
+    ]
+  },
+  "AN108": {
+    "sha256": "407c562457c833406126feec7b086a0125765349501ae3f240defc3c4bebb164",
+    "cues": [
+      [
+        0.0,
+        1.6,
+        "He pounced!"
+      ],
+      [
+        1.6,
+        3.901,
+        "What momentum!"
+      ]
+    ]
+  },
+  "AN112": {
+    "sha256": "5ed6b7e2ecb98129bd1af51c2a8411421eb81e4f93f4d24ca0a5ac26d1f7cc76",
+    "cues": [
+      [
+        0.0,
+        1.8,
+        "Still coming at him!"
+      ],
+      [
+        1.8,
+        3.808,
+        "No openings here!"
+      ]
+    ]
+  },
+  "AN114": {
+    "sha256": "88059dde2d2667c6885cc64be2e1957a992d01468fcbbb8ed5adac99c9d6ff8e",
+    "cues": [
+      [
+        0.0,
+        1.44,
+        "He hangs on!"
+      ]
+    ]
+  },
+  "AN127": {
+    "sha256": "4f5c85afe65452815b4abe30d84d848743b8a0f98d114ddfe9a05a709487a782",
+    "cues": [
+      [
+        0.0,
+        0.975,
+        "Deflected!"
+      ]
+    ]
+  },
+  "AN128": {
+    "sha256": "6cc37ace19de4eeaf2d9afef018b80bca5adae58d9c4c19478a0659c25897f87",
+    "cues": [
+      [
+        0.0,
+        1.904,
+        "He dodged it!"
+      ]
+    ]
+  },
+  "AN129": {
+    "sha256": "278c759ca41b029d669cee118e46ef24f50a8370d1c72bd5077b8245164c6394",
+    "cues": [
+      [
+        0.0,
+        1.8,
+        "A tag!"
+      ],
+      [
+        1.8,
+        3.808,
+        "Let's see what he's got!"
+      ]
+    ]
+  },
+  "AN133": {
+    "sha256": "ec01da94029c1f53a91c535d8bcfde1b3c7812f3076595ec04456e4e97d1f5aa",
+    "cues": [
+      [
+        0.0,
+        2.0,
+        "He's out cold!"
+      ],
+      [
+        2.0,
+        4.087,
+        "This is dangerous!"
+      ]
+    ]
+  },
+  "AN136": {
+    "sha256": "a12c3372863b98c6ae0ad504d9adaddfea41122350b300ca680518a1ab7aa037",
+    "cues": [
+      [
+        0.0,
+        2.0,
+        "Time is running out!"
+      ],
+      [
+        2.0,
+        4.18,
+        "How will it end?"
+      ]
+    ]
+  },
+  "AN139": {
+    "sha256": "e8d2aaa1300f9793e49247ca5cfdaa04802da40418a9c40a4be1b44ec0b7e416",
+    "cues": [
+      [
+        0.0,
+        2.5,
+        "Tea with Teapackman?"
+      ],
+      [
+        2.5,
+        5.062,
+        "With shortcake, of course!"
+      ]
+    ]
+  },
+  "AN140": {
+    "sha256": "315c6a877b3d86229e2e536504d1ac7e0bbad1e2c983d705566b82260e5c6b3e",
+    "cues": [
+      [
+        0.0,
+        1.6,
+        "Back to the match!"
+      ],
+      [
+        1.6,
+        3.483,
+        "And we're back!"
+      ]
+    ]
+  },
+  "AN147": {
+    "sha256": "63ab960c405eccecb21fa19b83f3c6288fb60f7ebdd6ffa3158b13501a8f079e",
+    "cues": [
+      [
+        0.0,
+        1.625,
+        "A ground attack!"
+      ]
+    ]
+  },
+  "AN149": {
+    "sha256": "d62cf988c74b474d1c38541c097118913f7ebbd5e5ba1870efb74082a66b679c",
+    "cues": [
+      [
+        0.0,
+        2.7,
+        "Burning Inner Strength!"
+      ],
+      [
+        2.7,
+        4.737,
+        "Can he turn it around?"
+      ]
+    ]
+  },
+  "AN154": {
+    "sha256": "292436071f91ff60e4f5cfa3a821b99a52eaf5db85a30770d05ab1e75ac1cde2",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "It's over! What a battle!"
+      ],
+      [
+        4.0,
+        7.0,
+        "What did you think, Nakano?"
+      ],
+      [
+        7.0,
+        11.053,
+        "Goose bumps! What a match!"
+      ]
+    ]
+  },
+  "AN160": {
+    "sha256": "9b137beff1d7b77754f8bbd94c619a49f6777a47a2a21c50c36dbafda11718e4",
+    "cues": [
+      [
+        0.0,
+        5.0,
+        "That's it! The bell has sounded!"
+      ],
+      [
+        5.0,
+        9.659,
+        "They lost, but what a performance!"
+      ]
+    ]
+  },
+  "AN164": {
+    "sha256": "7a36077e95294ae98c3a4ddd2173a48180c9981006862f72e23207757fceda4a",
+    "cues": [
+      [
+        0.0,
+        1.207,
+        "Here it comes!"
+      ]
+    ]
+  },
+  "AN169": {
+    "sha256": "65afee9031d600c4c0138f3570518a2c94361cead6ff0740fd4fb9f1bb504b1f",
+    "cues": [
+      [
+        0.0,
+        1.95,
+        "What a move!"
+      ]
+    ]
+  }
+}

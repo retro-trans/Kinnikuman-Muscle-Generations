@@ -1,0 +1,6210 @@
+{
+  "キン肉マン": {
+    "en": "Kinnikuman",
+    "uses": {
+      "K001": {
+        "kind": "title",
+        "display": "Kinnikuman"
+      }
+    }
+  },
+  "キン肉星": {
+    "en": "Planet Kinniku",
+    "uses": {
+      "K001": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K002": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K003": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K021": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K043": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K046": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K053": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K067": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K084": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K116": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K123": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K128": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K149": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K171": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K201": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K202": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K206": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K208": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K223": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K241": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K252": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K259": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K263": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K266": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K276": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K277": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K279": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K291": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K302": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K317": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K325": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K357": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K358": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K359": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K360": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K361": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K362": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K363": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K372": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K373": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K388": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K394": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K398": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K399": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K400": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K404": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K405": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K406": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K410": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K411": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K412": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K419": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K420": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K421": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K423": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K429": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K431": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K432": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K434": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K443": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K455": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K463": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K464": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      },
+      "K465": {
+        "kind": "origin",
+        "display": "Planet Kinniku"
+      }
+    }
+  },
+  "キン肉大王": {
+    "en": "King Kinniku",
+    "uses": {
+      "K002": {
+        "kind": "title",
+        "display": "King Kinniku"
+      },
+      "K421": {
+        "kind": "title",
+        "display": "King Kinniku"
+      }
+    }
+  },
+  "ミート": {
+    "en": "Meat",
+    "uses": {
+      "K003": {
+        "kind": "title",
+        "display": "Meat"
+      },
+      "K465": {
+        "kind": "title",
+        "display": "Meat"
+      }
+    }
+  },
+  "スカル・ボーズ": {
+    "en": "Skull Bozu",
+    "uses": {
+      "K004": {
+        "kind": "title",
+        "display": "Skull Bozu"
+      }
+    }
+  },
+  "アメリカ": {
+    "en": "USA",
+    "uses": {
+      "K004": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K006": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K012": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K016": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K025": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K047": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K048": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K049": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K063": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K065": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K076": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K093": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K107": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K112": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K115": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K121": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K124": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K125": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K143": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K152": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K164": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K169": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K191": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K192": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K203": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K228": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K240": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K242": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K269": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K271": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K274": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K275": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K303": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K315": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K320": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K350": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K353": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K356": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K374": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K392": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K395": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K415": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K424": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K438": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K440": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K456": {
+        "kind": "origin",
+        "display": "USA"
+      },
+      "K460": {
+        "kind": "origin",
+        "display": "USA"
+      }
+    }
+  },
+  "ロビンマスク": {
+    "en": "Robin Mask",
+    "uses": {
+      "K005": {
+        "kind": "title",
+        "display": "Robin Mask"
+      }
+    }
+  },
+  "イギリス": {
+    "en": "UK",
+    "uses": {
+      "K005": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K052": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K078": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K140": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K148": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K150": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K182": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K188": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K273": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K283": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K289": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K293": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K296": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K327": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K329": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K332": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K333": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K334": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K355": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K407": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K409": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K413": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K425": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K445": {
+        "kind": "origin",
+        "display": "UK"
+      },
+      "K457": {
+        "kind": "origin",
+        "display": "UK"
+      }
+    }
+  },
+  "テリーマン": {
+    "en": "Terryman",
+    "uses": {
+      "K006": {
+        "kind": "title",
+        "display": "Terryman"
+      }
+    }
+  },
+  "ラーメンマン": {
+    "en": "Ramenman",
+    "uses": {
+      "K007": {
+        "kind": "title",
+        "display": "Ramenman"
+      },
+      "K449": {
+        "kind": "title",
+        "display": "Ramenman"
+      }
+    }
+  },
+  "中国": {
+    "en": "China",
+    "uses": {
+      "K007": {
+        "kind": "origin",
+        "display": "China"
+      },
+      "K056": {
+        "kind": "origin",
+        "display": "China"
+      },
+      "K309": {
+        "kind": "origin",
+        "display": "China"
+      },
+      "K313": {
+        "kind": "origin",
+        "display": "China"
+      },
+      "K376": {
+        "kind": "origin",
+        "display": "China"
+      },
+      "K396": {
+        "kind": "origin",
+        "display": "China"
+      },
+      "K449": {
+        "kind": "origin",
+        "display": "China"
+      }
+    }
+  },
+  "ウォーズマン": {
+    "en": "Warsman",
+    "uses": {
+      "K008": {
+        "kind": "title",
+        "display": "Warsman"
+      },
+      "K444": {
+        "kind": "title",
+        "display": "Warsman"
+      }
+    }
+  },
+  "旧ソ連": {
+    "en": "USSR",
+    "uses": {
+      "K008": {
+        "kind": "origin",
+        "display": "USSR"
+      },
+      "K057": {
+        "kind": "origin",
+        "display": "USSR"
+      },
+      "K285": {
+        "kind": "origin",
+        "display": "USSR"
+      },
+      "K297": {
+        "kind": "origin",
+        "display": "USSR"
+      },
+      "K312": {
+        "kind": "origin",
+        "display": "USSR"
+      },
+      "K314": {
+        "kind": "origin",
+        "display": "USSR"
+      },
+      "K318": {
+        "kind": "origin",
+        "display": "USSR"
+      },
+      "K354": {
+        "kind": "origin",
+        "display": "USSR"
+      },
+      "K444": {
+        "kind": "origin",
+        "display": "USSR"
+      }
+    }
+  },
+  "イワオ": {
+    "en": "Iwao",
+    "uses": {
+      "K009": {
+        "kind": "title",
+        "display": "Iwao"
+      },
+      "K453": {
+        "kind": "title",
+        "display": "Iwao"
+      }
+    }
+  },
+  "ドクロ星": {
+    "en": "Planet Skull",
+    "uses": {
+      "K009": {
+        "kind": "origin",
+        "display": "Planet Skull"
+      },
+      "K010": {
+        "kind": "origin",
+        "display": "Planet Skull"
+      },
+      "K032": {
+        "kind": "origin",
+        "display": "Planet Skull"
+      },
+      "K371": {
+        "kind": "origin",
+        "display": "Planet Skull"
+      },
+      "K452": {
+        "kind": "origin",
+        "display": "Planet Skull"
+      },
+      "K453": {
+        "kind": "origin",
+        "display": "Planet Skull"
+      }
+    }
+  },
+  "キン骨マン": {
+    "en": "Kinkotsuman",
+    "uses": {
+      "K010": {
+        "kind": "title",
+        "display": "Kinkotsuman"
+      },
+      "K452": {
+        "kind": "title",
+        "display": "Kinkotsuman"
+      }
+    }
+  },
+  "デビル・マジシャン": {
+    "en": "Devil Magician",
+    "uses": {
+      "K011": {
+        "kind": "title",
+        "display": "Devil Magician"
+      }
+    }
+  },
+  "スペイン": {
+    "en": "Spain",
+    "uses": {
+      "K011": {
+        "kind": "origin",
+        "display": "Spain"
+      },
+      "K013": {
+        "kind": "origin",
+        "display": "Spain"
+      },
+      "K091": {
+        "kind": "origin",
+        "display": "Spain"
+      },
+      "K105": {
+        "kind": "origin",
+        "display": "Spain"
+      },
+      "K183": {
+        "kind": "origin",
+        "display": "Spain"
+      },
+      "K270": {
+        "kind": "origin",
+        "display": "Spain"
+      },
+      "K284": {
+        "kind": "origin",
+        "display": "Spain"
+      },
+      "K384": {
+        "kind": "origin",
+        "display": "Spain"
+      },
+      "K441": {
+        "kind": "origin",
+        "display": "Spain"
+      }
+    }
+  },
+  "ジェロニモ": {
+    "en": "Geronimo",
+    "uses": {
+      "K012": {
+        "kind": "title",
+        "display": "Geronimo"
+      }
+    }
+  },
+  "バッファローマン": {
+    "en": "Buffaloman",
+    "uses": {
+      "K013": {
+        "kind": "title",
+        "display": "Buffaloman"
+      },
+      "K441": {
+        "kind": "title",
+        "display": "Buffaloman"
+      }
+    }
+  },
+  "ブロッケンＪｒ．": {
+    "en": "Brocken Jr.",
+    "uses": {
+      "K014": {
+        "kind": "title",
+        "display": "Brocken Jr."
+      }
+    }
+  },
+  "ドイツ": {
+    "en": "Germany",
+    "uses": {
+      "K014": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K071": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K075": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K089": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K120": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K146": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K249": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K316": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K331": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K352": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K426": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K450": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K466": {
+        "kind": "origin",
+        "display": "Germany"
+      },
+      "K467": {
+        "kind": "origin",
+        "display": "Germany"
+      }
+    }
+  },
+  "アシュラマン": {
+    "en": "Ashuraman",
+    "uses": {
+      "K015": {
+        "kind": "title",
+        "display": "Ashuraman"
+      }
+    }
+  },
+  "魔界": {
+    "en": "Demon Realm",
+    "uses": {
+      "K015": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K082": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K144": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K197": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K198": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K200": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K245": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K292": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K300": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K305": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K310": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K311": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K328": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K348": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K397": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K401": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K402": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      },
+      "K451": {
+        "kind": "origin",
+        "display": "Demon Realm"
+      }
+    }
+  },
+  "ビューティー・ローデス": {
+    "en": "Beauty Rhodes",
+    "uses": {
+      "K016": {
+        "kind": "title",
+        "display": "Beauty Rhodes"
+      }
+    }
+  },
+  "Ｊ・スティムボード": {
+    "en": "J. Steamboat",
+    "uses": {
+      "K017": {
+        "kind": "title",
+        "display": "J. Steamboat"
+      }
+    }
+  },
+  "フランス": {
+    "en": "France",
+    "uses": {
+      "K017": {
+        "kind": "origin",
+        "display": "France"
+      },
+      "K034": {
+        "kind": "origin",
+        "display": "France"
+      },
+      "K141": {
+        "kind": "origin",
+        "display": "France"
+      },
+      "K227": {
+        "kind": "origin",
+        "display": "France"
+      },
+      "K248": {
+        "kind": "origin",
+        "display": "France"
+      },
+      "K261": {
+        "kind": "origin",
+        "display": "France"
+      },
+      "K307": {
+        "kind": "origin",
+        "display": "France"
+      },
+      "K319": {
+        "kind": "origin",
+        "display": "France"
+      },
+      "K428": {
+        "kind": "origin",
+        "display": "France"
+      },
+      "K436": {
+        "kind": "origin",
+        "display": "France"
+      }
+    }
+  },
+  "サンシャイン": {
+    "en": "Sunshine",
+    "uses": {
+      "K018": {
+        "kind": "title",
+        "display": "Sunshine"
+      }
+    }
+  },
+  "ペルー": {
+    "en": "Peru",
+    "uses": {
+      "K018": {
+        "kind": "origin",
+        "display": "Peru"
+      },
+      "K074": {
+        "kind": "origin",
+        "display": "Peru"
+      },
+      "K117": {
+        "kind": "origin",
+        "display": "Peru"
+      },
+      "K189": {
+        "kind": "origin",
+        "display": "Peru"
+      },
+      "K196": {
+        "kind": "origin",
+        "display": "Peru"
+      },
+      "K272": {
+        "kind": "origin",
+        "display": "Peru"
+      },
+      "K301": {
+        "kind": "origin",
+        "display": "Peru"
+      },
+      "K306": {
+        "kind": "origin",
+        "display": "Peru"
+      }
+    }
+  },
+  "ウルフマン": {
+    "en": "Wolfman",
+    "uses": {
+      "K019": {
+        "kind": "title",
+        "display": "Wolfman"
+      }
+    }
+  },
+  "日本": {
+    "en": "Japan",
+    "uses": {
+      "K019": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K029": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K077": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K079": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K097": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K104": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K129": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K184": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K190": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K204": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K246": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K286": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K288": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K294": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K330": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K351": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K439": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K454": {
+        "kind": "origin",
+        "display": "Japan"
+      },
+      "K470": {
+        "kind": "origin",
+        "display": "Japan"
+      }
+    }
+  },
+  "スカイマン": {
+    "en": "Skyman",
+    "uses": {
+      "K020": {
+        "kind": "title",
+        "display": "Skyman"
+      }
+    }
+  },
+  "メキシコ": {
+    "en": "Mexico",
+    "uses": {
+      "K020": {
+        "kind": "origin",
+        "display": "Mexico"
+      },
+      "K110": {
+        "kind": "origin",
+        "display": "Mexico"
+      },
+      "K145": {
+        "kind": "origin",
+        "display": "Mexico"
+      },
+      "K225": {
+        "kind": "origin",
+        "display": "Mexico"
+      },
+      "K264": {
+        "kind": "origin",
+        "display": "Mexico"
+      },
+      "K281": {
+        "kind": "origin",
+        "display": "Mexico"
+      },
+      "K290": {
+        "kind": "origin",
+        "display": "Mexico"
+      },
+      "K417": {
+        "kind": "origin",
+        "display": "Mexico"
+      },
+      "K427": {
+        "kind": "origin",
+        "display": "Mexico"
+      }
+    }
+  },
+  "キン肉マン（Ｂ）": {
+    "en": "Kinnikuman (B)",
+    "uses": {
+      "K021": {
+        "kind": "title",
+        "display": "Kinnikuman (B)"
+      },
+      "K431": {
+        "kind": "title",
+        "display": "Kinnikuman (B)"
+      }
+    }
+  },
+  "ザ・魔雲天": {
+    "en": "The Mountain",
+    "uses": {
+      "K022": {
+        "kind": "title",
+        "display": "The Mountain"
+      }
+    }
+  },
+  "ネパール": {
+    "en": "Nepal",
+    "uses": {
+      "K022": {
+        "kind": "origin",
+        "display": "Nepal"
+      },
+      "K098": {
+        "kind": "origin",
+        "display": "Nepal"
+      }
+    }
+  },
+  "ブラックホール": {
+    "en": "Black Hole",
+    "uses": {
+      "K023": {
+        "kind": "title",
+        "display": "Black Hole"
+      }
+    }
+  },
+  "バミューダ海域": {
+    "en": "Bermuda",
+    "uses": {
+      "K023": {
+        "kind": "origin",
+        "display": "Bermuda"
+      },
+      "K166": {
+        "kind": "origin",
+        "display": "Bermuda"
+      },
+      "K167": {
+        "kind": "origin",
+        "display": "Bermuda"
+      },
+      "K168": {
+        "kind": "origin",
+        "display": "Bermuda"
+      },
+      "K299": {
+        "kind": "origin",
+        "display": "Bermuda"
+      }
+    }
+  },
+  "悪魔将軍": {
+    "en": "Akuma Shogun",
+    "uses": {
+      "K024": {
+        "kind": "title",
+        "display": "Akuma Shogun"
+      }
+    }
+  },
+  "天上界": {
+    "en": "Heaven",
+    "uses": {
+      "K024": {
+        "kind": "origin",
+        "display": "Heaven"
+      },
+      "K185": {
+        "kind": "origin",
+        "display": "Heaven"
+      },
+      "K262": {
+        "kind": "origin",
+        "display": "Heaven"
+      },
+      "K347": {
+        "kind": "origin",
+        "display": "Heaven"
+      },
+      "K390": {
+        "kind": "origin",
+        "display": "Heaven"
+      },
+      "K391": {
+        "kind": "origin",
+        "display": "Heaven"
+      }
+    }
+  },
+  "ペンタゴン": {
+    "en": "Pentagon",
+    "uses": {
+      "K025": {
+        "kind": "title",
+        "display": "Pentagon"
+      }
+    }
+  },
+  "ミスター・カーメン": {
+    "en": "Mr. Khamen",
+    "uses": {
+      "K026": {
+        "kind": "title",
+        "display": "Mr. Khamen"
+      }
+    }
+  },
+  "エジプト": {
+    "en": "Egypt",
+    "uses": {
+      "K026": {
+        "kind": "origin",
+        "display": "Egypt"
+      },
+      "K087": {
+        "kind": "origin",
+        "display": "Egypt"
+      },
+      "K251": {
+        "kind": "origin",
+        "display": "Egypt"
+      }
+    }
+  },
+  "カレクック": {
+    "en": "Curry Cook",
+    "uses": {
+      "K027": {
+        "kind": "title",
+        "display": "Curry Cook"
+      }
+    }
+  },
+  "インド": {
+    "en": "India",
+    "uses": {
+      "K027": {
+        "kind": "origin",
+        "display": "India"
+      },
+      "K036": {
+        "kind": "origin",
+        "display": "India"
+      },
+      "K108": {
+        "kind": "origin",
+        "display": "India"
+      }
+    }
+  },
+  "ベンキマン": {
+    "en": "Benkiman",
+    "uses": {
+      "K028": {
+        "kind": "title",
+        "display": "Benkiman"
+      }
+    }
+  },
+  "古代インカ": {
+    "en": "Ancient Inca",
+    "uses": {
+      "K028": {
+        "kind": "origin",
+        "display": "Ancient Inca"
+      },
+      "K099": {
+        "kind": "origin",
+        "display": "Ancient Inca"
+      },
+      "K247": {
+        "kind": "origin",
+        "display": "Ancient Inca"
+      }
+    }
+  },
+  "ザ・ニンジャ": {
+    "en": "The Ninja",
+    "uses": {
+      "K029": {
+        "kind": "title",
+        "display": "The Ninja"
+      }
+    }
+  },
+  "カナディアンマン": {
+    "en": "Canadianman",
+    "uses": {
+      "K030": {
+        "kind": "title",
+        "display": "Canadianman"
+      }
+    }
+  },
+  "カナダ": {
+    "en": "Canada",
+    "uses": {
+      "K030": {
+        "kind": "origin",
+        "display": "Canada"
+      },
+      "K066": {
+        "kind": "origin",
+        "display": "Canada"
+      },
+      "K102": {
+        "kind": "origin",
+        "display": "Canada"
+      },
+      "K187": {
+        "kind": "origin",
+        "display": "Canada"
+      },
+      "K224": {
+        "kind": "origin",
+        "display": "Canada"
+      },
+      "K265": {
+        "kind": "origin",
+        "display": "Canada"
+      },
+      "K280": {
+        "kind": "origin",
+        "display": "Canada"
+      },
+      "K336": {
+        "kind": "origin",
+        "display": "Canada"
+      },
+      "K433": {
+        "kind": "origin",
+        "display": "Canada"
+      }
+    }
+  },
+  "ジェシー・メイビア": {
+    "en": "Jesse Maivia",
+    "uses": {
+      "K031": {
+        "kind": "title",
+        "display": "Jesse Maivia"
+      }
+    }
+  },
+  "アメリカ（ハワイ）": {
+    "en": "Hawaii, USA",
+    "uses": {
+      "K031": {
+        "kind": "origin",
+        "display": "Hawaii, USA"
+      },
+      "K038": {
+        "kind": "origin",
+        "display": "Hawaii, USA"
+      },
+      "K054": {
+        "kind": "origin",
+        "display": "Hawaii, USA"
+      },
+      "K095": {
+        "kind": "origin",
+        "display": "Hawaii, USA"
+      },
+      "K414": {
+        "kind": "origin",
+        "display": "Hawaii, USA"
+      }
+    }
+  },
+  "ブラック・シャドー": {
+    "en": "Black Shadow",
+    "uses": {
+      "K032": {
+        "kind": "title",
+        "display": "Black Shadow"
+      }
+    }
+  },
+  "ステカセキング": {
+    "en": "Stecasse King",
+    "uses": {
+      "K033": {
+        "kind": "title",
+        "display": "Stecasse King"
+      }
+    }
+  },
+  "ベルギー": {
+    "en": "Belgium",
+    "uses": {
+      "K033": {
+        "kind": "origin",
+        "display": "Belgium"
+      }
+    }
+  },
+  "タイルマン": {
+    "en": "Tileman",
+    "uses": {
+      "K034": {
+        "kind": "title",
+        "display": "Tileman"
+      }
+    }
+  },
+  "ティーパックマン": {
+    "en": "Teapackman",
+    "uses": {
+      "K035": {
+        "kind": "title",
+        "display": "Teapackman"
+      }
+    }
+  },
+  "スリランカ": {
+    "en": "Sri Lanka",
+    "uses": {
+      "K035": {
+        "kind": "origin",
+        "display": "Sri Lanka"
+      }
+    }
+  },
+  "キングコブラ": {
+    "en": "King Cobra",
+    "uses": {
+      "K036": {
+        "kind": "title",
+        "display": "King Cobra"
+      }
+    }
+  },
+  "モンゴルマン": {
+    "en": "Mongolman",
+    "uses": {
+      "K037": {
+        "kind": "title",
+        "display": "Mongolman"
+      }
+    }
+  },
+  "モンゴル": {
+    "en": "Mongolia",
+    "uses": {
+      "K037": {
+        "kind": "origin",
+        "display": "Mongolia"
+      },
+      "K088": {
+        "kind": "origin",
+        "display": "Mongolia"
+      },
+      "K114": {
+        "kind": "origin",
+        "display": "Mongolia"
+      },
+      "K326": {
+        "kind": "origin",
+        "display": "Mongolia"
+      }
+    }
+  },
+  "プリンス・カメハメ": {
+    "en": "Prince Kamehame",
+    "uses": {
+      "K038": {
+        "kind": "title",
+        "display": "Prince Kamehame"
+      }
+    }
+  },
+  "キューブマン": {
+    "en": "Cubeman",
+    "uses": {
+      "K039": {
+        "kind": "title",
+        "display": "Cubeman"
+      }
+    }
+  },
+  "ハンガリー": {
+    "en": "Hungary",
+    "uses": {
+      "K039": {
+        "kind": "origin",
+        "display": "Hungary"
+      }
+    }
+  },
+  "ジャンクマン": {
+    "en": "Junkman",
+    "uses": {
+      "K040": {
+        "kind": "title",
+        "display": "Junkman"
+      }
+    }
+  },
+  "オーストラリア": {
+    "en": "Australia",
+    "uses": {
+      "K040": {
+        "kind": "origin",
+        "display": "Australia"
+      },
+      "K041": {
+        "kind": "origin",
+        "display": "Australia"
+      },
+      "K055": {
+        "kind": "origin",
+        "display": "Australia"
+      },
+      "K170": {
+        "kind": "origin",
+        "display": "Australia"
+      },
+      "K287": {
+        "kind": "origin",
+        "display": "Australia"
+      },
+      "K308": {
+        "kind": "origin",
+        "display": "Australia"
+      }
+    }
+  },
+  "アトランティス": {
+    "en": "Atlantis",
+    "uses": {
+      "K041": {
+        "kind": "title",
+        "display": "Atlantis"
+      }
+    }
+  },
+  "ザ・シーク": {
+    "en": "The Sheik",
+    "uses": {
+      "K042": {
+        "kind": "title",
+        "display": "The Sheik"
+      }
+    }
+  },
+  "イラン": {
+    "en": "Iran",
+    "uses": {
+      "K042": {
+        "kind": "origin",
+        "display": "Iran"
+      }
+    }
+  },
+  "シシカバ・ブー": {
+    "en": "Shishkeba Boo",
+    "uses": {
+      "K043": {
+        "kind": "title",
+        "display": "Shishkeba Boo"
+      }
+    }
+  },
+  "プヨプヨ": {
+    "en": "Puyo Puyo",
+    "uses": {
+      "K044": {
+        "kind": "title",
+        "display": "Puyo Puyo"
+      }
+    }
+  },
+  "南アフリカ": {
+    "en": "South Africa",
+    "uses": {
+      "K044": {
+        "kind": "origin",
+        "display": "South Africa"
+      },
+      "K101": {
+        "kind": "origin",
+        "display": "South Africa"
+      }
+    }
+  },
+  "カニベース": {
+    "en": "Kani Base",
+    "uses": {
+      "K045": {
+        "kind": "title",
+        "display": "Kani Base"
+      }
+    }
+  },
+  "イタリア": {
+    "en": "Italy",
+    "uses": {
+      "K045": {
+        "kind": "origin",
+        "display": "Italy"
+      },
+      "K469": {
+        "kind": "origin",
+        "display": "Italy"
+      }
+    }
+  },
+  "キン肉マン（Ｃ）": {
+    "en": "Kinnikuman (C)",
+    "uses": {
+      "K046": {
+        "kind": "title",
+        "display": "Kinnikuman (C)"
+      },
+      "K443": {
+        "kind": "title",
+        "display": "Kinnikuman (C)"
+      }
+    }
+  },
+  "ミリオン・ヘル": {
+    "en": "Million Hell",
+    "uses": {
+      "K047": {
+        "kind": "title",
+        "display": "Million Hell"
+      }
+    }
+  },
+  "ゴッド・フォン・エリック": {
+    "en": "God von Erich",
+    "uses": {
+      "K048": {
+        "kind": "title",
+        "display": "God von Erich"
+      }
+    }
+  },
+  "スペシャルマン": {
+    "en": "Specialman",
+    "uses": {
+      "K049": {
+        "kind": "title",
+        "display": "Specialman"
+      }
+    }
+  },
+  "ビーンズマン": {
+    "en": "Beansman",
+    "uses": {
+      "K050": {
+        "kind": "title",
+        "display": "Beansman"
+      }
+    }
+  },
+  "ラッカ星": {
+    "en": "Planet Rakka",
+    "uses": {
+      "K050": {
+        "kind": "origin",
+        "display": "Planet Rakka"
+      }
+    }
+  },
+  "クリスタルマン": {
+    "en": "Crystalman",
+    "uses": {
+      "K051": {
+        "kind": "title",
+        "display": "Crystalman"
+      }
+    }
+  },
+  "南極": {
+    "en": "Antarctica",
+    "uses": {
+      "K051": {
+        "kind": "origin",
+        "display": "Antarctica"
+      },
+      "K151": {
+        "kind": "origin",
+        "display": "Antarctica"
+      },
+      "K385": {
+        "kind": "origin",
+        "display": "Antarctica"
+      },
+      "K386": {
+        "kind": "origin",
+        "display": "Antarctica"
+      }
+    }
+  },
+  "バラクーダ": {
+    "en": "Barracuda",
+    "uses": {
+      "K052": {
+        "kind": "title",
+        "display": "Barracuda"
+      }
+    }
+  },
+  "ゴーリキ": {
+    "en": "Goriki",
+    "uses": {
+      "K053": {
+        "kind": "title",
+        "display": "Goriki"
+      }
+    }
+  },
+  "キン肉マングレート": {
+    "en": "Kinnikuman Great",
+    "uses": {
+      "K054": {
+        "kind": "title",
+        "display": "Kinnikuman Great"
+      }
+    }
+  },
+  "ジョーズマン": {
+    "en": "Jawsman",
+    "uses": {
+      "K055": {
+        "kind": "title",
+        "display": "Jawsman"
+      }
+    }
+  },
+  "ラーメンマン（Ｂ）": {
+    "en": "Ramenman (B)",
+    "uses": {
+      "K056": {
+        "kind": "title",
+        "display": "Ramenman (B)"
+      }
+    }
+  },
+  "ウォーズマン（Ｂ）": {
+    "en": "Warsman (B)",
+    "uses": {
+      "K057": {
+        "kind": "title",
+        "display": "Warsman (B)"
+      }
+    }
+  },
+  "オイルマン": {
+    "en": "Oilman",
+    "uses": {
+      "K058": {
+        "kind": "title",
+        "display": "Oilman"
+      }
+    }
+  },
+  "サウジアラビア": {
+    "en": "Saudi Arabia",
+    "uses": {
+      "K058": {
+        "kind": "origin",
+        "display": "Saudi Arabia"
+      },
+      "K153": {
+        "kind": "origin",
+        "display": "Saudi Arabia"
+      }
+    }
+  },
+  "スプレー魔人": {
+    "en": "Spray Majin",
+    "uses": {
+      "K059": {
+        "kind": "title",
+        "display": "Spray Majin"
+      }
+    }
+  },
+  "マレーシア": {
+    "en": "Malaysia",
+    "uses": {
+      "K059": {
+        "kind": "origin",
+        "display": "Malaysia"
+      }
+    }
+  },
+  "プラネットマン": {
+    "en": "Planetman",
+    "uses": {
+      "K060": {
+        "kind": "title",
+        "display": "Planetman"
+      }
+    }
+  },
+  "北極": {
+    "en": "Arctic",
+    "uses": {
+      "K060": {
+        "kind": "origin",
+        "display": "Arctic"
+      },
+      "K139": {
+        "kind": "origin",
+        "display": "Arctic"
+      },
+      "K335": {
+        "kind": "origin",
+        "display": "Arctic"
+      }
+    }
+  },
+  "エリマキトカゲ": {
+    "en": "Frilled Lizard",
+    "uses": {
+      "K061": {
+        "kind": "title",
+        "display": "Frilled Lizard"
+      }
+    }
+  },
+  "コンゴ": {
+    "en": "Congo",
+    "uses": {
+      "K061": {
+        "kind": "origin",
+        "display": "Congo"
+      },
+      "K073": {
+        "kind": "origin",
+        "display": "Congo"
+      },
+      "K092": {
+        "kind": "origin",
+        "display": "Congo"
+      },
+      "K118": {
+        "kind": "origin",
+        "display": "Congo"
+      },
+      "K205": {
+        "kind": "origin",
+        "display": "Congo"
+      },
+      "K253": {
+        "kind": "origin",
+        "display": "Congo"
+      },
+      "K393": {
+        "kind": "origin",
+        "display": "Congo"
+      }
+    }
+  },
+  "ケンダマン": {
+    "en": "Kendaman",
+    "uses": {
+      "K062": {
+        "kind": "title",
+        "display": "Kendaman"
+      }
+    }
+  },
+  "デンマーク": {
+    "en": "Denmark",
+    "uses": {
+      "K062": {
+        "kind": "origin",
+        "display": "Denmark"
+      },
+      "K083": {
+        "kind": "origin",
+        "display": "Denmark"
+      },
+      "K193": {
+        "kind": "origin",
+        "display": "Denmark"
+      },
+      "K260": {
+        "kind": "origin",
+        "display": "Denmark"
+      }
+    }
+  },
+  "ミスターアメリカン": {
+    "en": "Mr. American",
+    "uses": {
+      "K063": {
+        "kind": "title",
+        "display": "Mr. American"
+      }
+    }
+  },
+  "ザ・フィッシャーズ": {
+    "en": "The Fishers",
+    "uses": {
+      "K064": {
+        "kind": "title",
+        "display": "The Fishers"
+      }
+    }
+  },
+  "ブラジル": {
+    "en": "Brazil",
+    "uses": {
+      "K064": {
+        "kind": "origin",
+        "display": "Brazil"
+      },
+      "K085": {
+        "kind": "origin",
+        "display": "Brazil"
+      }
+    }
+  },
+  "スクリュー・キッド": {
+    "en": "Screw Kid",
+    "uses": {
+      "K065": {
+        "kind": "title",
+        "display": "Screw Kid"
+      }
+    }
+  },
+  "アーム・ストロング": {
+    "en": "Arm Strong",
+    "uses": {
+      "K066": {
+        "kind": "title",
+        "display": "Arm Strong"
+      }
+    }
+  },
+  "ビビンバ": {
+    "en": "Bibinba",
+    "uses": {
+      "K067": {
+        "kind": "title",
+        "display": "Bibinba"
+      }
+    }
+  },
+  "ウォッチマン": {
+    "en": "Watchman",
+    "uses": {
+      "K068": {
+        "kind": "title",
+        "display": "Watchman"
+      }
+    }
+  },
+  "スイス": {
+    "en": "Switzerland",
+    "uses": {
+      "K068": {
+        "kind": "origin",
+        "display": "Switzerland"
+      },
+      "K113": {
+        "kind": "origin",
+        "display": "Switzerland"
+      },
+      "K165": {
+        "kind": "origin",
+        "display": "Switzerland"
+      },
+      "K304": {
+        "kind": "origin",
+        "display": "Switzerland"
+      }
+    }
+  },
+  "スプリングマン": {
+    "en": "Springman",
+    "uses": {
+      "K069": {
+        "kind": "title",
+        "display": "Springman"
+      }
+    }
+  },
+  "古代ギリシア": {
+    "en": "Anc. Greece",
+    "uses": {
+      "K069": {
+        "kind": "origin",
+        "display": "Anc. Greece"
+      }
+    }
+  },
+  "ミッショネルズ": {
+    "en": "Missionaries",
+    "uses": {
+      "K070": {
+        "kind": "title",
+        "display": "Missionaries"
+      }
+    }
+  },
+  "ブロッケンマン": {
+    "en": "Brockenman",
+    "uses": {
+      "K071": {
+        "kind": "title",
+        "display": "Brockenman"
+      }
+    }
+  },
+  "エラギネス": {
+    "en": "Eragines",
+    "uses": {
+      "K072": {
+        "kind": "title",
+        "display": "Eragines"
+      }
+    }
+  },
+  "宇宙": {
+    "en": "Space",
+    "uses": {
+      "K072": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K080": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K126": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K127": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K130": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K131": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K132": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K133": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K134": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K135": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K136": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K137": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K142": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K155": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K156": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K157": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K158": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K159": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K160": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K161": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K162": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K163": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K214": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K215": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K216": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K217": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K218": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K219": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K220": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K221": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K222": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K254": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K255": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K256": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K257": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K258": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K349": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K364": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K389": {
+        "kind": "origin",
+        "display": "Space"
+      },
+      "K442": {
+        "kind": "origin",
+        "display": "Space"
+      }
+    }
+  },
+  "スニゲーター": {
+    "en": "Sneagator",
+    "uses": {
+      "K073": {
+        "kind": "title",
+        "display": "Sneagator"
+      }
+    }
+  },
+  "サンシャイン（Ｂ）": {
+    "en": "Sunshine (B)",
+    "uses": {
+      "K074": {
+        "kind": "title",
+        "display": "Sunshine (B)"
+      }
+    }
+  },
+  "ザ・ターボマン": {
+    "en": "The Turboman",
+    "uses": {
+      "K075": {
+        "kind": "title",
+        "display": "The Turboman"
+      }
+    }
+  },
+  "コンバットマン": {
+    "en": "Combatman",
+    "uses": {
+      "K076": {
+        "kind": "title",
+        "display": "Combatman"
+      }
+    }
+  },
+  "ビッグ・ザ・武道": {
+    "en": "Big the Budo",
+    "uses": {
+      "K077": {
+        "kind": "title",
+        "display": "Big the Budo"
+      }
+    }
+  },
+  "ネプチューンマン": {
+    "en": "Neptuneman",
+    "uses": {
+      "K078": {
+        "kind": "title",
+        "display": "Neptuneman"
+      }
+    }
+  },
+  "マイルドマン": {
+    "en": "Mildman",
+    "uses": {
+      "K079": {
+        "kind": "title",
+        "display": "Mildman"
+      }
+    }
+  },
+  "アブドーラ": {
+    "en": "Abdullah",
+    "uses": {
+      "K080": {
+        "kind": "title",
+        "display": "Abdullah"
+      }
+    }
+  },
+  "チエの輪マン": {
+    "en": "Chienowaman",
+    "uses": {
+      "K081": {
+        "kind": "title",
+        "display": "Chienowaman"
+      }
+    }
+  },
+  "ノルウェー": {
+    "en": "Norway",
+    "uses": {
+      "K081": {
+        "kind": "origin",
+        "display": "Norway"
+      }
+    }
+  },
+  "アシュラマン（Ｂ）": {
+    "en": "Ashuraman (B)",
+    "uses": {
+      "K082": {
+        "kind": "title",
+        "display": "Ashuraman (B)"
+      }
+    }
+  },
+  "バイキングマン": {
+    "en": "Bikingman",
+    "uses": {
+      "K083": {
+        "kind": "title",
+        "display": "Bikingman"
+      }
+    }
+  },
+  "サイボーグＳＷ－２６号": {
+    "en": "Cyborg SW-26",
+    "uses": {
+      "K084": {
+        "kind": "title",
+        "display": "Cyborg SW-26"
+      }
+    }
+  },
+  "アマゾンマン": {
+    "en": "Amazonman",
+    "uses": {
+      "K085": {
+        "kind": "title",
+        "display": "Amazonman"
+      }
+    }
+  },
+  "キンターマン": {
+    "en": "Kintaman",
+    "uses": {
+      "K086": {
+        "kind": "title",
+        "display": "Kintaman"
+      }
+    }
+  },
+  "中央アフリカ": {
+    "en": "Central Africa",
+    "uses": {
+      "K086": {
+        "kind": "origin",
+        "display": "Central Africa"
+      }
+    }
+  },
+  "ペーパーミイラ": {
+    "en": "Paper Mummy",
+    "uses": {
+      "K087": {
+        "kind": "title",
+        "display": "Paper Mummy"
+      }
+    }
+  },
+  "クモのコチラス": {
+    "en": "Spider Kochiras",
+    "uses": {
+      "K088": {
+        "kind": "title",
+        "display": "Spider Kochiras"
+      }
+    }
+  },
+  "ハンマーヘッド": {
+    "en": "Hammerhead",
+    "uses": {
+      "K089": {
+        "kind": "title",
+        "display": "Hammerhead"
+      }
+    }
+  },
+  "アモイマン": {
+    "en": "Amoiman",
+    "uses": {
+      "K090": {
+        "kind": "title",
+        "display": "Amoiman"
+      }
+    }
+  },
+  "チリ（イースター島）": {
+    "en": "Easter I., Chile",
+    "uses": {
+      "K090": {
+        "kind": "origin",
+        "display": "Easter I., Chile"
+      }
+    }
+  },
+  "ハング・キラー": {
+    "en": "Hang Killer",
+    "uses": {
+      "K091": {
+        "kind": "title",
+        "display": "Hang Killer"
+      }
+    }
+  },
+  "スネークマン": {
+    "en": "Snakeman",
+    "uses": {
+      "K092": {
+        "kind": "title",
+        "display": "Snakeman"
+      }
+    }
+  },
+  "ビッグラジアル": {
+    "en": "Big Radial",
+    "uses": {
+      "K093": {
+        "kind": "title",
+        "display": "Big Radial"
+      }
+    }
+  },
+  "木・木・人": {
+    "en": "Mokumokujin",
+    "uses": {
+      "K094": {
+        "kind": "title",
+        "display": "Mokumokujin"
+      }
+    }
+  },
+  "森の中": {
+    "en": "In the woods",
+    "uses": {
+      "K094": {
+        "kind": "origin",
+        "display": "In the woods"
+      }
+    }
+  },
+  "マグニチュード１マン": {
+    "en": "Magnitude 1 Man",
+    "uses": {
+      "K095": {
+        "kind": "title",
+        "display": "Magnitude 1 Man"
+      }
+    }
+  },
+  "悪魔騎士": {
+    "en": "Devil Knight",
+    "uses": {
+      "K096": {
+        "kind": "title",
+        "display": "Devil Knight"
+      }
+    }
+  },
+  "パンダマン": {
+    "en": "Pandaman",
+    "uses": {
+      "K097": {
+        "kind": "title",
+        "display": "Pandaman"
+      }
+    }
+  },
+  "コンドラー": {
+    "en": "Condora",
+    "uses": {
+      "K098": {
+        "kind": "title",
+        "display": "Condora"
+      }
+    }
+  },
+  "銅ベルマン": {
+    "en": "Dobellman",
+    "uses": {
+      "K099": {
+        "kind": "title",
+        "display": "Dobellman"
+      }
+    }
+  },
+  "委員長": {
+    "en": "Chairman",
+    "uses": {
+      "K100": {
+        "kind": "title",
+        "display": "Chairman"
+      },
+      "K422": {
+        "kind": "title",
+        "display": "Chairman"
+      }
+    }
+  },
+  "ハラボテ星": {
+    "en": "Planet Harabote",
+    "uses": {
+      "K100": {
+        "kind": "origin",
+        "display": "Harabote"
+      },
+      "K422": {
+        "kind": "origin",
+        "display": "Harabote"
+      }
+    }
+  },
+  "ダイヤマン": {
+    "en": "Diaman",
+    "uses": {
+      "K101": {
+        "kind": "title",
+        "display": "Diaman"
+      }
+    }
+  },
+  "棒棒人": {
+    "en": "Banbanji",
+    "uses": {
+      "K102": {
+        "kind": "title",
+        "display": "Banbanji"
+      }
+    }
+  },
+  "マップマン": {
+    "en": "Mapman",
+    "uses": {
+      "K103": {
+        "kind": "title",
+        "display": "Mapman"
+      }
+    }
+  },
+  "地球": {
+    "en": "Earth",
+    "uses": {
+      "K103": {
+        "kind": "origin",
+        "display": "Earth"
+      }
+    }
+  },
+  "土偶マン": {
+    "en": "Doguman",
+    "uses": {
+      "K104": {
+        "kind": "title",
+        "display": "Doguman"
+      }
+    }
+  },
+  "バッファローマン（Ｂ）": {
+    "en": "Buffaloman (B)",
+    "uses": {
+      "K105": {
+        "kind": "title",
+        "display": "Buffaloman (B)"
+      }
+    }
+  },
+  "ゴッド・シーサー": {
+    "en": "God Shisa",
+    "uses": {
+      "K106": {
+        "kind": "title",
+        "display": "God Shisa"
+      }
+    }
+  },
+  "日本（沖縄）": {
+    "en": "Okinawa",
+    "uses": {
+      "K106": {
+        "kind": "origin",
+        "display": "Okinawa"
+      }
+    }
+  },
+  "サイボーグ・キッド": {
+    "en": "Cyborg Kid",
+    "uses": {
+      "K107": {
+        "kind": "title",
+        "display": "Cyborg Kid"
+      }
+    }
+  },
+  "トールマン": {
+    "en": "Tallman",
+    "uses": {
+      "K108": {
+        "kind": "title",
+        "display": "Tallman"
+      }
+    }
+  },
+  "ザ・マリー": {
+    "en": "The Mari",
+    "uses": {
+      "K109": {
+        "kind": "title",
+        "display": "The Mari"
+      }
+    }
+  },
+  "ロシア": {
+    "en": "Russia",
+    "uses": {
+      "K109": {
+        "kind": "origin",
+        "display": "Russia"
+      },
+      "K226": {
+        "kind": "origin",
+        "display": "Russia"
+      },
+      "K408": {
+        "kind": "origin",
+        "display": "Russia"
+      },
+      "K430": {
+        "kind": "origin",
+        "display": "Russia"
+      },
+      "K468": {
+        "kind": "origin",
+        "display": "Russia"
+      }
+    }
+  },
+  "ダークⅡ世": {
+    "en": "Dark II",
+    "uses": {
+      "K110": {
+        "kind": "title",
+        "display": "Dark II"
+      }
+    }
+  },
+  "フラッシャーバルーン": {
+    "en": "Flasher Balloon",
+    "uses": {
+      "K111": {
+        "kind": "title",
+        "display": "Flasher Balloon"
+      }
+    }
+  },
+  "オランダ": {
+    "en": "Netherlands",
+    "uses": {
+      "K111": {
+        "kind": "origin",
+        "display": "Netherlands"
+      },
+      "K119": {
+        "kind": "origin",
+        "display": "Netherlands"
+      },
+      "K250": {
+        "kind": "origin",
+        "display": "Netherlands"
+      }
+    }
+  },
+  "アポロ・ザ・ジャイアント": {
+    "en": "Apollo the Giant",
+    "uses": {
+      "K112": {
+        "kind": "title",
+        "display": "Apollo the Giant"
+      }
+    }
+  },
+  "カンデラマン": {
+    "en": "Candelaman",
+    "uses": {
+      "K113": {
+        "kind": "title",
+        "display": "Candelaman"
+      }
+    }
+  },
+  "モンゴルマン（Ｂ）": {
+    "en": "Mongolman (B)",
+    "uses": {
+      "K114": {
+        "kind": "title",
+        "display": "Mongolman (B)"
+      }
+    }
+  },
+  "スクリュー・キッド（Ｂ）": {
+    "en": "Screw Kid (B)",
+    "uses": {
+      "K115": {
+        "kind": "title",
+        "display": "Screw Kid (B)"
+      }
+    }
+  },
+  "キン肉マン（Ｄ）": {
+    "en": "Kinnikuman (D)",
+    "uses": {
+      "K116": {
+        "kind": "title",
+        "display": "Kinnikuman (D)"
+      }
+    }
+  },
+  "サンシャイン（Ｃ）": {
+    "en": "Sunshine (C)",
+    "uses": {
+      "K117": {
+        "kind": "title",
+        "display": "Sunshine (C)"
+      }
+    }
+  },
+  "スニゲーター正体": {
+    "en": "Sneagator Unmasked",
+    "uses": {
+      "K118": {
+        "kind": "title",
+        "display": "Sneagator Unmasked"
+      }
+    }
+  },
+  "テール・ランプ": {
+    "en": "Tail Lamp",
+    "uses": {
+      "K119": {
+        "kind": "title",
+        "display": "Tail Lamp"
+      }
+    }
+  },
+  "ポルターガイスト": {
+    "en": "Poltergeist",
+    "uses": {
+      "K120": {
+        "kind": "title",
+        "display": "Poltergeist"
+      }
+    }
+  },
+  "パーソナルマン": {
+    "en": "Personalman",
+    "uses": {
+      "K121": {
+        "kind": "title",
+        "display": "Personalman"
+      }
+    }
+  },
+  "アンモナイトス": {
+    "en": "Ammonites",
+    "uses": {
+      "K122": {
+        "kind": "title",
+        "display": "Ammonites"
+      }
+    }
+  },
+  "ギリシア": {
+    "en": "Greece",
+    "uses": {
+      "K122": {
+        "kind": "origin",
+        "display": "Greece"
+      },
+      "K138": {
+        "kind": "origin",
+        "display": "Greece"
+      },
+      "K282": {
+        "kind": "origin",
+        "display": "Greece"
+      },
+      "K375": {
+        "kind": "origin",
+        "display": "Greece"
+      },
+      "K446": {
+        "kind": "origin",
+        "display": "Greece"
+      }
+    }
+  },
+  "シャネルマン": {
+    "en": "Chanelman",
+    "uses": {
+      "K123": {
+        "kind": "title",
+        "display": "Chanelman"
+      }
+    }
+  },
+  "チャボ・ケロリ": {
+    "en": "Chavo Kerori",
+    "uses": {
+      "K124": {
+        "kind": "title",
+        "display": "Chavo Kerori"
+      }
+    }
+  },
+  "ダイナマイトパイパー": {
+    "en": "Dynamite Piper",
+    "uses": {
+      "K125": {
+        "kind": "title",
+        "display": "Dynamite Piper"
+      }
+    }
+  },
+  "長足ゴン": {
+    "en": "Longlegs Gon",
+    "uses": {
+      "K126": {
+        "kind": "title",
+        "display": "Longlegs Gon"
+      }
+    }
+  },
+  "バズーガーラー": {
+    "en": "Bazugara",
+    "uses": {
+      "K127": {
+        "kind": "title",
+        "display": "Bazugara"
+      }
+    }
+  },
+  "キン肉王妃": {
+    "en": "Queen Kinniku",
+    "uses": {
+      "K128": {
+        "kind": "title",
+        "display": "Queen Kinniku"
+      }
+    }
+  },
+  "中野さん": {
+    "en": "Mr. Nakano",
+    "uses": {
+      "K129": {
+        "kind": "title",
+        "display": "Mr. Nakano"
+      },
+      "K454": {
+        "kind": "title",
+        "display": "Mr. Nakano"
+      }
+    }
+  },
+  "オカマラス": {
+    "en": "Okamaras",
+    "uses": {
+      "K130": {
+        "kind": "title",
+        "display": "Okamaras"
+      }
+    }
+  },
+  "ブラック・キング": {
+    "en": "Black King",
+    "uses": {
+      "K131": {
+        "kind": "title",
+        "display": "Black King"
+      }
+    }
+  },
+  "ブラック・トマホーク": {
+    "en": "Black Tomahawk",
+    "uses": {
+      "K132": {
+        "kind": "title",
+        "display": "Black Tomahawk"
+      }
+    }
+  },
+  "ブラック・カンフー": {
+    "en": "Black Kung Fu",
+    "uses": {
+      "K133": {
+        "kind": "title",
+        "display": "Black Kung Fu"
+      }
+    }
+  },
+  "ブラック・ナイト": {
+    "en": "Black Knight",
+    "uses": {
+      "K134": {
+        "kind": "title",
+        "display": "Black Knight"
+      },
+      "K217": {
+        "kind": "title",
+        "display": "Black Knight"
+      }
+    }
+  },
+  "ブラック・ファイター": {
+    "en": "Black Fighter",
+    "uses": {
+      "K135": {
+        "kind": "title",
+        "display": "Black Fighter"
+      }
+    }
+  },
+  "ブラック・スモーマン": {
+    "en": "Black Sumoman",
+    "uses": {
+      "K136": {
+        "kind": "title",
+        "display": "Black Sumoman"
+      }
+    }
+  },
+  "ブラック・キラー": {
+    "en": "Black Killer",
+    "uses": {
+      "K137": {
+        "kind": "title",
+        "display": "Black Killer"
+      }
+    }
+  },
+  "ミスター・アキレス": {
+    "en": "Mr. Achilles",
+    "uses": {
+      "K138": {
+        "kind": "title",
+        "display": "Mr. Achilles"
+      }
+    }
+  },
+  "惑星バルカン": {
+    "en": "Planet Vulcan",
+    "uses": {
+      "K139": {
+        "kind": "title",
+        "display": "Planet Vulcan"
+      }
+    }
+  },
+  "プレイヤーマン": {
+    "en": "Playerman",
+    "uses": {
+      "K140": {
+        "kind": "title",
+        "display": "Playerman"
+      }
+    }
+  },
+  "アイアン・コマンド": {
+    "en": "Iron Commando",
+    "uses": {
+      "K141": {
+        "kind": "title",
+        "display": "Iron Commando"
+      }
+    }
+  },
+  "ナチグロン": {
+    "en": "Nachiguron",
+    "uses": {
+      "K142": {
+        "kind": "title",
+        "display": "Nachiguron"
+      },
+      "K442": {
+        "kind": "title",
+        "display": "Nachiguron"
+      }
+    }
+  },
+  "ジェロニモ（Ｂ）": {
+    "en": "Geronimo (B)",
+    "uses": {
+      "K143": {
+        "kind": "title",
+        "display": "Geronimo (B)"
+      }
+    }
+  },
+  "アシュラマン（Ｃ）": {
+    "en": "Ashuraman (C)",
+    "uses": {
+      "K144": {
+        "kind": "title",
+        "display": "Ashuraman (C)"
+      }
+    }
+  },
+  "サボテンマン": {
+    "en": "Cactusman",
+    "uses": {
+      "K145": {
+        "kind": "title",
+        "display": "Cactusman"
+      }
+    }
+  },
+  "ブロッケンＪｒ．（Ｂ）": {
+    "en": "Brocken Jr. (B)",
+    "uses": {
+      "K146": {
+        "kind": "title",
+        "display": "Brocken Jr. (B)"
+      }
+    }
+  },
+  "スマイルマン": {
+    "en": "Smileman",
+    "uses": {
+      "K147": {
+        "kind": "title",
+        "display": "Smileman"
+      }
+    }
+  },
+  "ケニア": {
+    "en": "Kenya",
+    "uses": {
+      "K147": {
+        "kind": "origin",
+        "display": "Kenya"
+      }
+    }
+  },
+  "喧嘩男": {
+    "en": "Quarrelman",
+    "uses": {
+      "K148": {
+        "kind": "title",
+        "display": "Quarrelman"
+      }
+    }
+  },
+  "キン肉マン（Ｅ）": {
+    "en": "Kinnikuman (E)",
+    "uses": {
+      "K149": {
+        "kind": "title",
+        "display": "Kinnikuman (E)"
+      }
+    }
+  },
+  "ロビンマスク（Ｂ）": {
+    "en": "Robin Mask (B)",
+    "uses": {
+      "K150": {
+        "kind": "title",
+        "display": "Robin Mask (B)"
+      },
+      "K445": {
+        "kind": "title",
+        "display": "Robin Mask (B)"
+      }
+    }
+  },
+  "フォックスマン": {
+    "en": "Foxman",
+    "uses": {
+      "K151": {
+        "kind": "title",
+        "display": "Foxman"
+      }
+    }
+  },
+  "ＩＣＢＭ": {
+    "en": "ICBM",
+    "uses": {
+      "K152": {
+        "kind": "title",
+        "display": "ICBM"
+      }
+    }
+  },
+  "ローラーマン": {
+    "en": "Rollerman",
+    "uses": {
+      "K153": {
+        "kind": "title",
+        "display": "Rollerman"
+      }
+    }
+  },
+  "オクトバスドラゴン": {
+    "en": "Octopus Dragon",
+    "uses": {
+      "K154": {
+        "kind": "title",
+        "display": "Octopus Dragon"
+      }
+    }
+  },
+  "メトロ星": {
+    "en": "Planet Metro",
+    "uses": {
+      "K154": {
+        "kind": "origin",
+        "display": "Planet Metro"
+      }
+    }
+  },
+  "オクトバスドラゴンの部下Ａ": {
+    "en": "Dragon's Goon A",
+    "uses": {
+      "K155": {
+        "kind": "title",
+        "display": "Dragon's Goon A"
+      }
+    }
+  },
+  "オクトバスドラゴンの部下Ｂ": {
+    "en": "Dragon's Goon B",
+    "uses": {
+      "K156": {
+        "kind": "title",
+        "display": "Dragon's Goon B"
+      }
+    }
+  },
+  "オクトバスドラゴンの部下Ｃ": {
+    "en": "Dragon's Goon C",
+    "uses": {
+      "K157": {
+        "kind": "title",
+        "display": "Dragon's Goon C"
+      }
+    }
+  },
+  "アメラグ超人のボス": {
+    "en": "Football Boss",
+    "uses": {
+      "K158": {
+        "kind": "title",
+        "display": "Football Boss"
+      }
+    }
+  },
+  "凶悪超人Ａ": {
+    "en": "Vicious Chojin A",
+    "uses": {
+      "K159": {
+        "kind": "title",
+        "display": "Vicious Chojin A"
+      }
+    }
+  },
+  "凶悪超人Ｂ": {
+    "en": "Vicious Chojin B",
+    "uses": {
+      "K160": {
+        "kind": "title",
+        "display": "Vicious Chojin B"
+      }
+    }
+  },
+  "ハリゴラス": {
+    "en": "Harigoras",
+    "uses": {
+      "K161": {
+        "kind": "title",
+        "display": "Harigoras"
+      }
+    }
+  },
+  "モーコ星人": {
+    "en": "Alien Moko",
+    "uses": {
+      "K162": {
+        "kind": "title",
+        "display": "Alien Moko"
+      }
+    }
+  },
+  "ウコン": {
+    "en": "Ukon",
+    "uses": {
+      "K163": {
+        "kind": "title",
+        "display": "Ukon"
+      }
+    }
+  },
+  "テリーマン（Ｂ）": {
+    "en": "Terryman (B)",
+    "uses": {
+      "K164": {
+        "kind": "title",
+        "display": "Terryman (B)"
+      }
+    }
+  },
+  "ドクター・ボンベ": {
+    "en": "Dr. Bombe",
+    "uses": {
+      "K165": {
+        "kind": "title",
+        "display": "Dr. Bombe"
+      }
+    }
+  },
+  "バミューダⅢ（Ａ）": {
+    "en": "Bermuda III (A)",
+    "uses": {
+      "K166": {
+        "kind": "title",
+        "display": "Bermuda III (A)"
+      }
+    }
+  },
+  "バミューダⅢ（Ｂ）": {
+    "en": "Bermuda III (B)",
+    "uses": {
+      "K167": {
+        "kind": "title",
+        "display": "Bermuda III (B)"
+      }
+    }
+  },
+  "バミューダⅢ（Ｃ）": {
+    "en": "Bermuda III (C)",
+    "uses": {
+      "K168": {
+        "kind": "title",
+        "display": "Bermuda III (C)"
+      }
+    }
+  },
+  "ハンティング": {
+    "en": "Hunting",
+    "uses": {
+      "K169": {
+        "kind": "title",
+        "display": "Hunting"
+      }
+    }
+  },
+  "ジャンクマン（Ｂ）": {
+    "en": "Junkman (B)",
+    "uses": {
+      "K170": {
+        "kind": "title",
+        "display": "Junkman (B)"
+      }
+    }
+  },
+  "キング・トーン": {
+    "en": "King Ton",
+    "uses": {
+      "K171": {
+        "kind": "title",
+        "display": "King Ton"
+      }
+    }
+  },
+  "キン肉バスター": {
+    "en": "Kinniku Buster",
+    "uses": {
+      "K172": {
+        "kind": "title",
+        "display": "Kinniku Buster"
+      }
+    }
+  },
+  "ダブルレッグ・スープレックス": {
+    "en": "Double Leg Suplex",
+    "uses": {
+      "K173": {
+        "kind": "title",
+        "display": "Double Leg Suplex"
+      }
+    }
+  },
+  "パロ・スペシャル": {
+    "en": "Palo Special",
+    "uses": {
+      "K174": {
+        "kind": "title",
+        "display": "Palo Special"
+      }
+    }
+  },
+  "ロメロ・スペシャル": {
+    "en": "Romero Special",
+    "uses": {
+      "K175": {
+        "kind": "title",
+        "display": "Romero Special"
+      }
+    }
+  },
+  "コブラツイスト": {
+    "en": "Cobra Twist",
+    "uses": {
+      "K176": {
+        "kind": "title",
+        "display": "Cobra Twist"
+      }
+    }
+  },
+  "メキシカン・ローリング・クラッチホールド": {
+    "en": "Mexican Roll",
+    "uses": {
+      "K177": {
+        "kind": "title",
+        "display": "Mexican Roll"
+      }
+    }
+  },
+  "タワーブリッジ": {
+    "en": "Tower Bridge",
+    "uses": {
+      "K178": {
+        "kind": "title",
+        "display": "Tower Bridge"
+      }
+    }
+  },
+  "阿修羅バスター": {
+    "en": "Ashura Buster",
+    "uses": {
+      "K179": {
+        "kind": "title",
+        "display": "Ashura Buster"
+      }
+    }
+  },
+  "ボストン・クラブ": {
+    "en": "Boston Crab",
+    "uses": {
+      "K180": {
+        "kind": "title",
+        "display": "Boston Crab"
+      }
+    }
+  },
+  "ブレーン・バスター": {
+    "en": "Brainbuster",
+    "uses": {
+      "K181": {
+        "kind": "title",
+        "display": "Brainbuster"
+      }
+    }
+  },
+  "ロビンマスク（Ｃ）": {
+    "en": "Robin Mask (C)",
+    "uses": {
+      "K182": {
+        "kind": "title",
+        "display": "Robin Mask (C)"
+      }
+    }
+  },
+  "バッファローマン（Ｃ）": {
+    "en": "Buffaloman (C)",
+    "uses": {
+      "K183": {
+        "kind": "title",
+        "display": "Buffaloman (C)"
+      }
+    }
+  },
+  "ザ・ニンジャ（Ｂ）": {
+    "en": "The Ninja (B)",
+    "uses": {
+      "K184": {
+        "kind": "title",
+        "display": "The Ninja (B)"
+      }
+    }
+  },
+  "悪魔将軍（Ｂ）": {
+    "en": "Akuma Shogun (B)",
+    "uses": {
+      "K185": {
+        "kind": "title",
+        "display": "Akuma Shogun (B)"
+      }
+    }
+  },
+  "キーマン": {
+    "en": "Keyman",
+    "uses": {
+      "K186": {
+        "kind": "title",
+        "display": "Keyman"
+      }
+    }
+  },
+  "ポルトガル": {
+    "en": "Portugal",
+    "uses": {
+      "K186": {
+        "kind": "origin",
+        "display": "Portugal"
+      }
+    }
+  },
+  "ノコギラーマン": {
+    "en": "Nokogiraman",
+    "uses": {
+      "K187": {
+        "kind": "title",
+        "display": "Nokogiraman"
+      }
+    }
+  },
+  "ネプチューンマン（Ｂ）": {
+    "en": "Neptuneman (B)",
+    "uses": {
+      "K188": {
+        "kind": "title",
+        "display": "Neptuneman (B)"
+      }
+    }
+  },
+  "サンシャイン（Ｄ）": {
+    "en": "Sunshine (D)",
+    "uses": {
+      "K189": {
+        "kind": "title",
+        "display": "Sunshine (D)"
+      }
+    }
+  },
+  "ネプチューン・キング": {
+    "en": "Neptune King",
+    "uses": {
+      "K190": {
+        "kind": "title",
+        "display": "Neptune King"
+      }
+    }
+  },
+  "ジェロニモ（Ｃ）": {
+    "en": "Geronimo (C)",
+    "uses": {
+      "K191": {
+        "kind": "title",
+        "display": "Geronimo (C)"
+      }
+    }
+  },
+  "テリーマン（Ｃ）": {
+    "en": "Terryman (C)",
+    "uses": {
+      "K192": {
+        "kind": "title",
+        "display": "Terryman (C)"
+      }
+    }
+  },
+  "ケンダマン（Ｂ）": {
+    "en": "Kendaman (B)",
+    "uses": {
+      "K193": {
+        "kind": "title",
+        "display": "Kendaman (B)"
+      }
+    }
+  },
+  "黄金のマスク": {
+    "en": "Golden Mask",
+    "uses": {
+      "K194": {
+        "kind": "title",
+        "display": "Golden Mask"
+      }
+    }
+  },
+  "銀のマスク": {
+    "en": "Silver Mask",
+    "uses": {
+      "K195": {
+        "kind": "title",
+        "display": "Silver Mask"
+      }
+    }
+  },
+  "サンシャイン（Ｅ）": {
+    "en": "Sunshine (E)",
+    "uses": {
+      "K196": {
+        "kind": "title",
+        "display": "Sunshine (E)"
+      }
+    }
+  },
+  "アシュラマンの父": {
+    "en": "Ashuraman's Father",
+    "uses": {
+      "K197": {
+        "kind": "title",
+        "display": "Ashuraman's Father"
+      }
+    }
+  },
+  "アシュラマン（Ｄ）": {
+    "en": "Ashuraman (D)",
+    "uses": {
+      "K198": {
+        "kind": "title",
+        "display": "Ashuraman (D)"
+      }
+    }
+  },
+  "アイアン・スエット": {
+    "en": "Iron Sweat",
+    "uses": {
+      "K199": {
+        "kind": "title",
+        "display": "Iron Sweat"
+      }
+    }
+  },
+  "アシュラマンの先生": {
+    "en": "Ashuraman's Tutor",
+    "uses": {
+      "K200": {
+        "kind": "title",
+        "display": "Ashuraman's Tutor"
+      }
+    }
+  },
+  "キン肉マン（Ｆ）": {
+    "en": "Kinnikuman (F)",
+    "uses": {
+      "K201": {
+        "kind": "title",
+        "display": "Kinnikuman (F)"
+      }
+    }
+  },
+  "キン肉マン（Ｇ）": {
+    "en": "Kinnikuman (G)",
+    "uses": {
+      "K202": {
+        "kind": "title",
+        "display": "Kinnikuman (G)"
+      }
+    }
+  },
+  "ジェロニモ（Ｄ）": {
+    "en": "Geronimo (D)",
+    "uses": {
+      "K203": {
+        "kind": "title",
+        "display": "Geronimo (D)"
+      }
+    }
+  },
+  "リキシマン（Ｂ）": {
+    "en": "Rikishiman (B)",
+    "uses": {
+      "K204": {
+        "kind": "title",
+        "display": "Rikishiman (B)"
+      }
+    }
+  },
+  "スニゲーター（Ｄ）": {
+    "en": "Sneagator (D)",
+    "uses": {
+      "K205": {
+        "kind": "title",
+        "display": "Sneagator (D)"
+      }
+    }
+  },
+  "スーパー・フェニックス": {
+    "en": "Super Phoenix",
+    "uses": {
+      "K206": {
+        "kind": "title",
+        "display": "Super Phoenix"
+      }
+    }
+  },
+  "ゼブラ": {
+    "en": "Zebra",
+    "uses": {
+      "K207": {
+        "kind": "title",
+        "display": "Zebra"
+      }
+    }
+  },
+  "ナミビア": {
+    "en": "Namibia",
+    "uses": {
+      "K207": {
+        "kind": "origin",
+        "display": "Namibia"
+      },
+      "K267": {
+        "kind": "origin",
+        "display": "Namibia"
+      },
+      "K278": {
+        "kind": "origin",
+        "display": "Namibia"
+      },
+      "K435": {
+        "kind": "origin",
+        "display": "Namibia"
+      }
+    }
+  },
+  "ソルジャー": {
+    "en": "Soldier",
+    "uses": {
+      "K208": {
+        "kind": "title",
+        "display": "Soldier"
+      }
+    }
+  },
+  "悪魔のシンフォニー": {
+    "en": "Devil's Symphony",
+    "uses": {
+      "K209": {
+        "kind": "title",
+        "display": "Devil's Symphony"
+      }
+    }
+  },
+  "マンハッタンドロップ": {
+    "en": "Manhattan Drop",
+    "uses": {
+      "K210": {
+        "kind": "title",
+        "display": "Manhattan Drop"
+      }
+    }
+  },
+  "地獄の断頭台": {
+    "en": "Hell's Guillotine",
+    "uses": {
+      "K211": {
+        "kind": "title",
+        "display": "Hell's Guillotine"
+      }
+    }
+  },
+  "チェーンデスマッチ": {
+    "en": "Chain Deathmatch",
+    "uses": {
+      "K212": {
+        "kind": "title",
+        "display": "Chain Deathmatch"
+      }
+    }
+  },
+  "天上大喧嘩": {
+    "en": "Battle in Heaven",
+    "uses": {
+      "K213": {
+        "kind": "title",
+        "display": "Battle in Heaven"
+      }
+    }
+  },
+  "大ウコン": {
+    "en": "Great Ukon",
+    "uses": {
+      "K214": {
+        "kind": "title",
+        "display": "Great Ukon"
+      }
+    }
+  },
+  "ブラック・メンルイ": {
+    "en": "Black Menrui",
+    "uses": {
+      "K215": {
+        "kind": "title",
+        "display": "Black Menrui"
+      }
+    }
+  },
+  "ブラック・バッファロー": {
+    "en": "Black Buffalo",
+    "uses": {
+      "K216": {
+        "kind": "title",
+        "display": "Black Buffalo"
+      }
+    }
+  },
+  "ブラック・レイン": {
+    "en": "Black Rain",
+    "uses": {
+      "K218": {
+        "kind": "title",
+        "display": "Black Rain"
+      }
+    }
+  },
+  "ブラック・ベア": {
+    "en": "Black Bear",
+    "uses": {
+      "K219": {
+        "kind": "title",
+        "display": "Black Bear"
+      }
+    }
+  },
+  "ブラック・ズモウ": {
+    "en": "Black Zumo",
+    "uses": {
+      "K220": {
+        "kind": "title",
+        "display": "Black Zumo"
+      }
+    }
+  },
+  "ブラック・サタン": {
+    "en": "Black Satan",
+    "uses": {
+      "K221": {
+        "kind": "title",
+        "display": "Black Satan"
+      }
+    }
+  },
+  "ブラック・エンペラー": {
+    "en": "Black Emperor",
+    "uses": {
+      "K222": {
+        "kind": "title",
+        "display": "Black Emperor"
+      }
+    }
+  },
+  "ホルモン・ヤーキ": {
+    "en": "Horumon Yaki",
+    "uses": {
+      "K223": {
+        "kind": "title",
+        "display": "Horumon Yaki"
+      }
+    }
+  },
+  "ビッグボディ": {
+    "en": "Big Body",
+    "uses": {
+      "K224": {
+        "kind": "title",
+        "display": "Big Body"
+      }
+    }
+  },
+  "マリポーサ": {
+    "en": "Mariposa",
+    "uses": {
+      "K225": {
+        "kind": "title",
+        "display": "Mariposa"
+      }
+    }
+  },
+  "マンモスマン": {
+    "en": "Mammothman",
+    "uses": {
+      "K226": {
+        "kind": "title",
+        "display": "Mammothman"
+      },
+      "K430": {
+        "kind": "title",
+        "display": "Mammothman"
+      }
+    }
+  },
+  "ザ・ホークマン": {
+    "en": "The Hawkman",
+    "uses": {
+      "K227": {
+        "kind": "title",
+        "display": "The Hawkman"
+      }
+    }
+  },
+  "ミスター・ＶＴＲ": {
+    "en": "Mr. VTR",
+    "uses": {
+      "K228": {
+        "kind": "title",
+        "display": "Mr. VTR"
+      }
+    }
+  },
+  "ペンチマン": {
+    "en": "Pliersman",
+    "uses": {
+      "K229": {
+        "kind": "title",
+        "display": "Pliersman"
+      },
+      "K437": {
+        "kind": "title",
+        "display": "Pliersman"
+      }
+    }
+  },
+  "トリニダード・トバゴ": {
+    "en": "Trin. & Tobago",
+    "uses": {
+      "K229": {
+        "kind": "origin",
+        "display": "Trin. & Tobago"
+      },
+      "K437": {
+        "kind": "origin",
+        "display": "Trin. & Tobago"
+      }
+    }
+  },
+  "キン肉マンＶＳバッファローマン（Ａ）": {
+    "en": "Kinniku vs Buff A",
+    "uses": {
+      "K230": {
+        "kind": "title",
+        "display": "Kinniku vs Buff A"
+      }
+    }
+  },
+  "キン肉マンＶＳバッファローマン（Ｂ）": {
+    "en": "Kinniku vs Buff B",
+    "uses": {
+      "K231": {
+        "kind": "title",
+        "display": "Kinniku vs Buff B"
+      }
+    }
+  },
+  "ウォーズマンＶＳキン肉マン（Ａ）": {
+    "en": "Wars vs Kinniku A",
+    "uses": {
+      "K232": {
+        "kind": "title",
+        "display": "Wars vs Kinniku A"
+      }
+    }
+  },
+  "ウォーズマンＶＳキン肉マン（Ｂ）": {
+    "en": "Wars vs Kinniku B",
+    "uses": {
+      "K233": {
+        "kind": "title",
+        "display": "Wars vs Kinniku B"
+      }
+    }
+  },
+  "キン肉マンＶＳ悪魔将軍": {
+    "en": "Kinniku vs Shogun",
+    "uses": {
+      "K234": {
+        "kind": "title",
+        "display": "Kinniku vs Shogun"
+      }
+    }
+  },
+  "キン肉マンＶＳスニゲーター": {
+    "en": "Kinniku vs Gator",
+    "uses": {
+      "K235": {
+        "kind": "title",
+        "display": "Kinniku vs Gator"
+      }
+    }
+  },
+  "悪魔将軍ＶＳキン肉マン": {
+    "en": "Shogun vs Kinniku",
+    "uses": {
+      "K236": {
+        "kind": "title",
+        "display": "Shogun vs Kinniku"
+      }
+    }
+  },
+  "スカイマンＶＳテリーマン": {
+    "en": "Sky vs Terry",
+    "uses": {
+      "K237": {
+        "kind": "title",
+        "display": "Sky vs Terry"
+      }
+    }
+  },
+  "ネプチューンマンＶＳペンタゴン": {
+    "en": "Neptune vs Pentagon",
+    "uses": {
+      "K238": {
+        "kind": "title",
+        "display": "Neptune vs Pentagon"
+      }
+    }
+  },
+  "ロビンマスクＶＳジョーズマン": {
+    "en": "Robin vs Jawsman",
+    "uses": {
+      "K239": {
+        "kind": "title",
+        "display": "Robin vs Jawsman"
+      }
+    }
+  },
+  "キング・ザ・１００トン": {
+    "en": "King the 100-Ton",
+    "uses": {
+      "K240": {
+        "kind": "title",
+        "display": "King the 100-Ton"
+      },
+      "K438": {
+        "kind": "title",
+        "display": "King the 100-Ton"
+      }
+    }
+  },
+  "ミート（Ｂ）": {
+    "en": "Meat (B)",
+    "uses": {
+      "K241": {
+        "kind": "title",
+        "display": "Meat (B)"
+      }
+    }
+  },
+  "テリーマン（Ｄ）": {
+    "en": "Terryman (D)",
+    "uses": {
+      "K242": {
+        "kind": "title",
+        "display": "Terryman (D)"
+      }
+    }
+  },
+  "ゴーレムマン": {
+    "en": "Golemman",
+    "uses": {
+      "K243": {
+        "kind": "title",
+        "display": "Golemman"
+      },
+      "K447": {
+        "kind": "title",
+        "display": "Golemman"
+      }
+    }
+  },
+  "イスラエル": {
+    "en": "Israel",
+    "uses": {
+      "K243": {
+        "kind": "origin",
+        "display": "Israel"
+      },
+      "K447": {
+        "kind": "origin",
+        "display": "Israel"
+      }
+    }
+  },
+  "ミステリアン・パートナー": {
+    "en": "Mystery Partner",
+    "uses": {
+      "K244": {
+        "kind": "title",
+        "display": "Mystery Partner"
+      }
+    }
+  },
+  "アシュラマン（Ｅ）": {
+    "en": "Ashuraman (E)",
+    "uses": {
+      "K245": {
+        "kind": "title",
+        "display": "Ashuraman (E)"
+      }
+    }
+  },
+  "ミキサー大帝": {
+    "en": "Mixer Emperor",
+    "uses": {
+      "K246": {
+        "kind": "title",
+        "display": "Mixer Emperor"
+      },
+      "K439": {
+        "kind": "title",
+        "display": "Mixer Emperor"
+      }
+    }
+  },
+  "ベンキーマン（Ｂ）": {
+    "en": "Benkiiman (B)",
+    "uses": {
+      "K247": {
+        "kind": "title",
+        "display": "Benkiiman (B)"
+      }
+    }
+  },
+  "ザ・ハンター": {
+    "en": "The Hunter",
+    "uses": {
+      "K248": {
+        "kind": "title",
+        "display": "The Hunter"
+      }
+    }
+  },
+  "レオパルドン": {
+    "en": "Leopardon",
+    "uses": {
+      "K249": {
+        "kind": "title",
+        "display": "Leopardon"
+      },
+      "K450": {
+        "kind": "title",
+        "display": "Leopardon"
+      }
+    }
+  },
+  "ヘビー・メタル": {
+    "en": "Heavy Metal",
+    "uses": {
+      "K250": {
+        "kind": "title",
+        "display": "Heavy Metal"
+      }
+    }
+  },
+  "ミスターカーメン（Ｂ）": {
+    "en": "Mr. Khamen (B)",
+    "uses": {
+      "K251": {
+        "kind": "title",
+        "display": "Mr. Khamen (B)"
+      }
+    }
+  },
+  "キン肉マン（Ｈ）": {
+    "en": "Kinnikuman (H)",
+    "uses": {
+      "K252": {
+        "kind": "title",
+        "display": "Kinnikuman (H)"
+      }
+    }
+  },
+  "スニゲーター（Ｅ）": {
+    "en": "Sneagator (E)",
+    "uses": {
+      "K253": {
+        "kind": "title",
+        "display": "Sneagator (E)"
+      }
+    }
+  },
+  "サタンプリンス": {
+    "en": "Satan Prince",
+    "uses": {
+      "K254": {
+        "kind": "title",
+        "display": "Satan Prince"
+      }
+    }
+  },
+  "ハニワサタン": {
+    "en": "Haniwa Satan",
+    "uses": {
+      "K255": {
+        "kind": "title",
+        "display": "Haniwa Satan"
+      }
+    }
+  },
+  "コブラサタン": {
+    "en": "Cobra Satan",
+    "uses": {
+      "K256": {
+        "kind": "title",
+        "display": "Cobra Satan"
+      }
+    }
+  },
+  "サタンキング": {
+    "en": "Satan King",
+    "uses": {
+      "K257": {
+        "kind": "title",
+        "display": "Satan King"
+      }
+    }
+  },
+  "ガンサタン": {
+    "en": "Gan Satan",
+    "uses": {
+      "K258": {
+        "kind": "title",
+        "display": "Gan Satan"
+      }
+    }
+  },
+  "ミート（Ｃ）": {
+    "en": "Meat (C)",
+    "uses": {
+      "K259": {
+        "kind": "title",
+        "display": "Meat (C)"
+      }
+    }
+  },
+  "ケンダマン（Ｃ）": {
+    "en": "Kendaman (C)",
+    "uses": {
+      "K260": {
+        "kind": "title",
+        "display": "Kendaman (C)"
+      }
+    }
+  },
+  "ザ・ホークマン（Ｂ）": {
+    "en": "The Hawkman (B)",
+    "uses": {
+      "K261": {
+        "kind": "title",
+        "display": "The Hawkman (B)"
+      }
+    }
+  },
+  "天上界超人の神": {
+    "en": "Chojin God",
+    "uses": {
+      "K262": {
+        "kind": "title",
+        "display": "Chojin God"
+      }
+    }
+  },
+  "フェニックスマン": {
+    "en": "Phoenixman",
+    "uses": {
+      "K263": {
+        "kind": "title",
+        "display": "Phoenixman"
+      }
+    }
+  },
+  "ぬすっとジョージ": {
+    "en": "George the Thief",
+    "uses": {
+      "K264": {
+        "kind": "title",
+        "display": "George the Thief"
+      }
+    }
+  },
+  "ストロングマン": {
+    "en": "Strongman",
+    "uses": {
+      "K265": {
+        "kind": "title",
+        "display": "Strongman"
+      }
+    }
+  },
+  "ソルジャーマン": {
+    "en": "Soldierman",
+    "uses": {
+      "K266": {
+        "kind": "title",
+        "display": "Soldierman"
+      }
+    }
+  },
+  "パワフルマン": {
+    "en": "Powerfulman",
+    "uses": {
+      "K267": {
+        "kind": "title",
+        "display": "Powerfulman"
+      }
+    }
+  },
+  "キャノン・ボーラー": {
+    "en": "Cannon Baller",
+    "uses": {
+      "K268": {
+        "kind": "title",
+        "display": "Cannon Baller"
+      }
+    }
+  },
+  "イラク": {
+    "en": "Iraq",
+    "uses": {
+      "K268": {
+        "kind": "origin",
+        "display": "Iraq"
+      }
+    }
+  },
+  "キング・ザ・１００トン（Ｂ）": {
+    "en": "King 100-Ton (B)",
+    "uses": {
+      "K269": {
+        "kind": "title",
+        "display": "King 100-Ton (B)"
+      }
+    }
+  },
+  "バッファローマン（Ｄ）": {
+    "en": "Buffaloman (D)",
+    "uses": {
+      "K270": {
+        "kind": "title",
+        "display": "Buffaloman (D)"
+      }
+    }
+  },
+  "テリーマン（Ｅ）": {
+    "en": "Terryman (E)",
+    "uses": {
+      "K271": {
+        "kind": "title",
+        "display": "Terryman (E)"
+      }
+    }
+  },
+  "サンシャイン（Ｆ）": {
+    "en": "Sunshine (F)",
+    "uses": {
+      "K272": {
+        "kind": "title",
+        "display": "Sunshine (F)"
+      }
+    }
+  },
+  "ロビンマスク（Ｄ）": {
+    "en": "Robin Mask (D)",
+    "uses": {
+      "K273": {
+        "kind": "title",
+        "display": "Robin Mask (D)"
+      }
+    }
+  },
+  "テリーマン（Ｆ）": {
+    "en": "Terryman (F)",
+    "uses": {
+      "K274": {
+        "kind": "title",
+        "display": "Terryman (F)"
+      }
+    }
+  },
+  "ディッキーマン": {
+    "en": "Dickyman",
+    "uses": {
+      "K275": {
+        "kind": "title",
+        "display": "Dickyman"
+      }
+    }
+  },
+  "キン肉マン（Ｉ）": {
+    "en": "Kinnikuman (I)",
+    "uses": {
+      "K276": {
+        "kind": "title",
+        "display": "Kinnikuman (I)"
+      }
+    }
+  },
+  "フェニックス（Ｂ）": {
+    "en": "Phoenix (B)",
+    "uses": {
+      "K277": {
+        "kind": "title",
+        "display": "Phoenix (B)"
+      }
+    }
+  },
+  "ゼブラ（Ｂ）": {
+    "en": "Zebra (B)",
+    "uses": {
+      "K278": {
+        "kind": "title",
+        "display": "Zebra (B)"
+      }
+    }
+  },
+  "ソルジャー（Ｂ）": {
+    "en": "Soldier (B)",
+    "uses": {
+      "K279": {
+        "kind": "title",
+        "display": "Soldier (B)"
+      }
+    }
+  },
+  "ビッグボディ（Ｂ）": {
+    "en": "Big Body (B)",
+    "uses": {
+      "K280": {
+        "kind": "title",
+        "display": "Big Body (B)"
+      }
+    }
+  },
+  "マリポーサ（Ｂ）": {
+    "en": "Mariposa (B)",
+    "uses": {
+      "K281": {
+        "kind": "title",
+        "display": "Mariposa (B)"
+      }
+    }
+  },
+  "パルテノン": {
+    "en": "Parthenon",
+    "uses": {
+      "K282": {
+        "kind": "title",
+        "display": "Parthenon"
+      },
+      "K446": {
+        "kind": "title",
+        "display": "Parthenon"
+      }
+    }
+  },
+  "ロビンマスク（Ｅ）": {
+    "en": "Robin Mask (E)",
+    "uses": {
+      "K283": {
+        "kind": "title",
+        "display": "Robin Mask (E)"
+      }
+    }
+  },
+  "バッファローマン（Ｅ）": {
+    "en": "Buffaloman (E)",
+    "uses": {
+      "K284": {
+        "kind": "title",
+        "display": "Buffaloman (E)"
+      }
+    }
+  },
+  "ウォーズマン（Ｃ）": {
+    "en": "Warsman (C)",
+    "uses": {
+      "K285": {
+        "kind": "title",
+        "display": "Warsman (C)"
+      }
+    }
+  },
+  "ミキサー大帝（Ｂ）": {
+    "en": "Mixer Emperor (B)",
+    "uses": {
+      "K286": {
+        "kind": "title",
+        "display": "Mixer Emperor (B)"
+      }
+    }
+  },
+  "バイクマン": {
+    "en": "Bikeman",
+    "uses": {
+      "K287": {
+        "kind": "title",
+        "display": "Bikeman"
+      }
+    }
+  },
+  "ザ・ニンジャ（Ｃ）": {
+    "en": "The Ninja (C)",
+    "uses": {
+      "K288": {
+        "kind": "title",
+        "display": "The Ninja (C)"
+      }
+    }
+  },
+  "ロビンマスク（Ｆ）": {
+    "en": "Robin Mask (F)",
+    "uses": {
+      "K289": {
+        "kind": "title",
+        "display": "Robin Mask (F)"
+      }
+    }
+  },
+  "ぬすっとジョージ（Ｂ）": {
+    "en": "George (B)",
+    "uses": {
+      "K290": {
+        "kind": "title",
+        "display": "George (B)"
+      }
+    }
+  },
+  "ソルジャー（Ｃ）": {
+    "en": "Soldier (C)",
+    "uses": {
+      "K291": {
+        "kind": "title",
+        "display": "Soldier (C)"
+      }
+    }
+  },
+  "サタンクロス": {
+    "en": "Satan Cross",
+    "uses": {
+      "K292": {
+        "kind": "title",
+        "display": "Satan Cross"
+      },
+      "K451": {
+        "kind": "title",
+        "display": "Satan Cross"
+      }
+    }
+  },
+  "ロビンマスクの父": {
+    "en": "Robin Mask's Dad",
+    "uses": {
+      "K293": {
+        "kind": "title",
+        "display": "Robin Mask's Dad"
+      }
+    }
+  },
+  "ザ・ニンジャ（Ｄ）": {
+    "en": "The Ninja (D)",
+    "uses": {
+      "K294": {
+        "kind": "title",
+        "display": "The Ninja (D)"
+      }
+    }
+  },
+  "ザ・マンリキ": {
+    "en": "The Manriki",
+    "uses": {
+      "K295": {
+        "kind": "title",
+        "display": "The Manriki"
+      },
+      "K448": {
+        "kind": "title",
+        "display": "The Manriki"
+      }
+    }
+  },
+  "スウェーデン": {
+    "en": "Sweden",
+    "uses": {
+      "K295": {
+        "kind": "origin",
+        "display": "Sweden"
+      },
+      "K321": {
+        "kind": "origin",
+        "display": "Sweden"
+      },
+      "K448": {
+        "kind": "origin",
+        "display": "Sweden"
+      }
+    }
+  },
+  "ザ・バラクーダ（Ｂ）": {
+    "en": "Barracuda (B)",
+    "uses": {
+      "K296": {
+        "kind": "title",
+        "display": "Barracuda (B)"
+      }
+    }
+  },
+  "ウォーズマン（Ｄ）": {
+    "en": "Warsman (D)",
+    "uses": {
+      "K297": {
+        "kind": "title",
+        "display": "Warsman (D)"
+      }
+    }
+  },
+  "ハイドラキング": {
+    "en": "Hydra King",
+    "uses": {
+      "K298": {
+        "kind": "title",
+        "display": "Hydra King"
+      }
+    }
+  },
+  "ハイドラ星": {
+    "en": "Planet Hydra",
+    "uses": {
+      "K298": {
+        "kind": "origin",
+        "display": "Planet Hydra"
+      }
+    }
+  },
+  "ニューブラックホール": {
+    "en": "New Black Hole",
+    "uses": {
+      "K299": {
+        "kind": "title",
+        "display": "New Black Hole"
+      }
+    }
+  },
+  "ニューアシュラマン": {
+    "en": "New Ashuraman",
+    "uses": {
+      "K300": {
+        "kind": "title",
+        "display": "New Ashuraman"
+      }
+    }
+  },
+  "ニューサンシャイン": {
+    "en": "New Sunshine",
+    "uses": {
+      "K301": {
+        "kind": "title",
+        "display": "New Sunshine"
+      }
+    }
+  },
+  "キン肉マン（Ｊ）": {
+    "en": "Kinnikuman (J)",
+    "uses": {
+      "K302": {
+        "kind": "title",
+        "display": "Kinnikuman (J)"
+      }
+    }
+  },
+  "キン肉マングレート（Ｂ）": {
+    "en": "Kinnikuman Great B",
+    "uses": {
+      "K303": {
+        "kind": "title",
+        "display": "Kinnikuman Great B"
+      }
+    }
+  },
+  "ドクター・ボンベ（Ｂ）": {
+    "en": "Dr. Bombe (B)",
+    "uses": {
+      "K304": {
+        "kind": "title",
+        "display": "Dr. Bombe (B)"
+      }
+    }
+  },
+  "アシュラマン（Ｆ）": {
+    "en": "Ashuraman (F)",
+    "uses": {
+      "K305": {
+        "kind": "title",
+        "display": "Ashuraman (F)"
+      }
+    }
+  },
+  "サンシャイン（Ｇ）": {
+    "en": "Sunshine (G)",
+    "uses": {
+      "K306": {
+        "kind": "title",
+        "display": "Sunshine (G)"
+      }
+    }
+  },
+  "モーターマン": {
+    "en": "Motorman",
+    "uses": {
+      "K307": {
+        "kind": "title",
+        "display": "Motorman"
+      }
+    }
+  },
+  "バイクマン（Ｂ）": {
+    "en": "Bikeman (B)",
+    "uses": {
+      "K308": {
+        "kind": "title",
+        "display": "Bikeman (B)"
+      }
+    }
+  },
+  "ラーメンマン（Ｃ）": {
+    "en": "Ramenman (C)",
+    "uses": {
+      "K309": {
+        "kind": "title",
+        "display": "Ramenman (C)"
+      }
+    }
+  },
+  "サタンクロス（Ｂ）": {
+    "en": "Satan Cross (B)",
+    "uses": {
+      "K310": {
+        "kind": "title",
+        "display": "Satan Cross (B)"
+      }
+    }
+  },
+  "サタンクロス（Ｃ）": {
+    "en": "Satan Cross (C)",
+    "uses": {
+      "K311": {
+        "kind": "title",
+        "display": "Satan Cross (C)"
+      }
+    }
+  },
+  "ウォーズマン（Ｅ）": {
+    "en": "Warsman (E)",
+    "uses": {
+      "K312": {
+        "kind": "title",
+        "display": "Warsman (E)"
+      }
+    }
+  },
+  "ラーメンマン（Ｄ）": {
+    "en": "Ramenman (D)",
+    "uses": {
+      "K313": {
+        "kind": "title",
+        "display": "Ramenman (D)"
+      }
+    }
+  },
+  "ウォーズマン（Ｆ）": {
+    "en": "Warsman (F)",
+    "uses": {
+      "K314": {
+        "kind": "title",
+        "display": "Warsman (F)"
+      }
+    }
+  },
+  "テリーマン（Ｇ）": {
+    "en": "Terryman (G)",
+    "uses": {
+      "K315": {
+        "kind": "title",
+        "display": "Terryman (G)"
+      }
+    }
+  },
+  "ブロッケンＪｒ．（Ｃ）": {
+    "en": "Brocken Jr. (C)",
+    "uses": {
+      "K316": {
+        "kind": "title",
+        "display": "Brocken Jr. (C)"
+      }
+    }
+  },
+  "キン肉マン（Ｋ）": {
+    "en": "Kinnikuman (K)",
+    "uses": {
+      "K317": {
+        "kind": "title",
+        "display": "Kinnikuman (K)"
+      }
+    }
+  },
+  "ウォーズマン（Ｇ）": {
+    "en": "Warsman (G)",
+    "uses": {
+      "K318": {
+        "kind": "title",
+        "display": "Warsman (G)"
+      }
+    }
+  },
+  "ホークマン（Ｃ）": {
+    "en": "Hawkman (C)",
+    "uses": {
+      "K319": {
+        "kind": "title",
+        "display": "Hawkman (C)"
+      }
+    }
+  },
+  "キング・ザ・１００トン（Ｃ）": {
+    "en": "King 100-Ton (C)",
+    "uses": {
+      "K320": {
+        "kind": "title",
+        "display": "King 100-Ton (C)"
+      }
+    }
+  },
+  "ザ・マンリキ（Ｂ）": {
+    "en": "The Manriki (B)",
+    "uses": {
+      "K321": {
+        "kind": "title",
+        "display": "The Manriki (B)"
+      }
+    }
+  },
+  "超人墓場のオニ": {
+    "en": "Graveyard Ogre",
+    "uses": {
+      "K322": {
+        "kind": "title",
+        "display": "Graveyard Ogre"
+      }
+    }
+  },
+  "超人墓場": {
+    "en": "Chojin Grave",
+    "uses": {
+      "K322": {
+        "kind": "origin",
+        "display": "Chojin Grave"
+      }
+    }
+  },
+  "ウォーズマンＶＳザ・マンリキ": {
+    "en": "Wars vs Manriki",
+    "uses": {
+      "K323": {
+        "kind": "title",
+        "display": "Wars vs Manriki"
+      }
+    }
+  },
+  "キン肉マン・スーパー・フェニックス": {
+    "en": "Super Phoenix",
+    "uses": {
+      "K324": {
+        "kind": "title",
+        "display": "Super Phoenix"
+      }
+    }
+  },
+  "キン肉マン（Ｌ）": {
+    "en": "Kinnikuman (L)",
+    "uses": {
+      "K325": {
+        "kind": "title",
+        "display": "Kinnikuman (L)"
+      }
+    }
+  },
+  "モンゴルマン（Ｃ）": {
+    "en": "Mongolman (C)",
+    "uses": {
+      "K326": {
+        "kind": "title",
+        "display": "Mongolman (C)"
+      }
+    }
+  },
+  "ロビンマスク（Ｇ）": {
+    "en": "Robin Mask (G)",
+    "uses": {
+      "K327": {
+        "kind": "title",
+        "display": "Robin Mask (G)"
+      }
+    }
+  },
+  "サタンクロス（Ｄ）": {
+    "en": "Satan Cross (D)",
+    "uses": {
+      "K328": {
+        "kind": "title",
+        "display": "Satan Cross (D)"
+      }
+    }
+  },
+  "ロビンマスク（Ｈ）": {
+    "en": "Robin Mask (H)",
+    "uses": {
+      "K329": {
+        "kind": "title",
+        "display": "Robin Mask (H)"
+      }
+    }
+  },
+  "リキシマン（Ｃ）": {
+    "en": "Rikishiman (C)",
+    "uses": {
+      "K330": {
+        "kind": "title",
+        "display": "Rikishiman (C)"
+      }
+    }
+  },
+  "ブロッケンＪｒ．（Ｄ）": {
+    "en": "Brocken Jr. (D)",
+    "uses": {
+      "K331": {
+        "kind": "title",
+        "display": "Brocken Jr. (D)"
+      }
+    }
+  },
+  "喧嘩男（Ｂ）": {
+    "en": "Quarrelman (B)",
+    "uses": {
+      "K332": {
+        "kind": "title",
+        "display": "Quarrelman (B)"
+      }
+    }
+  },
+  "ネプチューンマン（Ｃ）": {
+    "en": "Neptuneman (C)",
+    "uses": {
+      "K333": {
+        "kind": "title",
+        "display": "Neptuneman (C)"
+      }
+    }
+  },
+  "ネプチューンマン（Ｄ）": {
+    "en": "Neptuneman (D)",
+    "uses": {
+      "K334": {
+        "kind": "title",
+        "display": "Neptuneman (D)"
+      }
+    }
+  },
+  "ミサイルマン": {
+    "en": "Missileman",
+    "uses": {
+      "K335": {
+        "kind": "title",
+        "display": "Missileman"
+      }
+    }
+  },
+  "ブルドーザーマン": {
+    "en": "Bulldozerman",
+    "uses": {
+      "K336": {
+        "kind": "title",
+        "display": "Bulldozerman"
+      }
+    }
+  },
+  "ウールマン": {
+    "en": "Woolman",
+    "uses": {
+      "K337": {
+        "kind": "title",
+        "display": "Woolman"
+      }
+    }
+  },
+  "ニュージーランド": {
+    "en": "New Zealand",
+    "uses": {
+      "K337": {
+        "kind": "origin",
+        "display": "New Zealand"
+      }
+    }
+  },
+  "キン肉マン（Ｍ）": {
+    "en": "Kinnikuman (M)",
+    "uses": {
+      "K338": {
+        "kind": "title",
+        "display": "Kinnikuman (M)"
+      }
+    }
+  },
+  "テリーマン（Ｈ）": {
+    "en": "Terryman (H)",
+    "uses": {
+      "K339": {
+        "kind": "title",
+        "display": "Terryman (H)"
+      }
+    }
+  },
+  "モンゴルマン（Ｄ）": {
+    "en": "Mongolman (D)",
+    "uses": {
+      "K340": {
+        "kind": "title",
+        "display": "Mongolman (D)"
+      }
+    }
+  },
+  "ロビンマスク（Ｉ）": {
+    "en": "Robin Mask (I)",
+    "uses": {
+      "K341": {
+        "kind": "title",
+        "display": "Robin Mask (I)"
+      }
+    }
+  },
+  "ウォーズマン（Ｈ）": {
+    "en": "Warsman (H)",
+    "uses": {
+      "K342": {
+        "kind": "title",
+        "display": "Warsman (H)"
+      }
+    }
+  },
+  "ブロッケンＪｒ．（Ｅ）": {
+    "en": "Brocken Jr. (E)",
+    "uses": {
+      "K343": {
+        "kind": "title",
+        "display": "Brocken Jr. (E)"
+      }
+    }
+  },
+  "バッファローマン（Ｆ）": {
+    "en": "Buffaloman (F)",
+    "uses": {
+      "K344": {
+        "kind": "title",
+        "display": "Buffaloman (F)"
+      }
+    }
+  },
+  "リキシマン（Ｄ）": {
+    "en": "Rikishiman (D)",
+    "uses": {
+      "K345": {
+        "kind": "title",
+        "display": "Rikishiman (D)"
+      }
+    }
+  },
+  "ジェロニモ（Ｅ）": {
+    "en": "Geronimo (E)",
+    "uses": {
+      "K346": {
+        "kind": "title",
+        "display": "Geronimo (E)"
+      }
+    }
+  },
+  "天の女王": {
+    "en": "Queen of Heaven",
+    "uses": {
+      "K347": {
+        "kind": "title",
+        "display": "Queen of Heaven"
+      }
+    }
+  },
+  "アシュラマンの母": {
+    "en": "Ashuraman's Mother",
+    "uses": {
+      "K348": {
+        "kind": "title",
+        "display": "Ashuraman's Mother"
+      }
+    }
+  },
+  "セメントス": {
+    "en": "Cementos",
+    "uses": {
+      "K349": {
+        "kind": "title",
+        "display": "Cementos"
+      }
+    }
+  },
+  "ジェロニモ（Ｆ）": {
+    "en": "Geronimo (F)",
+    "uses": {
+      "K350": {
+        "kind": "title",
+        "display": "Geronimo (F)"
+      }
+    }
+  },
+  "リキシマン（Ｅ）": {
+    "en": "Rikishiman (E)",
+    "uses": {
+      "K351": {
+        "kind": "title",
+        "display": "Rikishiman (E)"
+      }
+    }
+  },
+  "ブロッケンＪｒ．（Ｆ）": {
+    "en": "Brocken Jr. (F)",
+    "uses": {
+      "K352": {
+        "kind": "title",
+        "display": "Brocken Jr. (F)"
+      }
+    }
+  },
+  "テリーマン（Ｉ）": {
+    "en": "Terryman (I)",
+    "uses": {
+      "K353": {
+        "kind": "title",
+        "display": "Terryman (I)"
+      }
+    }
+  },
+  "ウォーズマン（Ｉ）": {
+    "en": "Warsman (I)",
+    "uses": {
+      "K354": {
+        "kind": "title",
+        "display": "Warsman (I)"
+      }
+    }
+  },
+  "ロビンマスク（Ｊ）": {
+    "en": "Robin Mask (J)",
+    "uses": {
+      "K355": {
+        "kind": "title",
+        "display": "Robin Mask (J)"
+      }
+    }
+  },
+  "ジェロニモ（Ｇ）": {
+    "en": "Geronimo (G)",
+    "uses": {
+      "K356": {
+        "kind": "title",
+        "display": "Geronimo (G)"
+      }
+    }
+  },
+  "キン肉マン（Ｎ）": {
+    "en": "Kinnikuman (N)",
+    "uses": {
+      "K357": {
+        "kind": "title",
+        "display": "Kinnikuman (N)"
+      }
+    }
+  },
+  "キン肉マン（Ｏ）": {
+    "en": "Kinnikuman (O)",
+    "uses": {
+      "K358": {
+        "kind": "title",
+        "display": "Kinnikuman (O)"
+      }
+    }
+  },
+  "キン肉マン（Ｐ）": {
+    "en": "Kinnikuman (P)",
+    "uses": {
+      "K359": {
+        "kind": "title",
+        "display": "Kinnikuman (P)"
+      }
+    }
+  },
+  "キン肉マン（Ｑ）": {
+    "en": "Kinnikuman (Q)",
+    "uses": {
+      "K360": {
+        "kind": "title",
+        "display": "Kinnikuman (Q)"
+      }
+    }
+  },
+  "キン肉マン（Ｒ）": {
+    "en": "Kinnikuman (R)",
+    "uses": {
+      "K361": {
+        "kind": "title",
+        "display": "Kinnikuman (R)"
+      }
+    }
+  },
+  "キン肉マン（Ｓ）": {
+    "en": "Kinnikuman (S)",
+    "uses": {
+      "K362": {
+        "kind": "title",
+        "display": "Kinnikuman (S)"
+      }
+    }
+  },
+  "ミート（Ｄ）": {
+    "en": "Meat (D)",
+    "uses": {
+      "K363": {
+        "kind": "title",
+        "display": "Meat (D)"
+      }
+    }
+  },
+  "ナチグロン（Ｂ）": {
+    "en": "Nachiguron (B)",
+    "uses": {
+      "K364": {
+        "kind": "title",
+        "display": "Nachiguron (B)"
+      }
+    }
+  },
+  "朱天童子": {
+    "en": "Shuten Doji",
+    "uses": {
+      "K365": {
+        "kind": "title",
+        "display": "Shuten Doji"
+      }
+    }
+  },
+  "日本（江戸時代）": {
+    "en": "Edo Japan",
+    "uses": {
+      "K365": {
+        "kind": "origin",
+        "display": "Edo Japan"
+      },
+      "K366": {
+        "kind": "origin",
+        "display": "Edo Japan"
+      },
+      "K367": {
+        "kind": "origin",
+        "display": "Edo Japan"
+      },
+      "K368": {
+        "kind": "origin",
+        "display": "Edo Japan"
+      },
+      "K369": {
+        "kind": "origin",
+        "display": "Edo Japan"
+      },
+      "K370": {
+        "kind": "origin",
+        "display": "Edo Japan"
+      }
+    }
+  },
+  "ザ・ニオーッ": {
+    "en": "The Nio",
+    "uses": {
+      "K366": {
+        "kind": "title",
+        "display": "The Nio"
+      }
+    }
+  },
+  "ザ・サンゾクーン": {
+    "en": "The Sanzokun",
+    "uses": {
+      "K367": {
+        "kind": "title",
+        "display": "The Sanzokun"
+      }
+    }
+  },
+  "ザ・ニンジャマン": {
+    "en": "The Ninjaman",
+    "uses": {
+      "K368": {
+        "kind": "title",
+        "display": "The Ninjaman"
+      }
+    }
+  },
+  "ザ・ウミボーズン": {
+    "en": "The Umibozun",
+    "uses": {
+      "K369": {
+        "kind": "title",
+        "display": "The Umibozun"
+      }
+    }
+  },
+  "ウコン之助": {
+    "en": "Ukonosuke",
+    "uses": {
+      "K370": {
+        "kind": "title",
+        "display": "Ukonosuke"
+      }
+    }
+  },
+  "キン骨オババ": {
+    "en": "Granny Kinkotsu",
+    "uses": {
+      "K371": {
+        "kind": "title",
+        "display": "Granny Kinkotsu"
+      }
+    }
+  },
+  "キン肉マン（Ｔ）": {
+    "en": "Kinnikuman (T)",
+    "uses": {
+      "K372": {
+        "kind": "title",
+        "display": "Kinnikuman (T)"
+      }
+    }
+  },
+  "ミート（Ｅ）": {
+    "en": "Meat (E)",
+    "uses": {
+      "K373": {
+        "kind": "title",
+        "display": "Meat (E)"
+      }
+    }
+  },
+  "スペシャルマン（Ｂ）": {
+    "en": "Specialman (B)",
+    "uses": {
+      "K374": {
+        "kind": "title",
+        "display": "Specialman (B)"
+      }
+    }
+  },
+  "パルテノン（Ｂ）": {
+    "en": "Parthenon (B)",
+    "uses": {
+      "K375": {
+        "kind": "title",
+        "display": "Parthenon (B)"
+      }
+    }
+  },
+  "ラーメンマン（Ｅ）": {
+    "en": "Ramenman (E)",
+    "uses": {
+      "K376": {
+        "kind": "title",
+        "display": "Ramenman (E)"
+      }
+    }
+  },
+  "ヤマカーン": {
+    "en": "Yama Khan",
+    "uses": {
+      "K377": {
+        "kind": "title",
+        "display": "Yama Khan"
+      }
+    }
+  },
+  "デーモン星": {
+    "en": "Planet Demon",
+    "uses": {
+      "K377": {
+        "kind": "origin",
+        "display": "Planet Demon"
+      },
+      "K378": {
+        "kind": "origin",
+        "display": "Planet Demon"
+      },
+      "K379": {
+        "kind": "origin",
+        "display": "Planet Demon"
+      },
+      "K380": {
+        "kind": "origin",
+        "display": "Planet Demon"
+      },
+      "K381": {
+        "kind": "origin",
+        "display": "Planet Demon"
+      },
+      "K382": {
+        "kind": "origin",
+        "display": "Planet Demon"
+      },
+      "K383": {
+        "kind": "origin",
+        "display": "Planet Demon"
+      }
+    }
+  },
+  "プリンス・デーモン": {
+    "en": "Prince Demon",
+    "uses": {
+      "K378": {
+        "kind": "title",
+        "display": "Prince Demon"
+      }
+    }
+  },
+  "カレイヤス": {
+    "en": "Kareiyasu",
+    "uses": {
+      "K379": {
+        "kind": "title",
+        "display": "Kareiyasu"
+      }
+    }
+  },
+  "チカーラ": {
+    "en": "Chikara",
+    "uses": {
+      "K380": {
+        "kind": "title",
+        "display": "Chikara"
+      }
+    }
+  },
+  "ヘルナイト": {
+    "en": "Hell Knight",
+    "uses": {
+      "K381": {
+        "kind": "title",
+        "display": "Hell Knight"
+      }
+    }
+  },
+  "ガンガリアン": {
+    "en": "Gungarian",
+    "uses": {
+      "K382": {
+        "kind": "title",
+        "display": "Gungarian"
+      }
+    }
+  },
+  "ザ・サイコー軍団": {
+    "en": "Ultimate Army",
+    "uses": {
+      "K383": {
+        "kind": "title",
+        "display": "Ultimate Army"
+      }
+    }
+  },
+  "バッファローマン（Ｇ）": {
+    "en": "Buffaloman (G)",
+    "uses": {
+      "K384": {
+        "kind": "title",
+        "display": "Buffaloman (G)"
+      }
+    }
+  },
+  "プリズマン": {
+    "en": "Prisman",
+    "uses": {
+      "K385": {
+        "kind": "title",
+        "display": "Prisman"
+      }
+    }
+  },
+  "プリズマン（Ｂ）": {
+    "en": "Prisman (B)",
+    "uses": {
+      "K386": {
+        "kind": "title",
+        "display": "Prisman (B)"
+      }
+    }
+  },
+  "ミステリアス・パートナー２号": {
+    "en": "Mystery Partner 2",
+    "uses": {
+      "K387": {
+        "kind": "title",
+        "display": "Mystery Partner 2"
+      }
+    }
+  },
+  "オメガ・ケンタウルス星団": {
+    "en": "Omega Cen.",
+    "uses": {
+      "K387": {
+        "kind": "origin",
+        "display": "Omega Cen."
+      },
+      "K403": {
+        "kind": "origin",
+        "display": "Omega Cen."
+      }
+    }
+  },
+  "ミート（Ｆ）": {
+    "en": "Meat (F)",
+    "uses": {
+      "K388": {
+        "kind": "title",
+        "display": "Meat (F)"
+      }
+    }
+  },
+  "ナチグロン（Ｃ）": {
+    "en": "Nachiguron (C)",
+    "uses": {
+      "K389": {
+        "kind": "title",
+        "display": "Nachiguron (C)"
+      }
+    }
+  },
+  "悪魔将軍（Ｃ）": {
+    "en": "Akuma Shogun (C)",
+    "uses": {
+      "K390": {
+        "kind": "title",
+        "display": "Akuma Shogun (C)"
+      }
+    }
+  },
+  "悪魔将軍（Ｄ）": {
+    "en": "Akuma Shogun (D)",
+    "uses": {
+      "K391": {
+        "kind": "title",
+        "display": "Akuma Shogun (D)"
+      }
+    }
+  },
+  "地下鉄超人のボス": {
+    "en": "Subway Boss",
+    "uses": {
+      "K392": {
+        "kind": "title",
+        "display": "Subway Boss"
+      }
+    }
+  },
+  "スニゲーター（Ｆ）": {
+    "en": "Sneagator (F)",
+    "uses": {
+      "K393": {
+        "kind": "title",
+        "display": "Sneagator (F)"
+      }
+    }
+  },
+  "キン肉マン（Ｕ）": {
+    "en": "Kinnikuman (U)",
+    "uses": {
+      "K394": {
+        "kind": "title",
+        "display": "Kinnikuman (U)"
+      }
+    }
+  },
+  "ジェロニモ（Ｈ）": {
+    "en": "Geronimo (H)",
+    "uses": {
+      "K395": {
+        "kind": "title",
+        "display": "Geronimo (H)"
+      }
+    }
+  },
+  "ラーメンマン（Ｆ）": {
+    "en": "Ramenman (F)",
+    "uses": {
+      "K396": {
+        "kind": "title",
+        "display": "Ramenman (F)"
+      }
+    }
+  },
+  "アシュラマン（Ｇ）": {
+    "en": "Ashuraman (G)",
+    "uses": {
+      "K397": {
+        "kind": "title",
+        "display": "Ashuraman (G)"
+      }
+    }
+  },
+  "フェニックス（Ｃ）": {
+    "en": "Phoenix (C)",
+    "uses": {
+      "K398": {
+        "kind": "title",
+        "display": "Phoenix (C)"
+      }
+    }
+  },
+  "ソルジャー（Ｄ）": {
+    "en": "Soldier (D)",
+    "uses": {
+      "K399": {
+        "kind": "title",
+        "display": "Soldier (D)"
+      }
+    }
+  },
+  "ソルジャー（Ｅ）": {
+    "en": "Soldier (E)",
+    "uses": {
+      "K400": {
+        "kind": "title",
+        "display": "Soldier (E)"
+      }
+    }
+  },
+  "サムソン": {
+    "en": "Samson",
+    "uses": {
+      "K401": {
+        "kind": "title",
+        "display": "Samson"
+      }
+    }
+  },
+  "サタンクロス（Ｅ）": {
+    "en": "Satan Cross (E)",
+    "uses": {
+      "K402": {
+        "kind": "title",
+        "display": "Satan Cross (E)"
+      }
+    }
+  },
+  "ジ・オメガマン": {
+    "en": "Omegaman",
+    "uses": {
+      "K403": {
+        "kind": "title",
+        "display": "Omegaman"
+      }
+    }
+  },
+  "キン肉大王（Ｂ）": {
+    "en": "King Kinniku (B)",
+    "uses": {
+      "K404": {
+        "kind": "title",
+        "display": "King Kinniku (B)"
+      }
+    }
+  },
+  "ミート（Ｇ）": {
+    "en": "Meat (G)",
+    "uses": {
+      "K405": {
+        "kind": "title",
+        "display": "Meat (G)"
+      }
+    }
+  },
+  "キン肉マン（Ｖ）": {
+    "en": "Kinnikuman (V)",
+    "uses": {
+      "K406": {
+        "kind": "title",
+        "display": "Kinnikuman (V)"
+      }
+    }
+  },
+  "ロビンマスク（Ｋ）": {
+    "en": "Robin Mask (K)",
+    "uses": {
+      "K407": {
+        "kind": "title",
+        "display": "Robin Mask (K)"
+      }
+    }
+  },
+  "マンモスマン（Ｂ）": {
+    "en": "Mammothman (B)",
+    "uses": {
+      "K408": {
+        "kind": "title",
+        "display": "Mammothman (B)"
+      }
+    }
+  },
+  "ザ・サムライ": {
+    "en": "The Samurai",
+    "uses": {
+      "K409": {
+        "kind": "title",
+        "display": "The Samurai"
+      }
+    }
+  },
+  "フェニックス（Ｄ）": {
+    "en": "Phoenix (D)",
+    "uses": {
+      "K410": {
+        "kind": "title",
+        "display": "Phoenix (D)"
+      }
+    }
+  },
+  "フェニックス（Ｅ）": {
+    "en": "Phoenix (E)",
+    "uses": {
+      "K411": {
+        "kind": "title",
+        "display": "Phoenix (E)"
+      }
+    }
+  },
+  "ビビンバ（Ｂ）": {
+    "en": "Bibinba (B)",
+    "uses": {
+      "K412": {
+        "kind": "title",
+        "display": "Bibinba (B)"
+      }
+    }
+  },
+  "ネプチューンマン（Ｅ）": {
+    "en": "Neptuneman (E)",
+    "uses": {
+      "K413": {
+        "kind": "title",
+        "display": "Neptuneman (E)"
+      }
+    }
+  },
+  "カメハメ（Ｂ）": {
+    "en": "Kamehame (B)",
+    "uses": {
+      "K414": {
+        "kind": "title",
+        "display": "Kamehame (B)"
+      }
+    }
+  },
+  "キャッチマン": {
+    "en": "Catchman",
+    "uses": {
+      "K415": {
+        "kind": "title",
+        "display": "Catchman"
+      }
+    }
+  },
+  "グレイト・ハリケーン": {
+    "en": "Great Hurricane",
+    "uses": {
+      "K416": {
+        "kind": "title",
+        "display": "Great Hurricane"
+      }
+    }
+  },
+  "大平洋": {
+    "en": "Pacific Ocean",
+    "uses": {
+      "K416": {
+        "kind": "origin",
+        "display": "Pacific Ocean"
+      }
+    }
+  },
+  "フィッシングマン": {
+    "en": "Fishingman",
+    "uses": {
+      "K417": {
+        "kind": "title",
+        "display": "Fishingman"
+      }
+    }
+  },
+  "パート３０記念メダル": {
+    "en": "Part 30 Medal",
+    "uses": {
+      "K418": {
+        "kind": "title",
+        "display": "Part 30 Medal"
+      }
+    }
+  },
+  "キン肉マン（Ａ）": {
+    "en": "Kinnikuman (A)",
+    "uses": {
+      "K419": {
+        "kind": "title",
+        "display": "Kinnikuman (A)"
+      }
+    }
+  },
+  "ミート君（Ａ）": {
+    "en": "Meat (A)",
+    "uses": {
+      "K420": {
+        "kind": "title",
+        "display": "Meat (A)"
+      }
+    }
+  },
+  "キン肉大王妃": {
+    "en": "Queen Kinniku",
+    "uses": {
+      "K423": {
+        "kind": "title",
+        "display": "Queen Kinniku"
+      }
+    }
+  },
+  "ザ・テリーマン": {
+    "en": "Terryman",
+    "uses": {
+      "K424": {
+        "kind": "title",
+        "display": "Terryman"
+      }
+    }
+  },
+  "ロビンマスク（Ａ）": {
+    "en": "Robin Mask (A)",
+    "uses": {
+      "K425": {
+        "kind": "title",
+        "display": "Robin Mask (A)"
+      }
+    }
+  },
+  "ブロッケンJr.": {
+    "en": "Brocken Jr.",
+    "uses": {
+      "K426": {
+        "kind": "title",
+        "display": "Brocken Jr."
+      }
+    }
+  },
+  "キン肉マンマリポーサ": {
+    "en": "Mariposa",
+    "uses": {
+      "K427": {
+        "kind": "title",
+        "display": "Mariposa"
+      }
+    }
+  },
+  "ザ・ホークマン（Ａ）": {
+    "en": "The Hawkman (A)",
+    "uses": {
+      "K428": {
+        "kind": "title",
+        "display": "The Hawkman (A)"
+      }
+    }
+  },
+  "キン肉マンスーパーフェニックス": {
+    "en": "Super Phoenix",
+    "uses": {
+      "K429": {
+        "kind": "title",
+        "display": "Super Phoenix"
+      }
+    }
+  },
+  "ミート君（Ｂ）": {
+    "en": "Meat (B)",
+    "uses": {
+      "K432": {
+        "kind": "title",
+        "display": "Meat (B)"
+      }
+    }
+  },
+  "キン肉マンビッグボディ": {
+    "en": "Big Body",
+    "uses": {
+      "K433": {
+        "kind": "title",
+        "display": "Big Body"
+      }
+    }
+  },
+  "キン肉マンソルジャー": {
+    "en": "Kinnikuman Soldier",
+    "uses": {
+      "K434": {
+        "kind": "title",
+        "display": "Kinnikuman Soldier"
+      }
+    }
+  },
+  "キン肉マンゼブラ": {
+    "en": "Zebra",
+    "uses": {
+      "K435": {
+        "kind": "title",
+        "display": "Zebra"
+      }
+    }
+  },
+  "ホークマン（Ｂ）": {
+    "en": "Hawkman (B)",
+    "uses": {
+      "K436": {
+        "kind": "title",
+        "display": "Hawkman (B)"
+      }
+    }
+  },
+  "ミスターVTR": {
+    "en": "Mr. VTR",
+    "uses": {
+      "K440": {
+        "kind": "title",
+        "display": "Mr. VTR"
+      }
+    }
+  },
+  "キン肉万太郎": {
+    "en": "Mantaro Kinniku",
+    "uses": {
+      "K455": {
+        "kind": "title",
+        "display": "Mantaro Kinniku"
+      }
+    }
+  },
+  "テリー・ザ・キッド": {
+    "en": "Terry the Kid",
+    "uses": {
+      "K456": {
+        "kind": "title",
+        "display": "Terry the Kid"
+      }
+    }
+  },
+  "ケビンマスク": {
+    "en": "Kevin Mask",
+    "uses": {
+      "K457": {
+        "kind": "title",
+        "display": "Kevin Mask"
+      }
+    }
+  },
+  "ガゼルマン": {
+    "en": "Gazelleman",
+    "uses": {
+      "K458": {
+        "kind": "title",
+        "display": "Gazelleman"
+      }
+    }
+  },
+  "タンザニア": {
+    "en": "Tanzania",
+    "uses": {
+      "K458": {
+        "kind": "origin",
+        "display": "Tanzania"
+      }
+    }
+  },
+  "セイウチン": {
+    "en": "Seiuchin",
+    "uses": {
+      "K459": {
+        "kind": "title",
+        "display": "Seiuchin"
+      }
+    }
+  },
+  "アイルランド": {
+    "en": "Ireland",
+    "uses": {
+      "K459": {
+        "kind": "origin",
+        "display": "Ireland"
+      }
+    }
+  },
+  "レックス・キング": {
+    "en": "Rex King",
+    "uses": {
+      "K460": {
+        "kind": "title",
+        "display": "Rex King"
+      }
+    }
+  },
+  "チェック・メイト（Ａ）": {
+    "en": "Check Mate (A)",
+    "uses": {
+      "K461": {
+        "kind": "title",
+        "display": "Check Mate (A)"
+      }
+    }
+  },
+  "モナコ": {
+    "en": "Monaco",
+    "uses": {
+      "K461": {
+        "kind": "origin",
+        "display": "Monaco"
+      },
+      "K462": {
+        "kind": "origin",
+        "display": "Monaco"
+      }
+    }
+  },
+  "チェック・メイト（Ｂ）": {
+    "en": "Check Mate (B)",
+    "uses": {
+      "K462": {
+        "kind": "title",
+        "display": "Check Mate (B)"
+      }
+    }
+  },
+  "キン肉万太郎（Ｂ）": {
+    "en": "Mantaro (B)",
+    "uses": {
+      "K463": {
+        "kind": "title",
+        "display": "Mantaro (B)"
+      }
+    }
+  },
+  "キン肉スグル": {
+    "en": "Suguru Kinniku",
+    "uses": {
+      "K464": {
+        "kind": "title",
+        "display": "Suguru Kinniku"
+      }
+    }
+  },
+  "ブロッケンＪｒ.": {
+    "en": "Brocken Jr.",
+    "uses": {
+      "K466": {
+        "kind": "title",
+        "display": "Brocken Jr."
+      }
+    }
+  },
+  "ジェイド": {
+    "en": "Jade",
+    "uses": {
+      "K467": {
+        "kind": "title",
+        "display": "Jade"
+      }
+    }
+  },
+  "クリオネマン": {
+    "en": "Clioneman",
+    "uses": {
+      "K468": {
+        "kind": "title",
+        "display": "Clioneman"
+      }
+    }
+  },
+  "スカーフェイス": {
+    "en": "Scarface",
+    "uses": {
+      "K469": {
+        "kind": "title",
+        "display": "Scarface"
+      }
+    }
+  },
+  "デッド・シグナル": {
+    "en": "Dead Signal",
+    "uses": {
+      "K470": {
+        "kind": "title",
+        "display": "Dead Signal"
+      }
+    }
+  },
+  "マッスルドッキング": {
+    "en": "Muscle Docking",
+    "uses": {
+      "K471": {
+        "kind": "title",
+        "display": "Muscle Docking"
+      }
+    }
+  },
+  "クロスボンバー": {
+    "en": "Cross Bomber",
+    "uses": {
+      "K472": {
+        "kind": "title",
+        "display": "Cross Bomber"
+      }
+    }
+  },
+  "ＯＬＡＰ": {
+    "en": "OLAP",
+    "uses": {
+      "K473": {
+        "kind": "title",
+        "display": "OLAP"
+      }
+    }
+  },
+  "ハンゾウ": {
+    "en": "Hanzo",
+    "uses": {
+      "K474": {
+        "kind": "title",
+        "display": "Hanzo"
+      }
+    }
+  },
+  "ボーン・コールド": {
+    "en": "Bone Cold",
+    "uses": {
+      "K475": {
+        "kind": "title",
+        "display": "Bone Cold"
+      }
+    }
+  }
+}

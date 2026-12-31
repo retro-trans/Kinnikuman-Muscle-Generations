@@ -1,0 +1,317 @@
+{
+  "0x89b02d8": {
+    "length": 32,
+    "sha1": "65a50abf3588dfedbcced1c5d9dbbdbbeba366f4",
+    "en": "Win all seven matches!"
+  },
+  "0x89b02fc": {
+    "length": 28,
+    "sha1": "070bd2db1b8a378b97f64f456f06400a947b74cb",
+    "en": "Set up a free match!"
+  },
+  "0x89b031c": {
+    "length": 38,
+    "sha1": "37e69314ba9a2ab285170bdafbe0d23b21866e78",
+    "en": "Relive the manga tournament!"
+  },
+  "0x89b0344": {
+    "length": 34,
+    "sha1": "b94a119c2c8d70adff59f1d42e41c404cb7d6713",
+    "en": "View your Kinkeshi collection."
+  },
+  "0x89b0368": {
+    "length": 22,
+    "sha1": "835d019ccf40ab3cfa261cff0be30082229f303a",
+    "en": "Change settings."
+  },
+  "0x89b0380": {
+    "length": 20,
+    "sha1": "fb2828827a0f49ed8bb2e575747d7355b0a2ed7d",
+    "en": "I'm dizzy, Prince!"
+  },
+  "0x89b0398": {
+    "length": 24,
+    "sha1": "8ea4e8b463c8af95590df847ab2d07a2481bcf23",
+    "en": "Please stop, Prince!"
+  },
+  "0x89b03b4": {
+    "length": 32,
+    "sha1": "064b3bd4d3fa62ce6532ce1a7e9c4af2d3acd943",
+    "en": "I feel sick, Prince..."
+  },
+  "0x89b03d8": {
+    "length": 24,
+    "sha1": "d1eb309b6c0dbd55778418b66a3de2403831fb1f",
+    "en": "My glasses are slipping!"
+  },
+  "0x89b03f4": {
+    "length": 34,
+    "sha1": "ae08a512faa10c6879005bb4c423f161f093ccd2",
+    "en": "Gah! Too much spinning, Prince!"
+  },
+  "0x89b0418": {
+    "length": 36,
+    "sha1": "3b05303a2a15fce0301719b046e1fc362fbe88fe",
+    "en": "Choose a player to fight."
+  },
+  "0x89b0440": {
+    "length": 26,
+    "sha1": "8e4853e799f70a94bc976aa82a3c319482441cb7",
+    "en": "No signal, Junior!"
+  },
+  "0x89b045c": {
+    "length": 28,
+    "sha1": "2d62bd47a6f153143ceb5c1f5d4e28cc630159a2",
+    "en": "Fight one on one."
+  },
+  "0x89b047c": {
+    "length": 36,
+    "sha1": "5aa0635a2678ce13e3ce772bb1c891d10ef4e526",
+    "en": "Fight a two-on-two tag match."
+  },
+  "0x89b04a4": {
+    "length": 32,
+    "sha1": "587a1ff569615a62afc804b638f577a398a2d579",
+    "en": "Fight in a tournament."
+  },
+  "0x89b04c8": {
+    "length": 24,
+    "sha1": "3dcb55aa08b0237a00d2e8c59e9209b2d06063ce",
+    "en": "Fight five on five."
+  },
+  "0x89b04e4": {
+    "length": 36,
+    "sha1": "f1ffd5cf99ffc93fcef4f878476a32b00900c2d2",
+    "en": "Survive a series of duels."
+  },
+  "0x89b050c": {
+    "length": 30,
+    "sha1": "52822a9fe97b45518671caa29e088c05eb87b7c9",
+    "en": "Start a singles tournament."
+  },
+  "0x89b052c": {
+    "length": 28,
+    "sha1": "1fdcc816dfa331929e4eacc7b777075868e8c8a9",
+    "en": "Start a tag tournament."
+  },
+  "0x89b054c": {
+    "length": 28,
+    "sha1": "71d94086a91cf3bf985b16819ac23e581cc33ffc",
+    "en": "Bracket with 4 entries."
+  },
+  "0x89b056c": {
+    "length": 28,
+    "sha1": "5d4c7525be209688a3831111be483afe4b282896",
+    "en": "Bracket with 6 entries."
+  },
+  "0x89b058c": {
+    "length": 28,
+    "sha1": "1162e3945b940aa7c16e748b52fea12ec4cb608c",
+    "en": "Bracket with 8 entries."
+  },
+  "0x89b05ac": {
+    "length": 32,
+    "sha1": "5633873742d0de9a8588f349e471918896f74e16",
+    "en": "Tournament for 4 teams."
+  },
+  "0x89b05d0": {
+    "length": 32,
+    "sha1": "5d651e545b3704f9a9b995b840a8dc9e9e5cde5a",
+    "en": "Tournament for 6 teams."
+  },
+  "0x89b05f4": {
+    "length": 32,
+    "sha1": "d66a8288a3759eee9e331560d6d1ff9e3c35faca",
+    "en": "Tournament for 8 teams."
+  },
+  "0x89b0618": {
+    "length": 30,
+    "sha1": "7c77519de677ee72152cf689e158b788308c2fb9",
+    "en": "Fight the computer."
+  },
+  "0x89b0638": {
+    "length": 34,
+    "sha1": "043c20ae2e807066f6d095de45904a6ae76b9f2d",
+    "en": "Watch two CPUs fight."
+  },
+  "0x89b065c": {
+    "length": 10,
+    "sha1": "f627d0faa4bfe45a7bdedf270c52e74f42aba1ed",
+    "en": "Dream Test"
+  },
+  "0x89b0668": {
+    "length": 12,
+    "sha1": "0b4e6511bd9319d97b352de4b622fc9c728da96f",
+    "en": "Uh-oh..."
+  },
+  "0x89b0678": {
+    "length": 28,
+    "sha1": "3b52b665235090e8107732f8bae11144c614ec84",
+    "en": "Can't free this Chojin yet."
+  },
+  "0x89b0698": {
+    "length": 38,
+    "sha1": "51b17bba2bf8b9c2276e5b9a624ba792dbdf8817",
+    "en": "Press ○ to free this Chojin."
+  },
+  "0x89b06c0": {
+    "length": 28,
+    "sha1": "c19d5cd15fd0f25feeb80974abd45bb32146f610",
+    "en": "This Chojin is already free."
+  },
+  "0x89b06e0": {
+    "length": 38,
+    "sha1": "a90f3de2141e1b7a9c06b50f74d54e101d605dc0",
+    "en": "You can't free this one... Huh?"
+  },
+  "0x89b0708": {
+    "length": 36,
+    "sha1": "a0c7b2a96aefcd06a0098b2eb234d1509b13ab89",
+    "en": "Prince! You got a Kinkeshi!"
+  },
+  "0x89b0730": {
+    "length": 16,
+    "sha1": "20d6f83a2fa0ac2388d0b7d719eadfe81016c7f2",
+    "en": "Save your game."
+  },
+  "0x89b0744": {
+    "length": 32,
+    "sha1": "85f3ac89086d16a002598c91e1e9a8112c4d9789",
+    "en": "Toggle autosave."
+  },
+  "0x89b0768": {
+    "length": 16,
+    "sha1": "694194d8f1eadcf0cffa564495f86e83f7a431ec",
+    "en": "Load your game."
+  },
+  "0x89b077c": {
+    "length": 28,
+    "sha1": "6af21294474d17902b61b719031f38bcf8f5fe3f",
+    "en": "Delete save data."
+  },
+  "0x89b079c": {
+    "length": 20,
+    "sha1": "694e2c66026f3df4eca891e28e1b220c8c3c2eb6",
+    "en": "Set controls."
+  },
+  "0x89b07b4": {
+    "length": 38,
+    "sha1": "3c32f0fb484c86b22efdc0f6ac755b82b2e89eb7",
+    "en": "View Chojin profiles."
+  },
+  "0x89b07dc": {
+    "length": 24,
+    "sha1": "e9e9f5c2e65efadc0bce770b51c56235fc3205d5",
+    "en": "View the credits."
+  },
+  "0x89b07f8": {
+    "length": 18,
+    "sha1": "01e362a84d91804657a1e51654e86e42bc361b79",
+    "en": "Using Type 1."
+  },
+  "0x89b080c": {
+    "length": 18,
+    "sha1": "93274bd40403944e0a62e46659612124c5eefe96",
+    "en": "Using Type 2."
+  },
+  "0x89b0820": {
+    "length": 18,
+    "sha1": "dc599a743974481f1c0ca155b1ee5afa030b5f93",
+    "en": "Using Type 3."
+  },
+  "0x89b0834": {
+    "length": 18,
+    "sha1": "c540a61f8ffc68300c84855e2906f5fac2c8ca39",
+    "en": "Using Type 4."
+  },
+  "0x89b0848": {
+    "length": 18,
+    "sha1": "6e308c96a5b76d2ff856f796e6de2c43b640d2f0",
+    "en": "Using Type 5."
+  },
+  "0x89b085c": {
+    "length": 18,
+    "sha1": "5e065f462dfc439bf3995d1766bfcca12a86b671",
+    "en": "Using Type 6."
+  },
+  "0x89b0870": {
+    "length": 18,
+    "sha1": "a0a5c5ed1d97d720f52b631674de24b3c039377e",
+    "en": "Using Type 7."
+  },
+  "0x89b0884": {
+    "length": 18,
+    "sha1": "e98453711f7d5cda379a6abb79ccaf3801d27655",
+    "en": "Using Type 8."
+  },
+  "0x89b0898": {
+    "length": 36,
+    "sha1": "0f4da3732414a5a8c43da811bc3d4289d791016a",
+    "en": "Pick a Kinkeshi to bet."
+  },
+  "0x89b08c0": {
+    "length": 34,
+    "sha1": "3f1f299d30a55de7023880d11d46c19b24b4afb4",
+    "en": "Pick your first Kinkeshi."
+  },
+  "0x89b08e4": {
+    "length": 34,
+    "sha1": "4b9a6be5627f4265c8bf40b25ebfbb1c92f15707",
+    "en": "Pick your second Kinkeshi."
+  },
+  "0x89b0908": {
+    "length": 34,
+    "sha1": "6cc9eca71edeb95c73bdcfed3be26d7e715e4865",
+    "en": "Pick your third Kinkeshi."
+  },
+  "0x89b092c": {
+    "length": 34,
+    "sha1": "fc36c3f5925f585257f1eb67266b1487c784b532",
+    "en": "Pick your fourth Kinkeshi."
+  },
+  "0x89b0950": {
+    "length": 34,
+    "sha1": "c613fa2a14ca6488b095375d846d007dbd24d6fa",
+    "en": "Pick your fifth Kinkeshi."
+  },
+  "0x89b0974": {
+    "length": 36,
+    "sha1": "0985df08a85d32d565d74f3201d114b54a4986eb",
+    "en": "Press ○ to bet this Kinkeshi."
+  },
+  "0x89b099c": {
+    "length": 24,
+    "sha1": "297b4cc04403529415d2db5b3045176fa1864fac",
+    "en": "Loading, Prince!"
+  },
+  "0x89b09b8": {
+    "length": 18,
+    "sha1": "78932be26b8775fdd99c3867911c3243fc1fbb52",
+    "en": "Loading!"
+  },
+  "0x89b09cc": {
+    "length": 22,
+    "sha1": "636937f1ae5f458bb47c3c10c9389db74baa46a8",
+    "en": "Loading now!"
+  },
+  "0x89b09e4": {
+    "length": 26,
+    "sha1": "835274a1e3bc35700a63a941b0d0813ca40ee69b",
+    "en": "Please wait a bit longer."
+  },
+  "0x89b0a00": {
+    "length": 26,
+    "sha1": "27767fc13490dae9cbbee7c604fd5127c1a939ff",
+    "en": "Gaaah! Loading!!"
+  },
+  "0x89b0a1c": {
+    "length": 30,
+    "sha1": "643f9327c307b6d58d2ec7d3a67b08b17560f4d6",
+    "en": "Why disconnect, Junior?!"
+  },
+  "0x89b0a3c": {
+    "length": 34,
+    "sha1": "a2c078408080779d1325ec96690a9e1035ee6021",
+    "en": "Weak signal, Junior."
+  }
+}

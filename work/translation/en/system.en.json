@@ -1,0 +1,326 @@
+{
+  "0x89a9bbc": {
+    "length": 243,
+    "sha1": "a771625991ba7a79b9bf1295e6a4ecdc4f082080",
+    "encoding": "utf8",
+    "en": "No Memory Stick inserted.\nKinnikuman Muscle Generations needs\nat least 320 KB of free space to save.\nStart the game anyway?"
+  },
+  "0x89a9cb0": {
+    "length": 239,
+    "sha1": "33b82f56a738482d6640e19587213985d88d705b",
+    "encoding": "utf8",
+    "en": "No save data found.\nKinnikuman Muscle Generations needs\nat least 320 KB of free space to save.\nStart the game anyway?"
+  },
+  "0x89a9da0": {
+    "length": 155,
+    "sha1": "e6f52ba130bd8ee844b64a4d13a27e635dcb1d8a",
+    "encoding": "utf8",
+    "en": "Kinnikuman Muscle Generations\nsave data is corrupt.\nData will be reset and saved again."
+  },
+  "0x89a9e3c": {
+    "length": 283,
+    "sha1": "ccdd9310ee8a6d20231ab5c0e1a756d9ee84ddc2",
+    "encoding": "utf8",
+    "en": "Autosave is on.\nThe Memory Stick Duo access light\nflashes during autosave. Do not remove\nthe Memory Stick or turn off the system\nwhile the light is flashing."
+  },
+  "0x89a9f58": {
+    "length": 275,
+    "sha1": "7caea938e7d6899bd1714bc882a4876ac0f05b3a",
+    "encoding": "utf8",
+    "en": "No Memory Stick inserted.\nSave failed.\nKinnikuman Muscle Generations needs\nat least 320 KB of free space to save.\nCancel saving?"
+  },
+  "0x89aa06c": {
+    "length": 283,
+    "sha1": "7a5b952ad57b12e5cfc7ec779f59e1667fc64a55",
+    "encoding": "utf8",
+    "en": "Not enough space on the Memory Stick.\nSave failed.\nKinnikuman Muscle Generations needs\nat least 320 KB of free space to save.\nCancel saving?"
+  },
+  "0x89aa188": {
+    "length": 155,
+    "sha1": "f6baa893ae63aa61b5bc7d888594464bb871ade9",
+    "encoding": "utf8",
+    "en": "The Memory Stick is write-protected.\nSave failed.\nCancel saving?"
+  },
+  "0x89aa224": {
+    "length": 143,
+    "sha1": "f22241001248fd23ace8f2c06f5c11d0173cf740",
+    "encoding": "utf8",
+    "en": "Save failed.\nData may be corrupt.\nCancel saving?"
+  },
+  "0x89aa2b4": {
+    "length": 91,
+    "sha1": "4d29e4e7b0ed9cf8dee83a7da35d292ca3ac75fc",
+    "encoding": "utf8",
+    "en": "Loading interrupted.\nPlease try loading again."
+  },
+  "0x89aa310": {
+    "length": 91,
+    "sha1": "6295600b9cb358170e3b5c50c9c605d708779dd7",
+    "encoding": "utf8",
+    "en": "Saving interrupted.\nPlease try saving again."
+  },
+  "0x89aa36c": {
+    "length": 103,
+    "sha1": "868866efe3a5195a38b1a079bdce796ed68d950e",
+    "encoding": "utf8",
+    "en": "Deletion interrupted.\nPlease try deleting again."
+  },
+  "0x89aff98": {
+    "length": 7,
+    "sha1": "96c175e2d107d094d96d74ac1d9247ef0163b8ff",
+    "encoding": "cp932",
+    "en": "Select"
+  },
+  "0x89affa0": {
+    "length": 7,
+    "sha1": "a86bfafbf67a7be6509d58e22ecdaf0e97bc629d",
+    "encoding": "cp932",
+    "en": "OK"
+  },
+  "0x89affa8": {
+    "length": 7,
+    "sha1": "50e147861b07d2e6eadd60e69c3a95c626d1c055",
+    "encoding": "cp932",
+    "en": "Next"
+  },
+  "0x89affb0": {
+    "length": 7,
+    "sha1": "5a2ead5d24f2381475c3502f69d64135850867e7",
+    "encoding": "cp932",
+    "en": "Back"
+  },
+  "0x89affb8": {
+    "length": 11,
+    "sha1": "f81c5d10e2582ed78518d9131afb8fbaad228805",
+    "encoding": "cp932",
+    "en": "Cancel"
+  },
+  "0x89affc4": {
+    "length": 11,
+    "sha1": "93a826590a4f11fbd8360287427b9fded9ca720b",
+    "encoding": "cp932",
+    "en": "Switch"
+  },
+  "0x89affd0": {
+    "length": 7,
+    "sha1": "cdeb8743bc0372fa932650ce98753633e6c0ae1f",
+    "encoding": "cp932",
+    "en": "Random"
+  },
+  "0x89affd8": {
+    "length": 11,
+    "sha1": "eb2a9bef048b8ba162e7f590925d41ff5aab8a75",
+    "encoding": "cp932",
+    "en": "Sort"
+  },
+  "0x89affe4": {
+    "length": 7,
+    "sha1": "bba1cf7473ca192089cccd6139d9d5b3b0a117d1",
+    "encoding": "cp932",
+    "en": "2P Tint"
+  },
+  "0x89affec": {
+    "length": 7,
+    "sha1": "42d1e8ed6966c076f9e7d67809febff0adb6c0d3",
+    "encoding": "cp932",
+    "en": "Exit"
+  },
+  "0x89afff4": {
+    "length": 7,
+    "sha1": "ed31e84c54462ee014f2181531655cfbd25ecf55",
+    "encoding": "cp932",
+    "en": "Close"
+  },
+  "0x89afffc": {
+    "length": 7,
+    "sha1": "38b1beec42f2f344be2aebf6be52f6b6172db02e",
+    "encoding": "cp932",
+    "en": "???"
+  },
+  "0x89a4db0": {
+    "length": 15,
+    "sha1": "eb5d57b0ae6edb1ad1fbaaca6b5f6cf41132186d",
+    "encoding": "cp932",
+    "en": "Resume"
+  },
+  "0x89a4dc0": {
+    "length": 15,
+    "sha1": "6275d511c30810d5b4ee0485f1a0e974ff5aa623",
+    "encoding": "cp932",
+    "en": "Skip Match"
+  },
+  "0x89a4dd0": {
+    "length": 11,
+    "sha1": "b7ea1950be0079783908a811e16f6874290a2872",
+    "encoding": "cp932",
+    "en": "Rematch"
+  },
+  "0x89a4ddc": {
+    "length": 15,
+    "sha1": "d7007ff8539c4ddd731ca26f54e70a346e661623",
+    "encoding": "cp932",
+    "en": "Move List"
+  },
+  "0x89a4dec": {
+    "length": 11,
+    "sha1": "3246776369d40c52fc4717adff3dcca0cab8c924",
+    "encoding": "cp932",
+    "en": "Controls"
+  },
+  "0x89a4df8": {
+    "length": 27,
+    "sha1": "339bfd8169238298304fd1aabe877bb1b9496fe5",
+    "encoding": "cp932",
+    "en": "Character Select"
+  },
+  "0x89a4e14": {
+    "length": 23,
+    "sha1": "e0fab604ca4cfb713d4ef86b24649b179a0dc6b4",
+    "encoding": "cp932",
+    "en": "Mode Select"
+  },
+  "0x89a4e2c": {
+    "length": 7,
+    "sha1": "50e78876776838d8307277e387ad941bfa61251c",
+    "encoding": "cp932",
+    "en": "Confirm"
+  },
+  "0x89a4e34": {
+    "length": 15,
+    "sha1": "a43f4067661c7d8f2e19cf46dd5398c612270211",
+    "encoding": "cp932",
+    "en": "Are you sure?"
+  },
+  "0x89a4e44": {
+    "length": 35,
+    "sha1": "a3af0002a23086133da2dc5d94d24ae94e9f810d",
+    "encoding": "cp932",
+    "en": "Restart the match?"
+  },
+  "0x89a4e68": {
+    "length": 47,
+    "sha1": "0d957b2fca1acb9aad0a3f92968378702848acd6",
+    "encoding": "cp932",
+    "en": "Quit to Character Select?"
+  },
+  "0x89a4e98": {
+    "length": 43,
+    "sha1": "110d1bf02183cc3f85ce102e60229077ff26c9ea",
+    "encoding": "cp932",
+    "en": "Quit to Mode Select?"
+  },
+  "0x89a4ec4": {
+    "length": 43,
+    "sha1": "bd25034f5162c483c96dab75a2597778b1a9e12e",
+    "encoding": "cp932",
+    "en": "Skip this match?"
+  },
+  "0x89a4ef0": {
+    "length": 7,
+    "sha1": "e33191f63bd588dea5143976c04d9eb7b178f3a3",
+    "encoding": "cp932",
+    "en": "Yes"
+  },
+  "0x89a4ef8": {
+    "length": 7,
+    "sha1": "728f4a9c2eae6cd5393bca996bce2ac2d68f6de1",
+    "encoding": "cp932",
+    "en": "No"
+  },
+  "0x89a6428": {
+    "length": 7,
+    "sha1": "cc3b1a5a94f8a7de62d710fcdb6d5817a14dd8fd",
+    "encoding": "cp932",
+    "en": "Strike"
+  },
+  "0x89a6430": {
+    "length": 7,
+    "sha1": "c4cfae250b82adfdcf1fe45db151f3c6c7ba390d",
+    "encoding": "cp932",
+    "en": "Grab"
+  },
+  "0x89a6438": {
+    "length": 7,
+    "sha1": "7d4a3d6638404984673b0881736f58f0fb45a03b",
+    "encoding": "cp932",
+    "en": "Guard"
+  },
+  "0x89a6440": {
+    "length": 11,
+    "sha1": "50e037731925e920f55cd5f05656cb8a7a798504",
+    "encoding": "cp932",
+    "en": "Jump"
+  },
+  "0x89a644c": {
+    "length": 7,
+    "sha1": "5044f477f0eaaaf7226f4ddaddf899c67ca1b1d8",
+    "encoding": "cp932",
+    "en": "Skill"
+  },
+  "0x89a6454": {
+    "length": 7,
+    "sha1": "a4ca0cc9ae1ba22b4e28a460aaf578bba39d0e05",
+    "encoding": "cp932",
+    "en": "Special"
+  },
+  "0x89a645c": {
+    "length": 11,
+    "sha1": "e812a4fc77e469063f6dd53297d50d618bb7271e",
+    "encoding": "cp932",
+    "en": "Step"
+  },
+  "0x89a6468": {
+    "length": 7,
+    "sha1": "b054fe2a8150d9c858b951cbce5d9a058acd3092",
+    "encoding": "cp932",
+    "en": "Tag"
+  },
+  "0x89a6470": {
+    "length": 7,
+    "sha1": "66ef4c458d05927a92a95733f6b5f5df65a27075",
+    "encoding": "cp932",
+    "en": "Move"
+  },
+  "0x89c5fd0": {
+    "length": 11,
+    "sha1": "3aaaa0a5767c530bd4ee371df9dc560ba000ae77",
+    "encoding": "cp932",
+    "en": "Basic"
+  },
+  "0x89c5fdc": {
+    "length": 7,
+    "sha1": "50d11745ce8d95922b53b5c22c2943e38e60466e",
+    "encoding": "cp932",
+    "en": "Hits"
+  },
+  "0x89c5fe4": {
+    "length": 11,
+    "sha1": "71f5da0df6e1535ee82197a6e4fe12c0af3d35f4",
+    "encoding": "cp932",
+    "en": "Grab"
+  },
+  "0x89c5ff0": {
+    "length": 7,
+    "sha1": "8bf2a5f0e43ae1640d26fed06d682c0996f6e02e",
+    "encoding": "cp932",
+    "en": "Skills"
+  },
+  "0x89c5ff8": {
+    "length": 7,
+    "sha1": "75692f67f84c1042ba543e9cb49e9535a8452d6b",
+    "encoding": "cp932",
+    "en": "Super"
+  },
+  "0x89c6000": {
+    "length": 7,
+    "sha1": "ea9fe583e74e9f74f23bb34f472fb78f663166f7",
+    "encoding": "cp932",
+    "en": "Evade"
+  },
+  "0x89d3d64": {
+    "length": 24,
+    "fixed": true,
+    "sha1": "8d7501bac5efc29dbe3d7464764724171868f2c4",
+    "en": " Move List         Type "
+  }
+}

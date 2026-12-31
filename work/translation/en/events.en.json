@@ -1,0 +1,1797 @@
+{
+  "SI000": {
+    "sha256": "7adf6a976a1366a8f6b96f8dae20c9ca0bff9c8a4bbe12578cd14a09fc6315fc",
+    "cues": [
+      [
+        0.0,
+        3.8,
+        "I was scared I'd get a tough Legend like Warsman and his Bear Claw,"
+      ],
+      [
+        3.8,
+        6.4,
+        "or Neptuneman and his Quarrel Bomber!"
+      ],
+      [
+        6.4,
+        9.6,
+        "What a relief it's you, Dad!"
+      ],
+      [
+        9.6,
+        13.0,
+        "You make it sound like I'm weak!"
+      ],
+      [
+        13.0,
+        19.319,
+        "I've beaten both Warsman and Neptuneman!"
+      ]
+    ]
+  },
+  "SI001": {
+    "sha256": "34bf856efd1e3e57df4dcda6918c4c5933ce5139971d34174b7a8398e5561b91",
+    "cues": [
+      [
+        0.0,
+        5.6,
+        "I've waited eight long years for this fight."
+      ],
+      [
+        5.6,
+        8.0,
+        "I'll beat you fair and square"
+      ],
+      [
+        8.0,
+        11.6,
+        "with every move I've got!"
+      ]
+    ]
+  },
+  "SI002": {
+    "sha256": "1e017d1f10e63edb78d4feec04db7fd968ed2d68ccdcf10e644332814bd966e5",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "Want to go back to living in misery?"
+      ],
+      [
+        3.0,
+        10.82,
+        "No food to eat, barely a stitch to wear?"
+      ]
+    ]
+  },
+  "SI003": {
+    "sha256": "1e02ccf82ebb03d4888d8a52413ff1fbcd925505eedc910a57ea27ee11178ea8",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Kinnikuman, my dear former pupil..."
+      ],
+      [
+        4.0,
+        7.2,
+        "I'll send you to the next world with my finest lock,"
+      ],
+      [
+        7.2,
+        10.5,
+        "the Back Flip!"
+      ],
+      [
+        10.5,
+        14.0,
+        "No! No, no, no!"
+      ],
+      [
+        14.0,
+        17.0,
+        "I can take any amount of pain,"
+      ],
+      [
+        17.0,
+        21.827,
+        "but please, anything but the Back Flip!"
+      ]
+    ]
+  },
+  "SI004": {
+    "sha256": "b740de0af343d40f309a7e9befda0df7763e52674d865c0821773faca4739889",
+    "cues": [
+      [
+        0.0,
+        11.331,
+        "Hmph. Even computers make mistakes."
+      ]
+    ]
+  },
+  "SI005": {
+    "sha256": "8335a6202b1a90a86c99a975af56c43de626019704367b4def4e718a41e3b35d",
+    "cues": [
+      [
+        0.0,
+        3.2,
+        "They said no Chojin could do it."
+      ],
+      [
+        3.2,
+        6.0,
+        "But I alone wield Diamond Power"
+      ],
+      [
+        6.0,
+        9.0,
+        "at a hardness of ten!"
+      ],
+      [
+        9.0,
+        11.8,
+        "My Muscle Curtain is only as hard as iron."
+      ],
+      [
+        11.8,
+        14.0,
+        "That's just four and a half!"
+      ],
+      [
+        14.0,
+        17.0,
+        "Iron may never shatter diamond..."
+      ],
+      [
+        17.0,
+        21.084,
+        "but I have to try!"
+      ]
+    ]
+  },
+  "SI006": {
+    "sha256": "c5b63cbebc83d54712c6fe4d98c5a4d7bd5b4843ef89a0242f7acb1258432a63",
+    "cues": [
+      [
+        0.0,
+        2.0,
+        "Real talent goes unnoticed,"
+      ],
+      [
+        2.0,
+        5.0,
+        "while a fake gets all the praise!"
+      ],
+      [
+        5.0,
+        7.0,
+        "Then let's settle this."
+      ],
+      [
+        7.0,
+        11.564,
+        "Which of us is the real deal?"
+      ]
+    ]
+  },
+  "SI007": {
+    "sha256": "b0101a0d5618e72a027ba8888f251cb2280e48c45924559a492dca647709907d",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "Robin Mask, I'll show you how"
+      ],
+      [
+        3.0,
+        7.0,
+        "a lowly Chojin can become a Perfect Chojin."
+      ],
+      [
+        7.0,
+        12.0,
+        "Cast aside all emotion!"
+      ],
+      [
+        12.0,
+        15.7,
+        "If it means I can never shed another tear,"
+      ],
+      [
+        15.7,
+        19.319,
+        "I don't want to be a Perfect Chojin!"
+      ]
+    ]
+  },
+  "SI008": {
+    "sha256": "3fdeb7cb6b53201d332ecf4d249e406d392ee5a767585fd866ad5b065fd85b61",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Mayumi, you think you can beat me?"
+      ],
+      [
+        4.0,
+        11.0,
+        "I've broken up 365 brawls in my time!"
+      ],
+      [
+        11.0,
+        13.6,
+        "What nonsense!"
+      ],
+      [
+        13.6,
+        16.0,
+        "I'm Suguru Kinniku's father,"
+      ],
+      [
+        16.0,
+        19.0,
+        "the 57th king of Planet Kinniku,"
+      ],
+      [
+        19.0,
+        26.099,
+        "Mayumi Kinniku!"
+      ]
+    ]
+  },
+  "SI009": {
+    "sha256": "ce3ec260465daa95ab997d359c8fef1307e30fa1d7cf1e7c8ef4ca111c8f4a75",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "Listen, Sunshine. Don't fret about hurting me."
+      ],
+      [
+        3.0,
+        6.0,
+        "Laugh at me for letting my guard down!"
+      ],
+      [
+        6.0,
+        8.5,
+        "That's what a devil does!"
+      ],
+      [
+        8.5,
+        11.0,
+        "That's right! I'm a Devil Chojin!"
+      ],
+      [
+        11.0,
+        15.557,
+        "Cold-blooded, cruel and heartless!"
+      ]
+    ]
+  },
+  "SI010": {
+    "sha256": "20684a3b593ab8267cdd81925325f5ff7248acb1e4dc8e8bde16f081e8f00b01",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "Suguru! Until you defeat me,"
+      ],
+      [
+        3.0,
+        7.4,
+        "the throne of Planet Kinniku stays mine!"
+      ],
+      [
+        7.4,
+        12.585,
+        "Even for you, Dad, I won't hold back!"
+      ]
+    ]
+  },
+  "SI011": {
+    "sha256": "b219c9c8f81982653f481331032611bfb69d08e98242db4bea33928693562ab3",
+    "cues": [],
+    "review": "No intelligible speech"
+  },
+  "SI012": {
+    "sha256": "abd94b2783819ae27085fbc3fd75fe3152e44aaab082806bb2031c346af4879f",
+    "cues": [
+      [
+        0.0,
+        5.0,
+        "I'm not like Dad! I'm not!"
+      ],
+      [
+        5.0,
+        9.0,
+        "I'm no boring Chojin like him!"
+      ],
+      [
+        9.0,
+        12.0,
+        "For generations, the Terry family has struggled"
+      ],
+      [
+        12.0,
+        14.0,
+        "with moves that take brute force."
+      ],
+      [
+        14.0,
+        18.0,
+        "But the Texas wilderness gave us something else."
+      ],
+      [
+        18.0,
+        24.056,
+        "Arms of steel and legs that never give out!"
+      ]
+    ]
+  },
+  "SI013": {
+    "sha256": "279114b06f26474cd27d162329802babf8d2334bbe621b23da5906c305b9ad7d",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "Bone, you've gone too far down the path of evil."
+      ],
+      [
+        6.0,
+        11.0,
+        "Dad! Wasn't it enough to torment me all through childhood?"
+      ],
+      [
+        11.0,
+        15.0,
+        "Now you're siding with the Justice Chojin..."
+      ],
+      [
+        15.0,
+        19.83,
+        "to come after me?!"
+      ]
+    ]
+  },
+  "SI014": {
+    "sha256": "5af2b439664cbe16a2e3bb70ed8d6eb3525c2721651f682e320cc85809f2df25",
+    "cues": [
+      [
+        0.0,
+        7.0,
+        "Why? Why leave the home you love just to coach me?"
+      ],
+      [
+        7.0,
+        10.0,
+        "Long ago your father, Robin Mask,"
+      ],
+      [
+        10.0,
+        13.0,
+        "entrusted me with two precious things."
+      ],
+      [
+        13.0,
+        16.0,
+        "One was mine to keep."
+      ],
+      [
+        16.0,
+        19.0,
+        "The other..."
+      ],
+      [
+        19.0,
+        24.567,
+        "I came to give back to you, his son."
+      ]
+    ]
+  },
+  "SI015": {
+    "sha256": "a1a7583521412abaef30bd5f1b125ef10c7ae03aaf9f35f33f0880a7feb03e47",
+    "cues": [
+      [
+        0.0,
+        4.5,
+        "Lehrer, forgive me. I've never defied you as your pupil."
+      ],
+      [
+        4.5,
+        8.0,
+        "But today I fight on my own terms, by my own will!"
+      ],
+      [
+        8.0,
+        11.0,
+        "Jade, a master who truly loves his pupil"
+      ],
+      [
+        11.0,
+        15.0,
+        "must let him leave the nest, just as a bird would."
+      ],
+      [
+        15.0,
+        20.341,
+        "Maybe it's time you spread your wings."
+      ]
+    ]
+  },
+  "SI016": {
+    "sha256": "60c1a0e275e02d159bf04e13b0363a7c725813b77fd1ca1c892c69e1ed7114fc",
+    "cues": [
+      [
+        0.0,
+        5.5,
+        "Now I know why the Devil Chojin fell 30 years ago."
+      ],
+      [
+        5.5,
+        9.0,
+        "The Justice Chojin weren't strong."
+      ],
+      [
+        9.0,
+        12.5,
+        "The old Devil Chojin who lost to them"
+      ],
+      [
+        12.5,
+        15.5,
+        "were even weaker!"
+      ],
+      [
+        15.5,
+        19.0,
+        "You dare mock our 30 years of battle"
+      ],
+      [
+        19.0,
+        23.8,
+        "against the Justice Chojin?!"
+      ],
+      [
+        23.8,
+        29.814,
+        "Check Mate! That's the last straw!"
+      ]
+    ]
+  },
+  "SI017": {
+    "sha256": "2917b6a6fc5b818badfe255f467a4df9e5f80701c193b71c6386b4166ae1c345",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "You've skinned over 200 victims!"
+      ],
+      [
+        3.0,
+        6.0,
+        "Chojin, soldiers, police officers..."
+      ],
+      [
+        6.0,
+        9.0,
+        "Now feel their pain!"
+      ],
+      [
+        9.0,
+        12.0,
+        "Especially my pupil..."
+      ],
+      [
+        12.0,
+        15.0,
+        "Feel Kokumo's pain!"
+      ],
+      [
+        15.0,
+        17.0,
+        "Damn you!"
+      ],
+      [
+        17.0,
+        21.0,
+        "Ninja, you arrested me ten years ago."
+      ],
+      [
+        21.0,
+        25.0,
+        "Every day in that cold, dark cell,"
+      ],
+      [
+        25.0,
+        27.5,
+        "I dreamed of one thing..."
+      ],
+      [
+        27.5,
+        31.579,
+        "finishing you off!"
+      ]
+    ]
+  },
+  "SI018": {
+    "sha256": "e4ec26488a26d9900ed8f8f56f6b07dc2cda1c82e1148e3aca72790ee4f1c353",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Come on, Kinnikuman! Try your Kinniku Buster!"
+      ],
+      [
+        4.0,
+        7.0,
+        "I'll show you how to break it!"
+      ],
+      [
+        7.0,
+        10.0,
+        "I don't need the Kinniku Buster!"
+      ],
+      [
+        10.0,
+        15.325,
+        "I've got other finishers for a big oaf like you!"
+      ]
+    ]
+  },
+  "SI019": {
+    "sha256": "2482fb20d2bab091eb3a5fb1ab2227678ad2cef2c03782404e8734256b65b4a0",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "You're not leaving this ring, even if it costs me my life!"
+      ],
+      [
+        6.0,
+        9.0,
+        "You traitor..."
+      ],
+      [
+        9.0,
+        15.557,
+        "You know what happens to those who betray me!"
+      ]
+    ]
+  },
+  "SI020": {
+    "sha256": "05f1ba3b57e556d94262f43ad236b69719247a7309d734e407a8b7e0532b1cf8",
+    "cues": [
+      [
+        0.0,
+        6.5,
+        "Mars! Why disguise yourself as Scarface?"
+      ],
+      [
+        6.5,
+        10.0,
+        "You know, I'm glad I saved your life"
+      ],
+      [
+        10.0,
+        16.068,
+        "back at the Demon Plant training grounds."
+      ]
+    ]
+  },
+  "SI021": {
+    "sha256": "53e881cd260b79a3aff254e448913098e26b2f4b3d43856d719a98ae1e331c29",
+    "cues": [
+      [
+        0.0,
+        7.0,
+        "Kinnikuman! This is the end for you! Hee hee hee!"
+      ],
+      [
+        7.0,
+        11.099,
+        "You again, Kinkotsuman?!"
+      ]
+    ]
+  },
+  "SI022": {
+    "sha256": "11fb4c192121c743c70c2a7fa73ed398599dbb09e2af44725c6a96b6bce35726",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "If this is the best the Justice Chojin have to offer,"
+      ],
+      [
+        4.0,
+        8.0,
+        "I can guess what the rest are like."
+      ],
+      [
+        8.0,
+        12.0,
+        "Wolfman, Warsman... No wonder so many"
+      ],
+      [
+        12.0,
+        16.0,
+        "Justice Chojin have wound up dead!"
+      ],
+      [
+        16.0,
+        21.0,
+        "Sunshine! You just crossed the line."
+      ],
+      [
+        21.0,
+        27.307,
+        "I'll never let you insult my fallen friends!"
+      ]
+    ]
+  },
+  "SI023": {
+    "sha256": "1599079b68d0e46fa9d044737652d92665ffe72b06f7b03debbf7d473e6b2a10",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "Beating a foe as strong as Sunshine is a tall order for me."
+      ],
+      [
+        6.0,
+        9.0,
+        "But even if it costs me my life,"
+      ],
+      [
+        9.0,
+        12.0,
+        "I have to see this through!"
+      ],
+      [
+        12.0,
+        15.0,
+        "Geronimo..."
+      ],
+      [
+        15.0,
+        18.5,
+        "Your heart is too soft for a Chojin."
+      ],
+      [
+        18.5,
+        22.57,
+        "Never underestimate the sand!"
+      ]
+    ]
+  },
+  "SI024": {
+    "sha256": "b11229feff4124d1fc7c9009450500d02558a5fe5c386b82b037a1db22140f27",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "Dad was torn in two. Now it's your turn!"
+      ],
+      [
+        6.0,
+        8.5,
+        "Forget about your father."
+      ],
+      [
+        8.5,
+        12.817,
+        "That's how you'll get stronger."
+      ]
+    ]
+  },
+  "SI025": {
+    "sha256": "cbf0b452dea6e3db7180bb691bf3aac292fa9a8fcdc9a13d1bfd798b07084359",
+    "cues": [
+      [
+        0.0,
+        2.6,
+        "Grandpa, I don't care what you say."
+      ],
+      [
+        2.6,
+        6.0,
+        "I'm not fighting the Evil Chojin!"
+      ],
+      [
+        6.0,
+        9.0,
+        "Why train for a fight when I could play games,"
+      ],
+      [
+        9.0,
+        13.5,
+        "read comics or do something else that's fun?"
+      ],
+      [
+        13.5,
+        16.5,
+        "What a disgrace!"
+      ],
+      [
+        16.5,
+        19.0,
+        "And you call yourself Suguru Kinniku's son?!"
+      ],
+      [
+        19.0,
+        24.567,
+        "I'll beat that rotten attitude out of you!"
+      ]
+    ]
+  },
+  "SI026": {
+    "sha256": "7a16c3c4fadea8e91888eac279f599786c4fbd105441dcc8dba4f5c4a1f166ca",
+    "cues": [
+      [
+        0.0,
+        4.8,
+        "Playtime's over for good, Kinnikuman!"
+      ],
+      [
+        4.8,
+        7.0,
+        "Whatever happens,"
+      ],
+      [
+        7.0,
+        12.585,
+        "I never turn my back on an enemy!"
+      ]
+    ]
+  },
+  "SI027": {
+    "sha256": "1b8278bd76cb0bd32eed00659bd06af6c0aa217e04323d095c08cf17100c4605",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "I'd gladly wear Great's mask to fight the Devil Chojin again."
+      ],
+      [
+        4.0,
+        8.0,
+        "But I lack your knowledge and skill."
+      ],
+      [
+        8.0,
+        11.0,
+        "You've got youth on your side. I don't."
+      ],
+      [
+        11.0,
+        16.0,
+        "And you've got the guts you earned on the Texas plains!"
+      ],
+      [
+        16.0,
+        18.0,
+        "With those two things,"
+      ],
+      [
+        18.0,
+        23.591,
+        "you'll master Great's fighting style in no time!"
+      ]
+    ]
+  },
+  "SI028": {
+    "sha256": "4f4ce18afa9c2096e56ecebd9ff6ccf520223dc2397231b90b49bdaabb37b8d7",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "Hey! What are you doing there?"
+      ],
+      [
+        3.0,
+        7.57,
+        "Oh no! It's Terryman!"
+      ]
+    ]
+  },
+  "SI029": {
+    "sha256": "bda331cc0824296e43067ff9155f72166509d46242f07d961c3de8fdc5758b5f",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "Trust in the blood of the first Kinnikuman"
+      ],
+      [
+        3.0,
+        5.0,
+        "that flows through your veins."
+      ],
+      [
+        5.0,
+        9.0,
+        "Trust in your own potential!"
+      ],
+      [
+        9.0,
+        13.0,
+        "Then defeat me!"
+      ],
+      [
+        13.0,
+        16.0,
+        "The first Kinnikuman's blood..."
+      ],
+      [
+        16.0,
+        19.0,
+        "My own potential..."
+      ],
+      [
+        19.0,
+        21.0,
+        "All right, old man Ninja!"
+      ],
+      [
+        21.0,
+        24.334,
+        "I'll give it a shot!"
+      ]
+    ]
+  },
+  "SI030": {
+    "sha256": "f11f0060c23b6419b6b6bf498035b6db8d7a9e2b4437ea73096f3eae6356aa4f",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "Dad spent his whole life in Suguru Kinniku's shadow."
+      ],
+      [
+        6.0,
+        8.0,
+        "Listen, Mantaro Kinniku!"
+      ],
+      [
+        8.0,
+        10.0,
+        "I won't live in your shadow!"
+      ],
+      [
+        10.0,
+        13.0,
+        "Terry the Kid's gonna be the number one Chojin!"
+      ],
+      [
+        13.0,
+        17.0,
+        "Kid! You're looking at it all wrong!"
+      ],
+      [
+        17.0,
+        19.5,
+        "But if that's how you want it,"
+      ],
+      [
+        19.5,
+        24.567,
+        "I'll give it everything I've got and beat you!"
+      ]
+    ]
+  },
+  "SI031": {
+    "sha256": "b9cb89caee73a2127b87a7f696f4d53d379ce8690c07a44ce9129928570c3459",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "I'm going to put your skills to the test."
+      ],
+      [
+        4.0,
+        5.5,
+        "Fair enough!"
+      ],
+      [
+        5.5,
+        12.585,
+        "Go ahead. See what Quarrelman can do!"
+      ]
+    ]
+  },
+  "SI032": {
+    "sha256": "be3cc0d0f3afbb508a579c57aab7298ca9aedde9b1aa5f86a352cd09f89cc1fc",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "Why do we always practice dodging attacks before we study?"
+      ],
+      [
+        6.0,
+        9.0,
+        "The milkman is healthier than the people"
+      ],
+      [
+        9.0,
+        11.0,
+        "who drink the milk he delivers."
+      ],
+      [
+        11.0,
+        16.5,
+        "True wisdom takes more than feeding your brain."
+      ],
+      [
+        16.5,
+        21.827,
+        "Now, take your stance!"
+      ]
+    ]
+  },
+  "SI033": {
+    "sha256": "5666040521e49acba3674f92f7bb5715b58697978179b926a360503f0c560957",
+    "cues": [
+      [
+        0.0,
+        9.0,
+        "My Camel Clutch will finish you like it did Brockenman!"
+      ],
+      [
+        9.0,
+        13.839,
+        "No! I don't want to die!"
+      ]
+    ]
+  },
+  "SI034": {
+    "sha256": "bd62d4d3ddcdd6d4c196086d82a7d74d1b25d076d72e50ecf25d6a887b488de4",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "Today I'll settle an old score."
+      ],
+      [
+        3.0,
+        5.0,
+        "Your father, Suguru Kinniku,"
+      ],
+      [
+        5.0,
+        10.0,
+        "brought the great Robin dynasty to ruin!"
+      ],
+      [
+        10.0,
+        13.5,
+        "For the history and honor of the Kinniku royal family,"
+      ],
+      [
+        13.5,
+        18.808,
+        "I'll beat you, Kevin!"
+      ]
+    ]
+  },
+  "SI035": {
+    "sha256": "31fea08d5d0391525930fef3916c42bd562ab9dccb68dd7891f448837e3dc4ce",
+    "cues": [
+      [
+        0.0,
+        5.0,
+        "We at the Demon Plant will rule the whole world."
+      ],
+      [
+        5.0,
+        9.0,
+        "But we won't use force to keep you in line."
+      ],
+      [
+        9.0,
+        14.0,
+        "I promise everyone a happier life!"
+      ],
+      [
+        14.0,
+        17.0,
+        "Don't fall for his smooth talk!"
+      ],
+      [
+        17.0,
+        21.0,
+        "Only one of the New Generations can bring mankind peace."
+      ],
+      [
+        21.0,
+        26.564,
+        "Yours truly, Mantaro Kinniku!"
+      ]
+    ]
+  },
+  "SI036": {
+    "sha256": "7ce34c0afce641e159569644cbd4133d61a2384521f2d3381dea1ecfe9364a05",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "I'm an Evil Chojin. I fight dirty to the bitter end!"
+      ],
+      [
+        4.0,
+        9.845,
+        "I will never bow to evil!"
+      ]
+    ]
+  },
+  "SI037": {
+    "sha256": "e3551027a8b8d22a7283c22660bb9289256b084dc74b088fbedb255ea829e606",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "I'll take you down even faster than I beat Ninja!"
+      ],
+      [
+        6.0,
+        9.5,
+        "For old man Ninja's sake, I have to beat you!"
+      ],
+      [
+        9.5,
+        12.0,
+        "Watch me pull off the miracle comeback"
+      ],
+      [
+        12.0,
+        15.557,
+        "I learned from my dad!"
+      ]
+    ]
+  },
+  "SI038": {
+    "sha256": "d08999f81d6b4a5353a6aabdc189a6c8359a1c0344f48c36d09e368e19b6fe8f",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Give up, Mantaro. I'm a professional hitman."
+      ],
+      [
+        4.0,
+        7.0,
+        "I'll send you straight to the afterlife."
+      ],
+      [
+        7.0,
+        9.5,
+        "I can't go down here!"
+      ],
+      [
+        9.5,
+        14.814,
+        "I made a promise when I saw Meat cry!"
+      ]
+    ]
+  },
+  "SI039": {
+    "sha256": "53df95185300b18f8c01ac685c0a2cdb28b2578f2e09154c4b5b49ff515f3060",
+    "cues": [
+      [
+        0.0,
+        6.0,
+        "Now I know you're an Evil Chojin, I have to beat you!"
+      ],
+      [
+        6.0,
+        10.0,
+        "Justice and evil? Those are just labels people slap on us."
+      ],
+      [
+        10.0,
+        13.0,
+        "To me, justice means a Chojin with the skill"
+      ],
+      [
+        13.0,
+        15.5,
+        "and power to beat anyone..."
+      ],
+      [
+        15.5,
+        20.062,
+        "the last one standing in the ring!"
+      ]
+    ]
+  },
+  "SI040": {
+    "sha256": "1a781cd620a849a964b7a7118def5e2cc79f542473ec4bca3e824c0bdc68c0c9",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Well, well. Terry the Kid of the New Generations!"
+      ],
+      [
+        4.0,
+        9.0,
+        "Please forgive my rudeness in wearing that hood and mask."
+      ],
+      [
+        9.0,
+        11.5,
+        "You're so refined and polite."
+      ],
+      [
+        11.5,
+        14.0,
+        "You hardly seem like an Evil Chojin."
+      ],
+      [
+        14.0,
+        19.087,
+        "You could be one of us New Generations!"
+      ]
+    ]
+  },
+  "SI041": {
+    "sha256": "c405eb4f4e1daacc1a3238c4638f2dbb43092b937cb977dda89e5e72a58ae420",
+    "cues": [
+      [
+        0.0,
+        5.5,
+        "Well, Kid? Ready to pass the Wild Horse title on to me?"
+      ],
+      [
+        5.5,
+        8.0,
+        "How many times do I have to tell you?"
+      ],
+      [
+        8.0,
+        11.5,
+        "Only two of us can call ourselves Wild Horse..."
+      ],
+      [
+        11.5,
+        17.09,
+        "Terryman and me!"
+      ]
+    ]
+  },
+  "SI042": {
+    "sha256": "09b025f5f5db1cb1165838f77c1daecf29f366614ee0f892302eff4ac5be3763",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "I built you to beat Kinnikuman."
+      ],
+      [
+        3.0,
+        10.82,
+        "And now you turn on me?!"
+      ]
+    ]
+  },
+  "SI043": {
+    "sha256": "3d2ef7150b699a9248dfa5b423640abc65940a9b4a86391b4840a76a4a4cf675",
+    "cues": [
+      [
+        0.0,
+        3.5,
+        "You recruited Justice Chojin for your team"
+      ],
+      [
+        3.5,
+        6.5,
+        "so you could quietly finish them off"
+      ],
+      [
+        6.5,
+        9.0,
+        "during the match, didn't you?"
+      ],
+      [
+        9.0,
+        11.0,
+        "Quiet, Suguru!"
+      ],
+      [
+        11.0,
+        14.0,
+        "A man shouldn't talk so much."
+      ],
+      [
+        14.0,
+        20.573,
+        "Just watch how it ends with your own two eyes."
+      ]
+    ]
+  },
+  "SI044": {
+    "sha256": "4667d86624e1be14d90a03b6160a1db88cae899839e9d5d8835c068c34fba50a",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "I came to apologize. Twenty-five years ago,"
+      ],
+      [
+        3.0,
+        8.0,
+        "I defied you and Mom and ran away from home."
+      ],
+      [
+        8.0,
+        12.0,
+        "Dad... I'm sorry."
+      ],
+      [
+        12.0,
+        17.0,
+        "Ataru! How dare you show your face here after all this time?!"
+      ],
+      [
+        17.0,
+        20.0,
+        "If you want to apologize for running away,"
+      ],
+      [
+        20.0,
+        26.099,
+        "do it the Kinniku way. Let your body do the talking!"
+      ]
+    ]
+  },
+  "TI000": {
+    "sha256": "8d3b3d17ed50e4c1bf9017e60d5e4abcaa73ccfcb582c8c4ef5e71eb5aacf092",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "Perfect Chojin, you got the better of me"
+      ],
+      [
+        3.0,
+        6.0,
+        "when I was Kinnikuman Great."
+      ],
+      [
+        6.0,
+        9.0,
+        "But now you're facing Terryman!"
+      ],
+      [
+        9.0,
+        14.0,
+        "Terry, now that you're officially Kinnikuman's partner,"
+      ],
+      [
+        14.0,
+        17.0,
+        "we won't hold back either!"
+      ],
+      [
+        17.0,
+        22.0,
+        "Terry, I wish we'd stepped into the ring together sooner!"
+      ],
+      [
+        22.0,
+        25.0,
+        "Those Dolls of Fate sure come in handy."
+      ],
+      [
+        25.0,
+        28.0,
+        "Just pull them apart and watch"
+      ],
+      [
+        28.0,
+        34.319,
+        "the Justice Chojin's friendship unravel!"
+      ]
+    ]
+  },
+  "TI001": {
+    "sha256": "1d7965b2b256cedfa73d94612c06ba6a6bd9f6455b417ac312254b8ef961c808",
+    "cues": [
+      [
+        0.0,
+        5.0,
+        "Neptune King, put your mask on! Hurry!"
+      ],
+      [
+        5.0,
+        9.0,
+        "What?! Neptune King?!"
+      ],
+      [
+        9.0,
+        12.0,
+        "I knew some mastermind had to be pulling"
+      ],
+      [
+        12.0,
+        14.0,
+        "Neptuneman's strings."
+      ],
+      [
+        14.0,
+        20.0,
+        "So it was you, Neptune King!"
+      ],
+      [
+        20.0,
+        24.0,
+        "I still have too much to do in this world."
+      ],
+      [
+        24.0,
+        31.486,
+        "I can't die until it's done!"
+      ]
+    ]
+  },
+  "TI002": {
+    "sha256": "ff5ece13b3854e5549598f328ec23accfe87401d6b664814368cc5bd19601d3f",
+    "cues": [
+      [
+        4.0,
+        7.0,
+        "Kinnikuman, I'll go first."
+      ],
+      [
+        7.0,
+        9.2,
+        "You're in no state to think straight."
+      ],
+      [
+        9.2,
+        12.0,
+        "Stop acting like my teacher!"
+      ],
+      [
+        12.0,
+        17.0,
+        "Here in the ring, we're equals. We're partners!"
+      ],
+      [
+        17.0,
+        20.5,
+        "There's the problem with a makeshift team."
+      ],
+      [
+        20.5,
+        23.0,
+        "Their teamwork's already falling apart!"
+      ],
+      [
+        23.0,
+        28.839,
+        "Now's our chance to tear the Muscle Brothers apart!"
+      ]
+    ]
+  },
+  "TI003": {
+    "sha256": "bb20ad1d07180e51cab6c5f405aab39be14ab25de0cee411d30564c497456d1a",
+    "cues": [
+      [
+        4.0,
+        8.0,
+        "I don't care who you are under that mask!"
+      ],
+      [
+        8.0,
+        10.5,
+        "Even with all those injuries,"
+      ],
+      [
+        10.5,
+        13.0,
+        "you're still fighting for the Justice Chojin!"
+      ],
+      [
+        13.0,
+        17.0,
+        "No matter what anyone says, you're Great!"
+      ],
+      [
+        17.0,
+        21.0,
+        "Then... you really do believe in me?"
+      ],
+      [
+        21.0,
+        23.0,
+        "What's happening to me?"
+      ],
+      [
+        23.0,
+        27.0,
+        "Watching those two, I can feel my rage fading."
+      ],
+      [
+        27.0,
+        30.0,
+        "Why am I so calm?"
+      ],
+      [
+        30.0,
+        33.0,
+        "Is this Friendship Power?!"
+      ],
+      [
+        33.0,
+        35.5,
+        "What nonsense! We're born to hate!"
+      ],
+      [
+        35.5,
+        38.0,
+        "Never trust anyone, even your own family!"
+      ],
+      [
+        38.0,
+        42.585,
+        "That's always been the law of the Demon Realm!"
+      ]
+    ]
+  },
+  "TI004": {
+    "sha256": "567b4429edb98d3d5326739e9760febe94c93cab152d815cd7a7168ed466a151",
+    "cues": [
+      [
+        1.0,
+        4.0,
+        "Do you know how many of my friends"
+      ],
+      [
+        4.0,
+        7.0,
+        "had their masks torn off?"
+      ],
+      [
+        7.0,
+        13.0,
+        "Now it's your turn to feel what they felt!"
+      ],
+      [
+        13.0,
+        20.0,
+        "No power in the world can tear off this Neptune Mask!"
+      ],
+      [
+        20.0,
+        23.5,
+        "The Neptune Mask is no cheap disguise"
+      ],
+      [
+        23.5,
+        27.0,
+        "worn by weaklings to scare their foes."
+      ],
+      [
+        27.0,
+        31.0,
+        "This mask is quite special indeed."
+      ],
+      [
+        31.0,
+        38.313,
+        "Special, huh? We'll rip it right off you!"
+      ]
+    ]
+  },
+  "TI005": {
+    "sha256": "813850065f2a0ede6d720a0387a3a7d1709f6af4333857cafcba3fce324291f6",
+    "cues": [
+      [
+        0.0,
+        4.0,
+        "Let's go, Geronimo! We've got devils to slay!"
+      ],
+      [
+        4.0,
+        9.0,
+        "Uraaaah!"
+      ],
+      [
+        9.0,
+        17.0,
+        "The door to your fate has just swung open!"
+      ],
+      [
+        17.0,
+        20.0,
+        "Well? Why not get down on your knees"
+      ],
+      [
+        20.0,
+        27.585,
+        "and admit defeat before you get hurt?"
+      ]
+    ]
+  },
+  "TI006": {
+    "sha256": "72e7efbbfa972d681f953f9c6b79fb3b435c29694c1cae396e46fe74517d7d01",
+    "cues": [
+      [
+        0.0,
+        2.0,
+        "Buffaloman's ten million power!"
+      ],
+      [
+        2.0,
+        4.0,
+        "My ten million techniques!"
+      ],
+      [
+        4.0,
+        6.5,
+        "Together, we're the 20 Million Powers!"
+      ],
+      [
+        6.5,
+        10.0,
+        "I'll die before I let Mongolman die!"
+      ],
+      [
+        10.0,
+        13.5,
+        "We'd secretly hoped you two were different"
+      ],
+      [
+        13.5,
+        17.0,
+        "from the other Justice Chojin."
+      ],
+      [
+        17.0,
+        20.0,
+        "Looks like we overestimated you."
+      ],
+      [
+        20.0,
+        23.5,
+        "You're just lowly Chojin who can't do a thing"
+      ],
+      [
+        23.5,
+        28.328,
+        "without help from your friends."
+      ]
+    ]
+  },
+  "TI007": {
+    "sha256": "a3ab2693e3c13d9bece276d8f5d4c9c8a92f3753ae3099f3a9a673fe6cfb5ddb",
+    "cues": [
+      [
+        1.0,
+        4.0,
+        "I know you! You fought me in the British"
+      ],
+      [
+        4.0,
+        8.0,
+        "Chojin Olympic qualifiers! You're Quarrelman!"
+      ],
+      [
+        8.0,
+        12.0,
+        "Silence! This is no Quarrelman!"
+      ],
+      [
+        12.0,
+        15.0,
+        "This is the leader of the Perfect Chojin,"
+      ],
+      [
+        15.0,
+        19.0,
+        "Lord Neptuneman!"
+      ],
+      [
+        19.0,
+        23.0,
+        "If you're so sure I'm this Quarrelman,"
+      ],
+      [
+        23.0,
+        32.554,
+        "make me admit it in the ring!"
+      ]
+    ]
+  },
+  "TI008": {
+    "sha256": "bd23b2443caaa3b305eb546c2ab24935cfd68cfffa0e8f0c1fbee9fc9d92de1c",
+    "cues": [
+      [
+        0.0,
+        3.5,
+        "Ashuraman, those three faces were just trinkets"
+      ],
+      [
+        3.5,
+        7.0,
+        "to hide the weakling underneath!"
+      ],
+      [
+        7.0,
+        12.0,
+        "You think you can beat me, prince of the Demon Realm?!"
+      ],
+      [
+        12.0,
+        17.0,
+        "Sunshine, you don't even have a mask to lose!"
+      ],
+      [
+        17.0,
+        20.0,
+        "Who needs a mask? My Hell Roller"
+      ],
+      [
+        20.0,
+        26.331,
+        "is more than enough to crush you!"
+      ]
+    ]
+  },
+  "TI009": {
+    "sha256": "2bb77b703f72311ac3c0be8ec17e119f415f67ebe96b3ba2cb42ee5a9227a5b1",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "Weak teams should sit this one out."
+      ],
+      [
+        3.0,
+        8.0,
+        "Right, Specialman and Canadianman?"
+      ],
+      [
+        8.0,
+        14.0,
+        "Weak?! Take that back!"
+      ],
+      [
+        14.0,
+        18.0,
+        "Our honor as Chojin is at stake!"
+      ],
+      [
+        18.0,
+        21.0,
+        "Ashuraman and I are both Chojin."
+      ],
+      [
+        21.0,
+        27.817,
+        "All we want is to test our strength!"
+      ]
+    ]
+  },
+  "TI010": {
+    "sha256": "af3f4829df72567ff066ee94de34aa87764341ef42c991825ffa1a4f21b994a4",
+    "cues": [
+      [
+        0.0,
+        5.0,
+        "You've broken three sacred laws of the Perfect Chojin."
+      ],
+      [
+        5.0,
+        8.5,
+        "Normally, you'd pay with your lives."
+      ],
+      [
+        8.5,
+        12.0,
+        "But defeat us, the Hell Missionaries,"
+      ],
+      [
+        12.0,
+        14.5,
+        "and I'll set you free."
+      ],
+      [
+        14.5,
+        18.0,
+        "Our code permits wounds taken while advancing."
+      ],
+      [
+        18.0,
+        21.0,
+        "But a wound on your back from retreating"
+      ],
+      [
+        21.0,
+        23.0,
+        "is unforgivable!"
+      ],
+      [
+        23.0,
+        25.0,
+        "No excuses!"
+      ],
+      [
+        25.0,
+        29.0,
+        "I-impossible! How could we beat the boss?!"
+      ],
+      [
+        29.0,
+        32.0,
+        "Wait... we're Perfect Chojin too."
+      ],
+      [
+        32.0,
+        35.805,
+        "Maybe we can beat him!"
+      ]
+    ]
+  },
+  "TI011": {
+    "sha256": "374a3a127b6b172a8cb5dc27af852b6932e5fd18e6828dbc88426cd838b75a92",
+    "cues": [
+      [
+        0.0,
+        3.0,
+        "Justice, hatred, friendship..."
+      ],
+      [
+        3.0,
+        6.0,
+        "none of them belong in a fight."
+      ],
+      [
+        6.0,
+        11.0,
+        "A fight is a clash between two trained bodies."
+      ],
+      [
+        11.0,
+        14.0,
+        "Even the slightest edge in training"
+      ],
+      [
+        14.0,
+        16.0,
+        "decides the winner."
+      ],
+      [
+        16.0,
+        21.0,
+        "Wrong! Sometimes it takes a fire in your heart!"
+      ],
+      [
+        21.0,
+        24.0,
+        "Even if a tiny ant burns with passion,"
+      ],
+      [
+        24.0,
+        26.0,
+        "it's still just an ant!"
+      ],
+      [
+        26.0,
+        29.0,
+        "I don't care how close to gods you think you are."
+      ],
+      [
+        29.0,
+        32.0,
+        "Any Chojin who stands in our way"
+      ],
+      [
+        32.0,
+        35.805,
+        "is going down!"
+      ]
+    ]
+  }
+}

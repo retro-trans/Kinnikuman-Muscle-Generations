@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "C001",
+  "source_sha256": "9822001475d84bbc4b9a25fdbb7a1bbf2a934df75b6f91ddfd18dcc53b99ce05",
+  "format": "020",
+  "text": "Original Manga",
+  "kind": "role or label",
+  "estimated_px": 101,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C002",
+  "source_sha256": "e8f9dde028a9018b28bd3a81742774d47dbd46d6f2a5d8395a4813c4fe834dd6",
+  "format": "100",
+  "text": "Yudetamago",
+  "kind": "person",
+  "estimated_px": 87,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C003",
+  "source_sha256": "d470c69fd76677c6bfcb59bd39750a2f6fe8b8f5aa93e65d15924c6547b6a127",
+  "format": "000",
+  "text": "\"Kinnikuman II\"",
+  "kind": "role or label",
+  "estimated_px": 105,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C004",
+  "source_sha256": "270af0d7d7375caef58e5dc756d3527f8587dcfce28670122e9bb3812af0ceb6",
+  "format": "000",
+  "text": "\"Kinnikuman\"",
+  "kind": "role or label",
+  "estimated_px": 94,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C005",
+  "source_sha256": "eba951d06c7992d44f42f747765b3369bccfc70c4be42cf29f1af333e1c4d06f",
+  "format": "220",
+  "text": "Voice Cast",
+  "kind": "role or label",
+  "estimated_px": 76,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C006",
+  "source_sha256": "6759cf66da437dcf5b24ca044ccea2786140d5eb7b6bb5073a8778a8becd2b93",
+  "format": "110",
+  "text": "Mantaro Kinniku",
+  "kind": "role or label",
+  "estimated_px": 112,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C007",
+  "source_sha256": "cc6f1951cd25cf397e2bd956e4d28ba7a99daff38c9c81827f2980f42afc1c33",
+  "format": "010",
+  "text": "Mantaro (New Outfit)",
+  "kind": "role or label",
+  "estimated_px": 147,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C008",
+  "source_sha256": "cc6f8952339521edb95fc9622fbf2b091f2d4e2b407acf090941e22cda129eb0",
+  "format": "000",
+  "text": "Masaya Onosaka",
+  "kind": "voice",
+  "estimated_px": 120,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C009",
+  "source_sha256": "29f789dc475cacb8faab2dd1b22d1bc6f90f0b954e59e8a536f0609730735f93",
+  "format": "110",
+  "text": "Terry the Kid",
+  "kind": "role or label",
+  "estimated_px": 91,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C010",
+  "source_sha256": "43ba7a377c78ce31734cde52a4ee46df363a10ec206ca8c144c7836764b5ef54",
+  "format": "010",
+  "text": "Ricardo (Submission)",
+  "kind": "role or label",
+  "estimated_px": 146,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C011",
+  "source_sha256": "7211587762bcca9fa4dff4505a5ef9d66e8b2a451f533dcd9d517cb24df6e5c2",
+  "format": "010",
+  "text": "Ricardo (Darkness)",
+  "kind": "role or label",
+  "estimated_px": 134,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C012",
+  "source_sha256": "7c72c58c18f04149ebb28a4ddeb9d242f8950590522ab69ddb49ea22e4332b77",
+  "format": "000",
+  "text": "Toshiyuki Morikawa",
+  "kind": "voice",
+  "estimated_px": 136,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C013",
+  "source_sha256": "b880759ff94341bb79867caa90375399e1e3a0769628cf35f21182e19f9b88dc",
+  "format": "110",
+  "text": "Seiuchin",
+  "kind": "role or label",
+  "estimated_px": 58,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C014",
+  "source_sha256": "440d787ace149defbafa4ded839c17c16c557434087e31a2c434ad062949da7c",
+  "format": "000",
+  "text": "Takumi Yamazaki",
+  "kind": "voice",
+  "estimated_px": 118,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C015",
+  "source_sha256": "9dc2e821b321541d754a14eaaffbbb9b81e10a1158e0eca0ea24f2d78d177aa0",
+  "format": "110",
+  "text": "Gazelleman",
+  "kind": "role or label",
+  "estimated_px": 81,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C016",
+  "source_sha256": "9bf6b37429031e3e7e33dd21405d12677ba6118677c737ba6021cf975f3b71d0",
+  "format": "000",
+  "text": "Yasunori Masutani",
+  "kind": "voice",
+  "estimated_px": 126,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C017",
+  "source_sha256": "7251aef7375cd50f5ddba51ce9a7f1a33d2b0794e601a0471493d72afcb3f01f",
+  "format": "110",
+  "text": "Kevin Mask",
+  "kind": "role or label",
+  "estimated_px": 80,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C018",
+  "source_sha256": "7b3ead10f0c1c3996e7a4c001094a82af2716daf51cb7a71262bcf7f66ffcc68",
+  "format": "000",
+  "text": "Ryotaro Okiayu",
+  "kind": "voice",
+  "estimated_px": 108,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C019",
+  "source_sha256": "2eea35bd5b55d34fafc8af77aafa1077363d04047a6a79f26e6ea3b2fb47244f",
+  "format": "110",
+  "text": "Jade",
+  "kind": "role or label",
+  "estimated_px": 34,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C020",
+  "source_sha256": "8c06268036b3d53035e25a2bd657a273928101987698d4e9dd39ddc84f513bb9",
+  "format": "000",
+  "text": "Kenji Nojima",
+  "kind": "voice",
+  "estimated_px": 86,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C021",
+  "source_sha256": "db58a5b57b162512179f7993610a8f963255296a6f620d3bef3df92a6f5eddb6",
+  "format": "110",
+  "text": "Check Mate",
+  "kind": "role or label",
+  "estimated_px": 84,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C022",
+  "source_sha256": "5d7d2657422f1ed3d04e797d841566faac90e818b2eca1c336c83c7c3554b91e",
+  "format": "010",
+  "text": "Ilyukhin",
+  "kind": "role or label",
+  "estimated_px": 52,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C023",
+  "source_sha256": "3800b1009b691ca24d3c90ab3be0e14657096da0aebbe50a0005d98e57508004",
+  "format": "000",
+  "text": "Koichi Tochika",
+  "kind": "voice",
+  "estimated_px": 102,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C024",
+  "source_sha256": "c09bf3cda3155881fbf2e804ca8d83992ca67a7971c7972537c37a914c8883f3",
+  "format": "110",
+  "text": "Buffaloman",
+  "kind": "role or label",
+  "estimated_px": 80,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C025",
+  "source_sha256": "d74db1b4dfda8a767c585f6491529cf5462ea2f259f6fb0463445e289e802505",
+  "format": "010",
+  "text": "Possessed Buffaloman",
+  "kind": "role or label",
+  "estimated_px": 162,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C026",
+  "source_sha256": "1583fcb07435a04c8f80295d444bd56d54b38334ef95839355e4a40e790f4568",
+  "format": "010",
+  "text": "Scarface",
+  "kind": "role or label",
+  "estimated_px": 64,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C027",
+  "source_sha256": "6a6d759593fa4105ae7be90959aa593c71206f431a20679ab9a8212929de503a",
+  "format": "000",
+  "text": "Kenji Nomura",
+  "kind": "voice",
+  "estimated_px": 92,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C028",
+  "source_sha256": "ea9591b4868a58e9e8bf5cbc329754645348f4a26419ab349dc24be2542ca158",
+  "format": "110",
+  "text": "Hanzo",
+  "kind": "role or label",
+  "estimated_px": 43,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C029",
+  "source_sha256": "99c2709719ebd9390163dcd920617e041e29fbc6055fd71abf52e654734c16e0",
+  "format": "000",
+  "text": "Kazuya Nakai",
+  "kind": "voice",
+  "estimated_px": 92,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C030",
+  "source_sha256": "eda990ae281ed128e72188541d03f9ab71865602d10b34b7bf6c87625b7529a6",
+  "format": "110",
+  "text": "Bone Cold",
+  "kind": "role or label",
+  "estimated_px": 72,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C031",
+  "source_sha256": "8cbacc2a14d469f6ef0a3e3d519d9bbc46a39ca475b6f87af43bda4a53512168",
+  "format": "000",
+  "text": "Nobuyuki Hiyama",
+  "kind": "voice",
+  "estimated_px": 118,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C032",
+  "source_sha256": "5d420032a52f8828ed13eacd1638be46315264236ddc3cffccbccccd3968ad68",
+  "format": "110",
+  "text": "Kinnikuman",
+  "kind": "role or label",
+  "estimated_px": 79,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C033",
+  "source_sha256": "ef4bde320c1b79439ae21468a33c544f8f6aafa8cbdf2a8a26ec454a5aab1947",
+  "format": "010",
+  "text": "Kinnikuman (Battle)",
+  "kind": "role or label",
+  "estimated_px": 136,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C034",
+  "source_sha256": "e11c0d0c4e0e6e0adc4bc81eff38adec414c83b8c2999cb19e6da1fd051a5618",
+  "format": "000",
+  "text": "Akira Kamiya",
+  "kind": "voice",
+  "estimated_px": 91,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C035",
+  "source_sha256": "52b90e532dda587fb3c353c7f5b88cfe0f2c0fb76d78b19b249509a02b8da7bb",
+  "format": "110",
+  "text": "Terryman",
+  "kind": "role or label",
+  "estimated_px": 67,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C036",
+  "source_sha256": "525ce8b4c92237c644af172830383c44de60ecd2bb1465d3a294dcab8070efef",
+  "format": "010",
+  "text": "Kinnikuman Great II",
+  "kind": "role or label",
+  "estimated_px": 134,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C037",
+  "source_sha256": "f3704af4405babd1b4e3e0866d7d403cd0696e82ce9163f78035ef7ad7ae1189",
+  "format": "000",
+  "text": "Hideyuki Tanaka",
+  "kind": "voice",
+  "estimated_px": 113,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C038",
+  "source_sha256": "c96f52e11b12805bfe3ccc8fe2a783efbefda56af30639da3b2eedca2e18788d",
+  "format": "110",
+  "text": "Ramenman",
+  "kind": "role or label",
+  "estimated_px": 77,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C039",
+  "source_sha256": "15b14465ea0f6c1135f1fe0de3f5e405506e5ca132c2453b73b6645adaf4bb58",
+  "format": "010",
+  "text": "Mongolman",
+  "kind": "role or label",
+  "estimated_px": 80,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C040",
+  "source_sha256": "95963a2bfc9542a3d0e2e53ef6e4d2648fe152074f2da1316edeb825390c050f",
+  "format": "010",
+  "text": "Specialman",
+  "kind": "role or label",
+  "estimated_px": 80,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C041",
+  "source_sha256": "c836b7d4adcc4c114d751cded4afa17c56696c588ee01d40628e4144f0bb8cc2",
+  "format": "000",
+  "text": "Kenichi Ono",
+  "kind": "voice",
+  "estimated_px": 84,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C042",
+  "source_sha256": "be3c509a23f801ca4bdf68e919db1a6aaa2f524c1013d5ec77b5ce8334ed5203",
+  "format": "110",
+  "text": "Robin Mask",
+  "kind": "role or label",
+  "estimated_px": 81,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C043",
+  "source_sha256": "b22223e043ce8868f3ebd9f115fdfe882967ddca320d0317a8dd0756ee40459e",
+  "format": "010",
+  "text": "Ashuraman",
+  "kind": "role or label",
+  "estimated_px": 79,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C044",
+  "source_sha256": "3523734172b929815c48a19006df5ead36d7483e88dc87b6867e2e435e74cb17",
+  "format": "010",
+  "text": "Black Hole",
+  "kind": "role or label",
+  "estimated_px": 75,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C045",
+  "source_sha256": "5f26ce5b50c462c8101adce728663594a68a5a3ecbf50ee41336c33722046ae6",
+  "format": "010",
+  "text": "Barracuda",
+  "kind": "role or label",
+  "estimated_px": 70,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C046",
+  "source_sha256": "52c240e21db74c2d3dfc2344383323a31c6da3fa79d78672781c47d16cf1bb88",
+  "format": "000",
+  "text": "Daisuke Gori",
+  "kind": "voice",
+  "estimated_px": 88,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C047",
+  "source_sha256": "15fa175f0f6df8687b0bae8d41c7388dbfe2d176f7b03e7021e79e25e99d2407",
+  "format": "110",
+  "text": "Brocken Jr.",
+  "kind": "role or label",
+  "estimated_px": 82,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C048",
+  "source_sha256": "82e0f3574b1b916ead3c7b6f18ebf120b69138a0c1fae07d00e6b0efe8a04c11",
+  "format": "010",
+  "text": "Wolfman",
+  "kind": "role or label",
+  "estimated_px": 61,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C049",
+  "source_sha256": "86f96ee2743c07b28b336496877d4cbb67a097cb447471990f900f060188ec36",
+  "format": "000",
+  "text": "Yasuhiko Kawazu",
+  "kind": "voice",
+  "estimated_px": 120,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C050",
+  "source_sha256": "87644b1f9e7cca453df0f53fecb11dea5b33ba45f58157dda79596bc8844f50b",
+  "format": "110",
+  "text": "Sunshine",
+  "kind": "role or label",
+  "estimated_px": 63,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C051",
+  "source_sha256": "8dfdd8c6999b5f451b9a1d05d2082dca0a58b7ee6021be4a06837be7ba7c24a0",
+  "format": "010",
+  "text": "New Sunshine",
+  "kind": "role or label",
+  "estimated_px": 97,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C052",
+  "source_sha256": "49547a2659de435735d75db21d8f05aebced0f60dd603cd7c8cd97ecaf5ace7d",
+  "format": "010",
+  "text": "Prince Kamehame",
+  "kind": "role or label",
+  "estimated_px": 126,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C053",
+  "source_sha256": "8576be1256beab982d665e98549ab12db6b0276feef8e57cb8ca5072d316529d",
+  "format": "010",
+  "text": "Kinnikuman Great I",
+  "kind": "role or label",
+  "estimated_px": 130,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C054",
+  "source_sha256": "e2061354c3f13faa8a45dafd29714b77b9c6fbd0dc2ab59435dcab6325149cad",
+  "format": "010",
+  "text": "Chairman",
+  "kind": "role or label",
+  "estimated_px": 64,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C055",
+  "source_sha256": "62f28f01b3770e6cf2a7f4dcc1e82514c519d8f5d3b6d0b714dd159b6c513617",
+  "format": "000",
+  "text": "Masaharu Sato",
+  "kind": "voice",
+  "estimated_px": 103,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C056",
+  "source_sha256": "d4592062756dbcfed5204581b372bbb7f5b0de119e2fc3164502d1230941b5f5",
+  "format": "110",
+  "text": "The Ninja",
+  "kind": "role or label",
+  "estimated_px": 65,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C057",
+  "source_sha256": "1305ade56516f41f05e8465a5254a0abfe5aaddd959a1582ab8eaf5bd50aa03d",
+  "format": "000",
+  "text": "Hiroaki Hirata",
+  "kind": "voice",
+  "estimated_px": 93,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C058",
+  "source_sha256": "5c4a69bffe7ccd0f61e493162baff496013741d645b2fe5b94132f3ce8953dc2",
+  "format": "110",
+  "text": "Warsman",
+  "kind": "role or label",
+  "estimated_px": 64,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C059",
+  "source_sha256": "b242b5435c99b164fcda7d58056de65bc35155b8c03038cdacfc9ab22c34c6d4",
+  "format": "010",
+  "text": "Chloe",
+  "kind": "role or label",
+  "estimated_px": 40,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C060",
+  "source_sha256": "53c16bda7d5900761ac160dd91eb0bb1d72014c6374d464451cb347d66c0f500",
+  "format": "010",
+  "text": "Kinkotsuman",
+  "kind": "role or label",
+  "estimated_px": 92,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C061",
+  "source_sha256": "168fa2f475df5912fb4a84de4b87315f6f25638f5e67d088e735b93d4a24e68e",
+  "format": "000",
+  "text": "Hideyuki Hori",
+  "kind": "voice",
+  "estimated_px": 90,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C062",
+  "source_sha256": "69035f9e4a7ffad0cef9cb84fddcaecc24e73ef68111653dd444ff6855eda3b6",
+  "format": "110",
+  "text": "Canadianman",
+  "kind": "role or label",
+  "estimated_px": 92,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C063",
+  "source_sha256": "acd73239cb72b7cbae13d235bcc8770bdf9ab568bc8f88111c4ed8d9b682e658",
+  "format": "010",
+  "text": "Pentagon",
+  "kind": "role or label",
+  "estimated_px": 68,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C064",
+  "source_sha256": "cc453f5f747d10d2bf7aadf7db16eb97f5ef372046829f0a64bd6104a17e7dee",
+  "format": "000",
+  "text": "Koji Totani",
+  "kind": "voice",
+  "estimated_px": 75,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C065",
+  "source_sha256": "9a1a0bb8740b6d7692335a60f96c8af56c7fdb6af7916d9a0ac29d6776825705",
+  "format": "110",
+  "text": "Geronimo",
+  "kind": "role or label",
+  "estimated_px": 67,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C066",
+  "source_sha256": "66211310665eaf4da01e9ec95fc7d685213e3e0b2213aff8e24b8008d70c7a0d",
+  "format": "010",
+  "text": "Announcer Yoshigai",
+  "kind": "role or label",
+  "estimated_px": 138,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C067",
+  "source_sha256": "f3116b16d9cb8cfbf6b029490db1fdfaac7f859154b6b4a14410cca1dfc8af17",
+  "format": "000",
+  "text": "Mahito Oba",
+  "kind": "voice",
+  "estimated_px": 80,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C068",
+  "source_sha256": "94b69c2bdd385149e93a97eb47ce399a5f2c5cd4f2a67b281da2d68cb9a6a802",
+  "format": "110",
+  "text": "Neptuneman",
+  "kind": "role or label",
+  "estimated_px": 88,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C069",
+  "source_sha256": "d1349e284be2fd1bb4ed020aed86ee96fd6f8dafbb67070f8776e3fa02243e09",
+  "format": "010",
+  "text": "Quarrelman",
+  "kind": "role or label",
+  "estimated_px": 80,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C070",
+  "source_sha256": "be92a62934a0425010bdf16a5a697711b685fad0e05458fb51505ce3441ca0df",
+  "format": "012",
+  "text": "Kendaman",
+  "kind": "role or label",
+  "estimated_px": 74,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C071",
+  "source_sha256": "c73db67404224f267f344c16e73b33ef1771bb00d570048b74dc8dfcd5a1a550",
+  "format": "000",
+  "text": "Eiji Takemoto",
+  "kind": "voice",
+  "estimated_px": 95,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C072",
+  "source_sha256": "60ae0a2dbca84a28aa078566480fcb81af5ac0467389edcbd33ccea26368b2a1",
+  "format": "110",
+  "text": "Big the Budo",
+  "kind": "role or label",
+  "estimated_px": 87,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C073",
+  "source_sha256": "b570249a74310a41651ebe2b652d068d520de3fa7977760ab2261f7130cc87d3",
+  "format": "010",
+  "text": "Neptune King",
+  "kind": "role or label",
+  "estimated_px": 93,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C074",
+  "source_sha256": "e9904532deb1bb6d39bc4a7fc66e6e2ff814270c9126ade8b0b136dc6345a383",
+  "format": "011",
+  "text": "Screw Kid",
+  "kind": "role or label",
+  "estimated_px": 70,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C075",
+  "source_sha256": "6f16f697107bfdfd159817c20464394bc28e127203e5efd87c89ad396a0522e6",
+  "format": "000",
+  "text": "Shinichiro Ota",
+  "kind": "voice",
+  "estimated_px": 97,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C076",
+  "source_sha256": "4dcf75f55b9dcda355ef8786d093c12d8dc96cde48b01f3d5a39a517c6c79baf",
+  "format": "110",
+  "text": "Akuma Shogun",
+  "kind": "role or label",
+  "estimated_px": 103,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C077",
+  "source_sha256": "746c7c05e8111252c05aea9f8aac1a87081136535d9af118316326418d8a0b43",
+  "format": "010",
+  "text": "Goldman",
+  "kind": "role or label",
+  "estimated_px": 62,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C078",
+  "source_sha256": "bc96f2c218f13c0f121b635def4d2c90462c1787269e9ef2a7a4cf0c110e9aff",
+  "format": "000",
+  "text": "Tetsu Inada",
+  "kind": "voice",
+  "estimated_px": 82,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C079",
+  "source_sha256": "5295f25e286fa2537541cacb41632b095ae6277fb6e81d16b7fdecdc0b397de7",
+  "format": "110",
+  "text": "Mayumi Kinniku",
+  "kind": "role or label",
+  "estimated_px": 106,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C080",
+  "source_sha256": "530a1707bac181cc1e24b9e8d5b46eb30b8ca5470c84020a394159a915e2269f",
+  "format": "000",
+  "text": "Kozo Shioya",
+  "kind": "voice",
+  "estimated_px": 85,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C081",
+  "source_sha256": "8fcc5a71bb4064a45972f1311ead1147fa9ced55acc476a7a86f262cb2ab1249",
+  "format": "110",
+  "text": "Meat",
+  "kind": "role or label",
+  "estimated_px": 35,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C082",
+  "source_sha256": "2b01f138643edb39497f336a82e6f785319167e663812542c57757af1dded149",
+  "format": "000",
+  "text": "Konami Yoshida",
+  "kind": "voice",
+  "estimated_px": 110,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C083",
+  "source_sha256": "39fe399c207cbdfbee575204be3aa347e3cdf161f5a67eca1c640282e2340c0d",
+  "format": "113",
+  "text": "Kinnikuman Soldier",
+  "kind": "role or label",
+  "estimated_px": 131,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C084",
+  "source_sha256": "8a0d151e61766197af923a54db7d5eacf0e8317f90b44286295fcd95c1acee0c",
+  "format": "003",
+  "text": "Shigeru Chiba",
+  "kind": "voice",
+  "estimated_px": 94,
+  "reading_pending": false,
+  "note": "Disc cast entry retained. See 81 Produce for the actor reading."
+ },
+ {
+  "id": "C085",
+  "source_sha256": "8fcf41380a6af84f289484b00560554561e0d3e1707dc7bf048e23d163cc0d71",
+  "format": "110",
+  "text": "Results Announcer",
+  "kind": "role or label",
+  "estimated_px": 135,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C086",
+  "source_sha256": "e67824030fb8ea96d97d06a72a2dff7540e71a09a35e2177479c4150d9344917",
+  "format": "010",
+  "text": "System Voice",
+  "kind": "role or label",
+  "estimated_px": 97,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C087",
+  "source_sha256": "91ed6924e95d92c5bab7e1a80ccc72d981621bbbf00fc8e0428bad435cdc3f40",
+  "format": "000",
+  "text": "Lenne Hardt",
+  "kind": "voice",
+  "estimated_px": 86,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C088",
+  "source_sha256": "7c01cc78c0f353f9a904cf7e45ef42777d165bc3c8d2675c90788366fa40208e",
+  "format": "200",
+  "text": "Casting by Aoni Production",
+  "kind": "role or label",
+  "estimated_px": 190,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C089",
+  "source_sha256": "aadd52b2dc16298f2e9c07c3aaecd69b742a08aa731b2520564553aefb2a949c",
+  "format": "220",
+  "text": "Theme Songs",
+  "kind": "role or label",
+  "estimated_px": 96,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C090",
+  "source_sha256": "de21bca1ae9fad1f21ffc8342316382a3731cdaebd3e7bb9d726968b90bb201e",
+  "format": "110",
+  "text": "Opening and Title Theme",
+  "kind": "role or label",
+  "estimated_px": 174,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C091",
+  "source_sha256": "c62d521d5ffebf1a3093fc0d2d11cabc4218d83c61d4705cba4fee6de2d3567f",
+  "format": "000",
+  "text": "\"Kinnikuman Go Fight!\"",
+  "kind": "role or label",
+  "estimated_px": 161,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C092",
+  "source_sha256": "abeeb858baf0e6af4003d90191581c8d6ee671009807a36d3e1f39c1e2c40a3f",
+  "format": "000",
+  "text": "Lyrics by Yukinojo Mori",
+  "kind": "person",
+  "estimated_px": 162,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C093",
+  "source_sha256": "f451181ba5d06bb453993653f6f9aff7c70c648b240e9238e342347601ceba0a",
+  "format": "000",
+  "text": "Music by Hiroaki Serizawa",
+  "kind": "person",
+  "estimated_px": 179,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C094",
+  "source_sha256": "c287888ce6207606a4bce7481d4d9135b98e7874183d1aca61dd29bc6a1b2da3",
+  "format": "000",
+  "text": "Arranged by Ryo Kawakami",
+  "kind": "person",
+  "estimated_px": 192,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C095",
+  "source_sha256": "ad7b22867f888b2b32c8420aa3704be483199c16add29b5e8a53ff6c49b83615",
+  "format": "000",
+  "text": "Vocals by Akira Kushida",
+  "kind": "person",
+  "estimated_px": 168,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C096",
+  "source_sha256": "1068322cb1018b1a65768893fd983e48c9fdfff2cc9c8b12858b6bf52f9b595e",
+  "format": "000",
+  "text": "(Columbia Music Entertainment)",
+  "kind": "role or label",
+  "estimated_px": 223,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C097",
+  "source_sha256": "f580d696799e112d85f422f3e062c94b2ded2b5c793f4dbd81c3a76490c08f8f",
+  "format": "110",
+  "text": "Ending Theme",
+  "kind": "role or label",
+  "estimated_px": 98,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C098",
+  "source_sha256": "02b222984f7f3598ecabf996b93200eeeb4a3144e4ecb39d904e309c3f3bd310",
+  "format": "000",
+  "text": "\"Koi no My Chop!!\"",
+  "kind": "role or label",
+  "estimated_px": 131,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C099",
+  "source_sha256": "8fd7855bec72719b6ad87bcdf6ee4516534f2f7ef735849f5ba5135a6b47e027",
+  "format": "000",
+  "text": "Lyrics by Yu Matsumoto",
+  "kind": "person",
+  "estimated_px": 170,
+  "reading_pending": false,
+  "note": "Romanized the name printed on this disc."
+ },
+ {
+  "id": "C100",
+  "source_sha256": "d09947e378cd62505a235f216ab773047bcd575a4cc5a607727e3ae86af9b3b7",
+  "format": "000",
+  "text": "Music by Masafumi Nishida",
+  "kind": "person",
+  "estimated_px": 185,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C101",
+  "source_sha256": "b9dde06941939ec09cfd5f174904608cdba3d8bffc338729568e13226e6d5d0a",
+  "format": "000",
+  "text": "Arranged by MIN",
+  "kind": "person",
+  "estimated_px": 115,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C102",
+  "source_sha256": "896890258decd7eb96008927cc7cf4f8185c889577b1b3c73b4f9e1ee383a0f0",
+  "format": "000",
+  "text": "Vocals by Yumena Yokosuka",
+  "kind": "person",
+  "estimated_px": 201,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C103",
+  "source_sha256": "f8b09e97ef2b3de61114d9b01ca5f0b02b3f0a188da251a518ec79ae53d9e93e",
+  "format": "000",
+  "text": "(NEC Interchannel)",
+  "kind": "role or label",
+  "estimated_px": 131,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C104",
+  "source_sha256": "7c09019ae76a8fc5d3da06952f9872a90856348386c2760564f7faf099ab2711",
+  "format": "220",
+  "text": "Game Development",
+  "kind": "role or label",
+  "estimated_px": 139,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C105",
+  "source_sha256": "b431771b47766da4f6e397d9a08c6a9a86ce747ca6969c0ec16b76daba52b4ac",
+  "format": "100",
+  "text": "AKI Corporation",
+  "kind": "role or label",
+  "estimated_px": 112,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C106",
+  "source_sha256": "71bf7245bd7f47c105645326535d9744c627a3a354fc66f6f1f7815b7e805bea",
+  "format": "110",
+  "text": "Executive Producer",
+  "kind": "role or label",
+  "estimated_px": 137,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C107",
+  "source_sha256": "088a29ebdb2a70748cb365f4328270fcfc21bb009f653a48df6aad88bd6144b6",
+  "format": "000",
+  "text": "Shuji Yoshida",
+  "kind": "person",
+  "estimated_px": 91,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C108",
+  "source_sha256": "ca4411bca8898a1bd38a882e5fcf71d2f81c64448b25211a47818b88ea410a94",
+  "format": "310",
+  "text": "Directors",
+  "kind": "role or label",
+  "estimated_px": 66,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C109",
+  "source_sha256": "5eb831e58da0b5bdf3eb743661f02c55f9dc13ef6d935460a654db22194b6f7a",
+  "format": "000",
+  "text": "Yuma Nagahama",
+  "kind": "person",
+  "estimated_px": 114,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C110",
+  "source_sha256": "22c45eb476b1855c199e16ec2041c63dfbe3cc3ed487f285047c2890b61569a2",
+  "format": "000",
+  "text": "Kenzi Sugiura",
+  "kind": "person",
+  "estimated_px": 92,
+  "reading_pending": false,
+  "note": "Retained the game-specific Kenzi spelling."
+ },
+ {
+  "id": "C111",
+  "source_sha256": "ec496d069ae795a7559481e74d07eccb975a3d167eb6af068cb5ccd57badb450",
+  "format": "210",
+  "text": "Assistant Director",
+  "kind": "role or label",
+  "estimated_px": 130,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C112",
+  "source_sha256": "99a2e5f634516559806d0dd5f5040d3064a5c0d9bb6b0bd40cd1516de132ba09",
+  "format": "000",
+  "text": "Kei Matsunami",
+  "kind": "person",
+  "estimated_px": 102,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C113",
+  "source_sha256": "9ac16367ac2d3970eaf3b2a45a5f74022df2794687137483333b9540ba92dfdd",
+  "format": "110",
+  "text": "Programming",
+  "kind": "role or label",
+  "estimated_px": 91,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C114",
+  "source_sha256": "d547362aa4e990070363b53f9bada436a5102ca70413341c68c3f121f0956560",
+  "format": "000",
+  "text": "Shika Nakayama  Kiyotaka Hikage",
+  "kind": "person",
+  "estimated_px": 234,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C115",
+  "source_sha256": "4263d513ce9a93970a67ebe7353af89e626ff2207291c7deb9fa2bdfa83952e3",
+  "format": "000",
+  "text": "Keiichi Tago  Toshikazu Fukushima",
+  "kind": "person",
+  "estimated_px": 241,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C116",
+  "source_sha256": "d6e0c4c827717fa1fddabbc140a1c6f7aa5fd5dfcdc07b8176b19924ff451cff",
+  "format": "110",
+  "text": "Technical Director",
+  "kind": "role or label",
+  "estimated_px": 130,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C117",
+  "source_sha256": "23324c55c509cf7e13db7716f91def70f64214eef5edc7aa9f8b54c4c9dc7e46",
+  "format": "000",
+  "text": "Hiroyuki Abe",
+  "kind": "person",
+  "estimated_px": 88,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C118",
+  "source_sha256": "895f5b4b589753b8212ebfeee5b946924a0f4a264f6cec5999b9df2932d941b4",
+  "format": "110",
+  "text": "Technical Support",
+  "kind": "role or label",
+  "estimated_px": 128,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C119",
+  "source_sha256": "2f4a26cca482e99e3fa6f990317475705aa135be8a8cf5f472c8c207a677cbc0",
+  "format": "000",
+  "text": "Yuki Hoshino",
+  "kind": "person",
+  "estimated_px": 89,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C120",
+  "source_sha256": "1c8dfcf313c2a867c98a733939f2a0c062355c08ed7c4657dc518332ac2ab864",
+  "format": "210",
+  "text": "Character Models",
+  "kind": "role or label",
+  "estimated_px": 124,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C121",
+  "source_sha256": "b50158711e6ac240ebdaa08eea7c6133f45e6c566e164ddb5e931e3c0ed647af",
+  "format": "000",
+  "text": "Hiroaki Otake  Keiji Adachi",
+  "kind": "person",
+  "estimated_px": 184,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C122",
+  "source_sha256": "55b3361eb464bda5fe1bc6e65433f2663551f5c6d09554b80d546fc7a93ecda8",
+  "format": "000",
+  "text": "Michiharu Wakairo  Toru Fukuda",
+  "kind": "person",
+  "estimated_px": 218,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C123",
+  "source_sha256": "4ee5d702c0a5b97235a53a3aadfab8cccdad7b1c8d878854037e8b86b71ab568",
+  "format": "000",
+  "text": "Yohei Inamura",
+  "kind": "person",
+  "estimated_px": 96,
+  "reading_pending": false,
+  "note": "Long vowel normalized to Yohei."
+ },
+ {
+  "id": "C124",
+  "source_sha256": "eb9dd10a593943f143c9023a050d031c5d725c8723915e73758bdd315ed5de30",
+  "format": "110",
+  "text": "Stage Models",
+  "kind": "role or label",
+  "estimated_px": 95,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C125",
+  "source_sha256": "24eed91871b34d3de51a21fef2b986637fb9495e222619febcdac9363bf69b9e",
+  "format": "000",
+  "text": "Shin Kabeya  Kaori Watanabe",
+  "kind": "person",
+  "estimated_px": 204,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C126",
+  "source_sha256": "4e35c7b0e576df3df07d2f73f1f355729f0d005858c00dfc10f163df6061dc28",
+  "format": "110",
+  "text": "Animation",
+  "kind": "role or label",
+  "estimated_px": 70,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C127",
+  "source_sha256": "14028107415ed640b322cdbf65bd7df3e90c263bcfb32d9e548e7881c3376e26",
+  "format": "000",
+  "text": "Kazuki Nishida  Morifumi Kawaminami",
+  "kind": "person",
+  "estimated_px": 255,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C128",
+  "source_sha256": "047c948bc56d5877cfaadd7894ce75774dcd4186b156f1009f417d89f0e98099",
+  "format": "000",
+  "text": "Daichi Takeuchi",
+  "kind": "person",
+  "estimated_px": 109,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C129",
+  "source_sha256": "a766707615ecc7ef2e438615909e38332911b258ba98071b030cbc471b09b0ce",
+  "format": "110",
+  "text": "Interface Design",
+  "kind": "role or label",
+  "estimated_px": 116,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C130",
+  "source_sha256": "69c10184ff1e836c608f95e50b3deac88a8daa7aed71dfdd3ee04d52954ca38e",
+  "format": "000",
+  "text": "Masaharu Omi  Kanae Ozawa",
+  "kind": "person",
+  "estimated_px": 201,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C131",
+  "source_sha256": "5ded2a5762bd41c87238e06c70ffae762127ccc4c8896620fb5bf76e7ea65632",
+  "format": "000",
+  "text": "Takako Ohie",
+  "kind": "person",
+  "estimated_px": 88,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C132",
+  "source_sha256": "f379399acccd0bb32ee15b87552a16c50c150046d91bd5c4d5b6a7965e4cbbc4",
+  "format": "110",
+  "text": "Opening & Ending Movies",
+  "kind": "role or label",
+  "estimated_px": 175,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C133",
+  "source_sha256": "4dfe1d276535d1a751b4a998a5d8ecb7b400702939d2f00931a5d2d15545b928",
+  "format": "000",
+  "text": "Yuko Kato",
+  "kind": "person",
+  "estimated_px": 72,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C134",
+  "source_sha256": "0554d94478c2821fe6433a13f0f856f2715e30bd38dd463165551122560fcb3f",
+  "format": "110",
+  "text": "Special Thanks",
+  "kind": "role or label",
+  "estimated_px": 106,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C135",
+  "source_sha256": "44c7452ae56fd24141b339e7c7840d22bf35c3395987b9e1e7e325412b5b240f",
+  "format": "000",
+  "text": "Daisuke Kato",
+  "kind": "person",
+  "estimated_px": 93,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C136",
+  "source_sha256": "3b8f3e1562a1e967bdf387221508bea6d8f7b8434fee1d0d1c565419b0c57b0c",
+  "format": "220",
+  "text": "Sound Production",
+  "kind": "role or label",
+  "estimated_px": 123,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C137",
+  "source_sha256": "40ac7aac107323668853ebdfb7c85600a39238675e5717cdd4c53c97a354f076",
+  "format": "110",
+  "text": "Sound Effects & Music",
+  "kind": "role or label",
+  "estimated_px": 159,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C138",
+  "source_sha256": "9fc57d32f42b8002f005bbba3715d38c9a8bcacb2e1154cf3845596e4ff2f5cf",
+  "format": "000",
+  "text": "Yukie Sugawara",
+  "kind": "person",
+  "estimated_px": 108,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C139",
+  "source_sha256": "d0b63b638b4632c6ed78cdcc32d7f6a9d3fc586f6edc6aac2e5023c8a533c5b8",
+  "format": "000",
+  "text": "Koji Niikura",
+  "kind": "person",
+  "estimated_px": 77,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C140",
+  "source_sha256": "7a6b82cf60098fa80b9a027f1b1af16e8214743808bfd1f4c86655867327723b",
+  "format": "320",
+  "text": "Recording Studio",
+  "kind": "role or label",
+  "estimated_px": 118,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C141",
+  "source_sha256": "31517498baf682a352e5767cc895ea1cd04aa9331d77df3cc05e66e5a1f60635",
+  "format": "100",
+  "text": "Studio Tavac",
+  "kind": "role or label",
+  "estimated_px": 91,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C142",
+  "source_sha256": "f398750617618e77baa5338d8f3debd23ce1912a3ed09c9f2a85ce217dec255d",
+  "format": "110",
+  "text": "Recording",
+  "kind": "role or label",
+  "estimated_px": 71,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C143",
+  "source_sha256": "d0cca6dd29aad170aa5ec072df5c829a4aa2044dc1ab8379ebc7a20a67cbac4e",
+  "format": "000",
+  "text": "Chikako Abe",
+  "kind": "person",
+  "estimated_px": 89,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C144",
+  "source_sha256": "67e91bddbd819a143680330ab6855b55e57cbef295eb1702f9a23698c431824b",
+  "format": "110",
+  "text": "Recording Assistants",
+  "kind": "role or label",
+  "estimated_px": 152,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C145",
+  "source_sha256": "743f73b890994d92e93a7b9ec7744e90e9ab7fbae799719f58d85b63ee8b7a7c",
+  "format": "000",
+  "text": "Satoru Matsuda",
+  "kind": "person",
+  "estimated_px": 109,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C146",
+  "source_sha256": "f85b63aa4774701045cf5aab7e8b82bfe4f483f530cea55fc6729ee16a2ca331",
+  "format": "000",
+  "text": "Hiroki Sawamura",
+  "kind": "person",
+  "estimated_px": 114,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C147",
+  "source_sha256": "390b35928de87f1e35560834b8cc70f0f20f43b3422037342401204a925cac35",
+  "format": "110",
+  "text": "Character Art",
+  "kind": "role or label",
+  "estimated_px": 97,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C148",
+  "source_sha256": "d359e5a11e3c1b4a7fac49703884c7dc1139fc739a56044ffe1ca2d88b2c9e5a",
+  "format": "000",
+  "text": "Masaki Sato",
+  "kind": "person",
+  "estimated_px": 85,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C149",
+  "source_sha256": "b04f6b5ed37de6635606bbe8748f64c6ef9ec3e65914367c9068bc20f9c61687",
+  "format": "000",
+  "text": "Toei Animation Design Room",
+  "kind": "role or label",
+  "estimated_px": 201,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C150",
+  "source_sha256": "4a47e4c34e7ef4364011a94b7afba84d39d7fe285b4c3be0f0d1451b32953522",
+  "format": "110",
+  "text": "Kinkeshi Descriptions",
+  "kind": "role or label",
+  "estimated_px": 152,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C151",
+  "source_sha256": "c8f259ecd88d94f67ab84717eea7b66a2dd8556848a68b9e3fc761ad672b2b58",
+  "format": "000",
+  "text": "Takahiro Yamashita",
+  "kind": "person",
+  "estimated_px": 136,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C152",
+  "source_sha256": "095681d8dd03e0d9ae4f4ebfac07fe5fe22b25fd0b79e5a29204b38535f30cd4",
+  "format": "110",
+  "text": "Kinkeshi Production Support",
+  "kind": "role or label",
+  "estimated_px": 199,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C153",
+  "source_sha256": "1d9a8317fe1cd1a20c68baa8d55ea7a2acf06b7e9a595b78eee3cdb26c60a247",
+  "format": "000",
+  "text": "Kuwagata",
+  "kind": "role or label",
+  "estimated_px": 69,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C154",
+  "source_sha256": "ef0bcd43791654a0d209a68893d98b95c0a2406899c5d1605e0ecd3386d4d3d2",
+  "format": "000",
+  "text": "MIC",
+  "kind": "role or label",
+  "estimated_px": 26,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C155",
+  "source_sha256": "e34f090d3e79f4c143978f8095c5125b0682956882ac10ca1d352548a8ce3231",
+  "format": "120",
+  "text": "Testing",
+  "kind": "role or label",
+  "estimated_px": 53,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C156",
+  "source_sha256": "98920ae91ab5ded1aecd46fc79da5ab73d69813f452ebdfc4fd85959ff0bee0b",
+  "format": "000",
+  "text": "Pole To Win Inc.",
+  "kind": "role or label",
+  "estimated_px": 112,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C157",
+  "source_sha256": "e3219d72d697170037eec4658f717af12fd5ed254acc3cc413aa93e2581f675d",
+  "format": "220",
+  "text": "Game Supervision & Cover Art",
+  "kind": "role or label",
+  "estimated_px": 212,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C158",
+  "source_sha256": "069969107e5ce8ec7b44d755e0f25c7e7552ea3d35638171d38245586a29d7a1",
+  "format": "000",
+  "text": "Yudetamago",
+  "kind": "person",
+  "estimated_px": 87,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C159",
+  "source_sha256": "5f6af9428ae89898a112c5eeea0a09ad0c76c244f1e15dfa5596b0d3619345b5",
+  "format": "210",
+  "text": "With Support From",
+  "kind": "role or label",
+  "estimated_px": 130,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C160",
+  "source_sha256": "b46a6a12c5034e1e319e96acfc0edd6a9cd571a308932933caa839df4c0c274a",
+  "format": "000",
+  "text": "Tetsuyuki Imai",
+  "kind": "person",
+  "estimated_px": 100,
+  "reading_pending": true,
+  "note": "Family name Imai. Given name inferred from the printed kanji."
+ },
+ {
+  "id": "C161",
+  "source_sha256": "3ea870d3400cefd2a57ecafc6a7b3ba8c2d6183065b2f7050973bbc3446ebee0",
+  "format": "000",
+  "text": "(Weekly Playboy Editors / Shueisha)",
+  "kind": "role or label",
+  "estimated_px": 249,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C162",
+  "source_sha256": "c60174bcab57e4fe8d605fd72905594311e4b391510b699d63b99a89b6963f8b",
+  "format": "000",
+  "text": "Daisuke Terashi",
+  "kind": "person",
+  "estimated_px": 111,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C163",
+  "source_sha256": "e28921083a8ce7bf953200b4bfd6adab9eeefe0e1a1d717a25d91bad18b7f16f",
+  "format": "000",
+  "text": "(V Jump Editors / Shueisha)",
+  "kind": "role or label",
+  "estimated_px": 189,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C164",
+  "source_sha256": "c50633f775e5a31ec31aa866669179b6fe91bbf8cf6ed4078e59e49a398e3943",
+  "format": "000",
+  "text": "Takashi Washio",
+  "kind": "person",
+  "estimated_px": 108,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C165",
+  "source_sha256": "1e220818d450e1436f81933ad874859148b91400afb7d79b49b9a226fc0394a3",
+  "format": "000",
+  "text": "(Toei Animation)",
+  "kind": "role or label",
+  "estimated_px": 115,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C166",
+  "source_sha256": "56988bb274f0394dfac81f4eb9c980c68e3af863a18a451a831fdcd5d3fff008",
+  "format": "000",
+  "text": "Hiroaki Shibata",
+  "kind": "person",
+  "estimated_px": 103,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C167",
+  "source_sha256": "1e220818d450e1436f81933ad874859148b91400afb7d79b49b9a226fc0394a3",
+  "format": "000",
+  "text": "(Toei Animation)",
+  "kind": "role or label",
+  "estimated_px": 115,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C168",
+  "source_sha256": "2e13b3c937a31c51e00ed060e6722839612bcea50c57db6611924dccafc6e8f5",
+  "format": "000",
+  "text": "Kazumi Tsuru",
+  "kind": "person",
+  "estimated_px": 93,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C169",
+  "source_sha256": "1e220818d450e1436f81933ad874859148b91400afb7d79b49b9a226fc0394a3",
+  "format": "000",
+  "text": "(Toei Animation)",
+  "kind": "role or label",
+  "estimated_px": 115,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C170",
+  "source_sha256": "ec4cc1f92b5ce63628bca5f8901fcb9c5aaa1cd3854dd6cca3e6ad555920d164",
+  "format": "000",
+  "text": "Toei Animation Licensing Division",
+  "kind": "role or label",
+  "estimated_px": 233,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C171",
+  "source_sha256": "9f45c89c2c37a6287de0234d7905b57cc1971c905252fac998ef06066d5ebcd9",
+  "format": "210",
+  "text": "Marketing",
+  "kind": "role or label",
+  "estimated_px": 69,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C172",
+  "source_sha256": "e4363f39889d1c13a76ac0d205b5082e4444cfe44bcd0ceabd71ec230ecbde14",
+  "format": "000",
+  "text": "Go Kurosawa",
+  "kind": "person",
+  "estimated_px": 93,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C173",
+  "source_sha256": "2d9c46e23fbc7591aaa027f9b638ce912cf4df92e8417bd273036a368b11a549",
+  "format": "100",
+  "text": "Minoru Tanaka",
+  "kind": "person",
+  "estimated_px": 101,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C174",
+  "source_sha256": "b10094c5c8702407d7c64e7b1bef13cec556052cf67fc14f97c2600d5ce3e5e5",
+  "format": "000",
+  "text": "Hideyuki Yamazaki",
+  "kind": "person",
+  "estimated_px": 127,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C175",
+  "source_sha256": "a457f8741395e7bba6d1d5b271201febad98ae4065ea61b1463841bef5e74f61",
+  "format": "000",
+  "text": "Asuka Shimizu",
+  "kind": "person",
+  "estimated_px": 99,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C176",
+  "source_sha256": "fe60d56bedafe3ac628103ff756ac36dc9661eca4d7656777f3aaf3f65cae9da",
+  "format": "000",
+  "text": "Yuka Takei",
+  "kind": "person",
+  "estimated_px": 76,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C177",
+  "source_sha256": "4404c9caec25671af6b814eafe43d795d78d160f27da85ab09b635eb09a54a17",
+  "format": "100",
+  "text": "Naoki Kumada",
+  "kind": "person",
+  "estimated_px": 98,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C178",
+  "source_sha256": "2462891b1cc2740dc9ac213f1eeda0059687aaf39066bfc022d9fc5bb9c375ee",
+  "format": "100",
+  "text": "Rio Nakata",
+  "kind": "person",
+  "estimated_px": 75,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C179",
+  "source_sha256": "4a330c4547a2de5903b8d39d99203eb4e7aad5b8d8ccb34d63bb25e9c5f9ee72",
+  "format": "000",
+  "text": "Mami Furuta",
+  "kind": "person",
+  "estimated_px": 85,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C180",
+  "source_sha256": "c4537acc22dbf95713333b02740b5cb0b30726b51f32e33e61d50b2ecf03d459",
+  "format": "100",
+  "text": "Koji Nakajima",
+  "kind": "person",
+  "estimated_px": 94,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C181",
+  "source_sha256": "f5c0b5beb491104479c7ccecbcac4d89bcba74fcb97795ea9ae3efd814955b43",
+  "format": "000",
+  "text": "Megumi Nozawa",
+  "kind": "person",
+  "estimated_px": 111,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C182",
+  "source_sha256": "670982fffa573e5e4605b72e1caf2ada1e9b848379e4c65276f033800da0205f",
+  "format": "000",
+  "text": "Aya Morioka",
+  "kind": "person",
+  "estimated_px": 87,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C183",
+  "source_sha256": "205955148380bf79317b86a90f5096ae1d1c0a688d27d6bce752a9398cd3adc8",
+  "format": "000",
+  "text": "Shoya Yamazaki",
+  "kind": "person",
+  "estimated_px": 112,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C184",
+  "source_sha256": "cec00e6ce790c69aeb629ff98e074fa194b3f5f3ef161eb4d609b909d3bcff81",
+  "format": "000",
+  "text": "Nanae Yamada",
+  "kind": "person",
+  "estimated_px": 102,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C185",
+  "source_sha256": "910c16b46dd10c96d7da6a997b6a2b1b265b193d88c5065f0f614bfdc2af1eb9",
+  "format": "210",
+  "text": "Producers",
+  "kind": "role or label",
+  "estimated_px": 72,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C186",
+  "source_sha256": "36cd78dbfde9d047a60d828ecec02e8aa4ab912934a8d0ccb26c07408367f470",
+  "format": "000",
+  "text": "Norihiko Ushimura",
+  "kind": "person",
+  "estimated_px": 124,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C187",
+  "source_sha256": "7070dcb391c05d8beb3f6469e4c6b6ecce02b17b977814a9842cab4aa14b6431",
+  "format": "000",
+  "text": "Yoshiya Tanaka",
+  "kind": "person",
+  "estimated_px": 109,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C188",
+  "source_sha256": "bf19fecc325b6c46f644c4665056821f9e534ed1aef24537e710ec40eb232e27",
+  "format": "110",
+  "text": "Chief Producer",
+  "kind": "role or label",
+  "estimated_px": 104,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C189",
+  "source_sha256": "ff99cc854f1109ad2678bacba61c58838112e643121400e9e07ba9a1c6d6d84c",
+  "format": "000",
+  "text": "Nobuyuki Tanaka",
+  "kind": "person",
+  "estimated_px": 119,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C190",
+  "source_sha256": "0dd52555b0f7869c97a2bfd7d8180172844ba1a2f5d5e6c4f19d7e6c645d20d0",
+  "format": "110",
+  "text": "Executive Producers",
+  "kind": "role or label",
+  "estimated_px": 146,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C191",
+  "source_sha256": "2153f37d40ca91842f78a8e2cf84c74c5cbb983d35bf8a4592b49f6b1ddf4f17",
+  "format": "000",
+  "text": "Shin Unozawa",
+  "kind": "person",
+  "estimated_px": 96,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C192",
+  "source_sha256": "8e15b7f97e9babb64f74621b7ef04723138d3518d41854b7f91172e324bce304",
+  "format": "000",
+  "text": "Takashi Shoji",
+  "kind": "person",
+  "estimated_px": 92,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C193",
+  "source_sha256": "7706d59c30137cc5eef2985d33afd3d6ecc0a256d6127074225a72c5fe1b5057",
+  "format": "000",
+  "text": "Yoshimi Sawada",
+  "kind": "person",
+  "estimated_px": 111,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C194",
+  "source_sha256": "2e31a62258c8fff88e49c70ab4a967bb8772fdbe1e2b04c70d151b1b3d3a431d",
+  "format": "320",
+  "text": "Developed by",
+  "kind": "role or label",
+  "estimated_px": 96,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C195",
+  "source_sha256": "72a4fff77050596b95a999a1a2e1c99ee81269eed9483f129f9d2156e17fec25",
+  "format": "000",
+  "text": "AKI Corporation",
+  "kind": "role or label",
+  "estimated_px": 112,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C196",
+  "source_sha256": "5fb2b8ae5a33e25195e6a8dd1b4fac260026c5c15b19510b801af9b7381d8084",
+  "format": "120",
+  "text": "Published by",
+  "kind": "role or label",
+  "estimated_px": 89,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C197",
+  "source_sha256": "0bc589fa5a671a87818e9cf69d518187555cd0968820f6a8cecd33acbb7e4caa",
+  "format": "000",
+  "text": "Bandai Co., Ltd.",
+  "kind": "role or label",
+  "estimated_px": 110,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C198",
+  "source_sha256": "132679e49ef03ad74aff05548ec2af1308a48fe7c0c9f30afcc221e144040fd3",
+  "format": "200",
+  "text": "(c) Yudetamago/Shueisha/Toei Animation",
+  "kind": "role or label",
+  "estimated_px": 284,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C199",
+  "source_sha256": "c7409720ed4c05aa3fd938b6e330bbd4da4489f50b6f9ae4ce1f09c1e7dac6df",
+  "format": "000",
+  "text": "(c) Yudetamago/Shueisha/Toei Animation/TV Tokyo",
+  "kind": "role or label",
+  "estimated_px": 355,
+  "reading_pending": false,
+  "note": ""
+ },
+ {
+  "id": "C200",
+  "source_sha256": "5e660ee1c2f8ad38ad19464ad3455f174dc307867f484f0910a0ceb7acbbf7d3",
+  "format": "000",
+  "text": "(c) BANDAI 2006",
+  "kind": "role or label",
+  "estimated_px": 118,
+  "reading_pending": false,
+  "note": ""
+ }
+]

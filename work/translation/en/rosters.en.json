@@ -1,0 +1,1226 @@
+{
+  "0x89a22a0": {
+    "length": 15,
+    "sha1": "8c54db50c5c29768e18ab801d4bd40d868d7d941",
+    "en": "Mantaro Kinniku",
+    "profile": 1
+  },
+  "0x89a22b0": {
+    "length": 19,
+    "sha1": "4c994dc5079d277c9dce5728a57ade5aeaccf52d",
+    "en": "Terry the Kid",
+    "profile": 2
+  },
+  "0x89a22c4": {
+    "length": 11,
+    "sha1": "013e31f2036c5cf76d95ad52bacf63f3b31ac895",
+    "en": "Seiuchin",
+    "profile": 3
+  },
+  "0x89a22d0": {
+    "length": 11,
+    "sha1": "ff1ee559c0da68f0c176aeebf97c3b0261728b82",
+    "en": "Gazelleman",
+    "profile": 4
+  },
+  "0x89a22dc": {
+    "length": 15,
+    "sha1": "b6ab7a09575d8acecfa1beac791b6e8400dab536",
+    "en": "Kevin Mask",
+    "profile": 5
+  },
+  "0x89a22ec": {
+    "length": 11,
+    "sha1": "a0cb36a02bf528b3d42a16a141168c0a42400fc0",
+    "en": "Jade",
+    "profile": 6
+  },
+  "0x89a22f8": {
+    "length": 19,
+    "sha1": "2175c9bb72063cf02dac46a92ae1abb7c65a7bd0",
+    "en": "Check Mate",
+    "profile": 7
+  },
+  "0x89a230c": {
+    "length": 15,
+    "sha1": "43025eaf5ceabacf7bbb26ce2e995ecb0cef7afe",
+    "en": "Scarface",
+    "profile": 8
+  },
+  "0x89a231c": {
+    "length": 11,
+    "sha1": "5a81d0584f4d6a1cc3bf0005a3d7fe714ef43daa",
+    "en": "Hanzo",
+    "profile": 9
+  },
+  "0x89a2328": {
+    "length": 19,
+    "sha1": "a9870e105d4c17365cee8e1ecdacade648b070cd",
+    "en": "Bone Cold",
+    "profile": 10
+  },
+  "0x89a233c": {
+    "length": 11,
+    "sha1": "5fbdb091cdeb0a808514f5436771024a723a8bd3",
+    "en": "Kinnikuman",
+    "profile": 11
+  },
+  "0x89a2348": {
+    "length": 11,
+    "sha1": "c8f2918dc48d1e94c0186268031371feaf769a27",
+    "en": "Terryman",
+    "profile": 12
+  },
+  "0x89a2354": {
+    "length": 15,
+    "sha1": "4fce050e5b42a1cb47f807434db7e6004c02e4c6",
+    "en": "Ramenman",
+    "profile": 13
+  },
+  "0x89a2364": {
+    "length": 19,
+    "sha1": "d1c08e5a1aecd621f894e0ca315c6027098e4457",
+    "en": "Buffaloman",
+    "profile": 14
+  },
+  "0x89a2378": {
+    "length": 15,
+    "sha1": "f9256bf872f5a536cdc9b92fe74852ec711874fb",
+    "en": "Robin Mask",
+    "profile": 15
+  },
+  "0x89a2388": {
+    "length": 19,
+    "sha1": "7c2726abe80b25a463a991a27975685eb46e50e2",
+    "en": "Brocken Jr.",
+    "profile": 16
+  },
+  "0x89a239c": {
+    "length": 15,
+    "sha1": "51992a6f21376fb4ca844a14dff677e92ef60edc",
+    "en": "Sunshine",
+    "profile": 17
+  },
+  "0x89a23ac": {
+    "length": 15,
+    "sha1": "d07dce8108f145c38d105d3581a0bb9287b9ead2",
+    "en": "Warsman",
+    "profile": 18
+  },
+  "0x89a23bc": {
+    "length": 15,
+    "sha1": "7fd2b471b3dd7b60f0d1a5ad43b6baa94d930a14",
+    "en": "The Ninja",
+    "profile": 19
+  },
+  "0x89a23cc": {
+    "length": 11,
+    "sha1": "f58f7afc73f254a4d4063e6fa1f2320e8989f9db",
+    "en": "Kinkotsuman",
+    "profile": 20
+  },
+  "0x89a23d8": {
+    "length": 15,
+    "sha1": "337f571ee0a05f816c2b485fc1a5ec5fb8a5cad6",
+    "en": "Ashuraman",
+    "profile": 21
+  },
+  "0x89a23e8": {
+    "length": 19,
+    "sha1": "358a2c07f8db8ecbddc0469786dad79cbdb541c1",
+    "en": "Canadianman",
+    "profile": 22
+  },
+  "0x89a23fc": {
+    "length": 15,
+    "sha1": "204f4f72ee556afac241fd95801a4f2f8c814a31",
+    "en": "Specialman",
+    "profile": 23
+  },
+  "0x89a240c": {
+    "length": 15,
+    "sha1": "da98c84e6756644f2d766520afbf42d6d1fc70fa",
+    "en": "Black Hole",
+    "profile": 24
+  },
+  "0x89a241c": {
+    "length": 11,
+    "sha1": "951cacefedd66d7552c94cfb5ddad24d9110a306",
+    "en": "Pentagon",
+    "profile": 25
+  },
+  "0x89a2428": {
+    "length": 11,
+    "sha1": "d5d64e4739dac886e12f56962ad6c204c22dd676",
+    "en": "Wolfman",
+    "profile": 26
+  },
+  "0x89a2434": {
+    "length": 11,
+    "sha1": "b151ab50f8fdd582d624834b40d6f4b9e5669bb6",
+    "en": "Geronimo",
+    "profile": 27
+  },
+  "0x89a2440": {
+    "length": 19,
+    "sha1": "04eab945bb534eec685e4c7997885701453e0be8",
+    "en": "Neptuneman",
+    "profile": 28
+  },
+  "0x89a2454": {
+    "length": 19,
+    "sha1": "eec58600ce8e22017fa147cc985bba2fba1faef4",
+    "en": "Big the Budo",
+    "profile": 29
+  },
+  "0x89a2468": {
+    "length": 19,
+    "sha1": "23908ff12a32129a230529a85f94348d69988d76",
+    "en": "Kamehame",
+    "profile": 30
+  },
+  "0x89a247c": {
+    "length": 11,
+    "sha1": "bfbda3942242d73b7c13d6a0aa989813f52a72b3",
+    "en": "AkumaShogun",
+    "profile": 31
+  },
+  "0x89a2488": {
+    "length": 23,
+    "sha1": "3983cb47b1fc1a2a2aa9736debb67b7419e5ee15",
+    "en": "Great I",
+    "profile": 32
+  },
+  "0x89a24a0": {
+    "length": 27,
+    "sha1": "54b36ebc926399112b0723edb0a2712673bc1c6c",
+    "en": "Great II",
+    "profile": 33
+  },
+  "0x89a24bc": {
+    "length": 15,
+    "sha1": "bb79536688b260e6aef9e65026a303e09c278625",
+    "en": "Mongolman",
+    "profile": 34
+  },
+  "0x89a24cc": {
+    "length": 11,
+    "sha1": "6c225e56d21f747de8619bc8c2ed95225ee24aaa",
+    "en": "Barracuda",
+    "profile": 35
+  },
+  "0x89a24d8": {
+    "length": 19,
+    "sha1": "8a658621dde964d8531ec20dc946699075e37ee3",
+    "en": "Neptune King",
+    "profile": 36
+  },
+  "0x89a24ec": {
+    "length": 19,
+    "sha1": "a232180266cf509e5444173d2379d1908e4ebd9f",
+    "en": "New Sunshine",
+    "profile": 37
+  },
+  "0x89a2500": {
+    "length": 23,
+    "sha1": "f23c4a2eb9790fc5baffb57ff3922c23edf3b1b5",
+    "en": "Battle Suguru",
+    "profile": 38
+  },
+  "0x89a2518": {
+    "length": 7,
+    "sha1": "069480f9e9855525d33f244f26308d89a513d73f",
+    "en": "Quarrel",
+    "profile": 39
+  },
+  "0x89a2520": {
+    "length": 23,
+    "sha1": "c1dabcbdab5d273f27f6374b3a2182770bb176db",
+    "en": "Possessed Buffalo",
+    "profile": 40
+  },
+  "0x89a2538": {
+    "length": 15,
+    "sha1": "86de7182dd94e475b9f857ebce3ac740de636a7d",
+    "en": "Goldman",
+    "profile": 41
+  },
+  "0x89a2548": {
+    "length": 11,
+    "sha1": "c64673b2dbaaccc20e48dcdda2001ff75111c64f",
+    "en": "Mayumi",
+    "profile": 42
+  },
+  "0x89a2554": {
+    "length": 7,
+    "sha1": "3ba83ac118392af0ac2e829f8fc8665e9e8e5e29",
+    "en": "Chair",
+    "profile": 43
+  },
+  "0x89a255c": {
+    "length": 15,
+    "sha1": "c1439931e98e7e315e06520935fdce1e37c3c950",
+    "en": "Ilyukhin",
+    "profile": 44
+  },
+  "0x89a256c": {
+    "length": 27,
+    "sha1": "7cff6f5b96e95fd8569f112ccb0b8adcbd9e60da",
+    "en": "Ricardo (Justice)",
+    "profile": 45
+  },
+  "0x89a2588": {
+    "length": 23,
+    "sha1": "a941a2709fac977b89ecbf3f98cd7961cecbd2ff",
+    "en": "New Mantaro",
+    "profile": 46
+  },
+  "0x89a25a0": {
+    "length": 7,
+    "sha1": "a3695ec6b2a9968186e94602a643d9bf86459638",
+    "en": "Chloe",
+    "profile": 47
+  },
+  "0x89a25a8": {
+    "length": 23,
+    "sha1": "7ed6c63859f5465dc33cf1ddfbbdf0f12bce6ed5",
+    "en": "Ricardo (Evil)",
+    "profile": 48
+  },
+  "0x89a25c0": {
+    "length": 23,
+    "sha1": "05f7cc9273f70e1b2aa53f19e38d2bab935dcec8",
+    "en": "Soldier",
+    "profile": 49
+  },
+  "0x89a25d8": {
+    "length": 19,
+    "sha1": "4d0019c025524728f45316e47ecceaeaf01d5a0a",
+    "en": "Screw Kid",
+    "profile": 50
+  },
+  "0x89a25ec": {
+    "length": 11,
+    "sha1": "76f5d6814438bdee76bcef35b921343cfe0f8caf",
+    "en": "Kendaman",
+    "profile": 51
+  },
+  "0x89baa90": {
+    "length": 15,
+    "sha1": "8c54db50c5c29768e18ab801d4bd40d868d7d941",
+    "en": "Mantaro Kinniku",
+    "profile": 1
+  },
+  "0x89baaa0": {
+    "length": 19,
+    "sha1": "4c994dc5079d277c9dce5728a57ade5aeaccf52d",
+    "en": "Terry the Kid",
+    "profile": 2
+  },
+  "0x89baab4": {
+    "length": 11,
+    "sha1": "013e31f2036c5cf76d95ad52bacf63f3b31ac895",
+    "en": "Seiuchin",
+    "profile": 3
+  },
+  "0x89baac0": {
+    "length": 11,
+    "sha1": "ff1ee559c0da68f0c176aeebf97c3b0261728b82",
+    "en": "Gazelleman",
+    "profile": 4
+  },
+  "0x89baacc": {
+    "length": 15,
+    "sha1": "b6ab7a09575d8acecfa1beac791b6e8400dab536",
+    "en": "Kevin Mask",
+    "profile": 5
+  },
+  "0x89baadc": {
+    "length": 11,
+    "sha1": "a0cb36a02bf528b3d42a16a141168c0a42400fc0",
+    "en": "Jade",
+    "profile": 6
+  },
+  "0x89baae8": {
+    "length": 19,
+    "sha1": "2175c9bb72063cf02dac46a92ae1abb7c65a7bd0",
+    "en": "Check Mate",
+    "profile": 7
+  },
+  "0x89baafc": {
+    "length": 15,
+    "sha1": "43025eaf5ceabacf7bbb26ce2e995ecb0cef7afe",
+    "en": "Scarface",
+    "profile": 8
+  },
+  "0x89bab0c": {
+    "length": 11,
+    "sha1": "5a81d0584f4d6a1cc3bf0005a3d7fe714ef43daa",
+    "en": "Hanzo",
+    "profile": 9
+  },
+  "0x89bab18": {
+    "length": 19,
+    "sha1": "a9870e105d4c17365cee8e1ecdacade648b070cd",
+    "en": "Bone Cold",
+    "profile": 10
+  },
+  "0x89bab2c": {
+    "length": 11,
+    "sha1": "5fbdb091cdeb0a808514f5436771024a723a8bd3",
+    "en": "Kinnikuman",
+    "profile": 11
+  },
+  "0x89bab38": {
+    "length": 11,
+    "sha1": "c8f2918dc48d1e94c0186268031371feaf769a27",
+    "en": "Terryman",
+    "profile": 12
+  },
+  "0x89bab44": {
+    "length": 15,
+    "sha1": "4fce050e5b42a1cb47f807434db7e6004c02e4c6",
+    "en": "Ramenman",
+    "profile": 13
+  },
+  "0x89bab54": {
+    "length": 19,
+    "sha1": "d1c08e5a1aecd621f894e0ca315c6027098e4457",
+    "en": "Buffaloman",
+    "profile": 14
+  },
+  "0x89bab68": {
+    "length": 15,
+    "sha1": "f9256bf872f5a536cdc9b92fe74852ec711874fb",
+    "en": "Robin Mask",
+    "profile": 15
+  },
+  "0x89bab78": {
+    "length": 19,
+    "sha1": "7c2726abe80b25a463a991a27975685eb46e50e2",
+    "en": "Brocken Jr.",
+    "profile": 16
+  },
+  "0x89bab8c": {
+    "length": 15,
+    "sha1": "51992a6f21376fb4ca844a14dff677e92ef60edc",
+    "en": "Sunshine",
+    "profile": 17
+  },
+  "0x89bab9c": {
+    "length": 15,
+    "sha1": "d07dce8108f145c38d105d3581a0bb9287b9ead2",
+    "en": "Warsman",
+    "profile": 18
+  },
+  "0x89babac": {
+    "length": 15,
+    "sha1": "7fd2b471b3dd7b60f0d1a5ad43b6baa94d930a14",
+    "en": "The Ninja",
+    "profile": 19
+  },
+  "0x89babbc": {
+    "length": 11,
+    "sha1": "f58f7afc73f254a4d4063e6fa1f2320e8989f9db",
+    "en": "Kinkotsuman",
+    "profile": 20
+  },
+  "0x89babc8": {
+    "length": 15,
+    "sha1": "337f571ee0a05f816c2b485fc1a5ec5fb8a5cad6",
+    "en": "Ashuraman",
+    "profile": 21
+  },
+  "0x89babd8": {
+    "length": 19,
+    "sha1": "358a2c07f8db8ecbddc0469786dad79cbdb541c1",
+    "en": "Canadianman",
+    "profile": 22
+  },
+  "0x89babec": {
+    "length": 15,
+    "sha1": "204f4f72ee556afac241fd95801a4f2f8c814a31",
+    "en": "Specialman",
+    "profile": 23
+  },
+  "0x89babfc": {
+    "length": 15,
+    "sha1": "da98c84e6756644f2d766520afbf42d6d1fc70fa",
+    "en": "Black Hole",
+    "profile": 24
+  },
+  "0x89bac0c": {
+    "length": 11,
+    "sha1": "951cacefedd66d7552c94cfb5ddad24d9110a306",
+    "en": "Pentagon",
+    "profile": 25
+  },
+  "0x89bac18": {
+    "length": 11,
+    "sha1": "d5d64e4739dac886e12f56962ad6c204c22dd676",
+    "en": "Wolfman",
+    "profile": 26
+  },
+  "0x89bac24": {
+    "length": 11,
+    "sha1": "b151ab50f8fdd582d624834b40d6f4b9e5669bb6",
+    "en": "Geronimo",
+    "profile": 27
+  },
+  "0x89bac30": {
+    "length": 19,
+    "sha1": "04eab945bb534eec685e4c7997885701453e0be8",
+    "en": "Neptuneman",
+    "profile": 28
+  },
+  "0x89bac44": {
+    "length": 19,
+    "sha1": "eec58600ce8e22017fa147cc985bba2fba1faef4",
+    "en": "Big the Budo",
+    "profile": 29
+  },
+  "0x89bac58": {
+    "length": 19,
+    "sha1": "23908ff12a32129a230529a85f94348d69988d76",
+    "en": "Kamehame",
+    "profile": 30
+  },
+  "0x89bac6c": {
+    "length": 11,
+    "sha1": "bfbda3942242d73b7c13d6a0aa989813f52a72b3",
+    "en": "AkumaShogun",
+    "profile": 31
+  },
+  "0x89bac78": {
+    "length": 23,
+    "sha1": "3983cb47b1fc1a2a2aa9736debb67b7419e5ee15",
+    "en": "Great I",
+    "profile": 32
+  },
+  "0x89bac90": {
+    "length": 27,
+    "sha1": "54b36ebc926399112b0723edb0a2712673bc1c6c",
+    "en": "Great II",
+    "profile": 33
+  },
+  "0x89bacac": {
+    "length": 15,
+    "sha1": "bb79536688b260e6aef9e65026a303e09c278625",
+    "en": "Mongolman",
+    "profile": 34
+  },
+  "0x89bacbc": {
+    "length": 11,
+    "sha1": "6c225e56d21f747de8619bc8c2ed95225ee24aaa",
+    "en": "Barracuda",
+    "profile": 35
+  },
+  "0x89bacc8": {
+    "length": 19,
+    "sha1": "8a658621dde964d8531ec20dc946699075e37ee3",
+    "en": "Neptune King",
+    "profile": 36
+  },
+  "0x89bacdc": {
+    "length": 19,
+    "sha1": "a232180266cf509e5444173d2379d1908e4ebd9f",
+    "en": "New Sunshine",
+    "profile": 37
+  },
+  "0x89bacf0": {
+    "length": 23,
+    "sha1": "f23c4a2eb9790fc5baffb57ff3922c23edf3b1b5",
+    "en": "Battle Suguru",
+    "profile": 38
+  },
+  "0x89bad08": {
+    "length": 7,
+    "sha1": "069480f9e9855525d33f244f26308d89a513d73f",
+    "en": "Quarrel",
+    "profile": 39
+  },
+  "0x89bad10": {
+    "length": 23,
+    "sha1": "c1dabcbdab5d273f27f6374b3a2182770bb176db",
+    "en": "Possessed Buffalo",
+    "profile": 40
+  },
+  "0x89bad28": {
+    "length": 15,
+    "sha1": "86de7182dd94e475b9f857ebce3ac740de636a7d",
+    "en": "Goldman",
+    "profile": 41
+  },
+  "0x89bad38": {
+    "length": 11,
+    "sha1": "c64673b2dbaaccc20e48dcdda2001ff75111c64f",
+    "en": "Mayumi",
+    "profile": 42
+  },
+  "0x89bad44": {
+    "length": 7,
+    "sha1": "3ba83ac118392af0ac2e829f8fc8665e9e8e5e29",
+    "en": "Chair",
+    "profile": 43
+  },
+  "0x89bad4c": {
+    "length": 15,
+    "sha1": "c1439931e98e7e315e06520935fdce1e37c3c950",
+    "en": "Ilyukhin",
+    "profile": 44
+  },
+  "0x89bad5c": {
+    "length": 23,
+    "sha1": "b9eb31c6f584499cb7c5e1bc241c734d97dad2c9",
+    "en": "Ricardo (Justice)",
+    "profile": 45
+  },
+  "0x89bad74": {
+    "length": 15,
+    "sha1": "e14acba6271aabc2f766aae67e9a0a93abdf2f8b",
+    "en": "New Mantaro",
+    "profile": 46
+  },
+  "0x89bad84": {
+    "length": 7,
+    "sha1": "a3695ec6b2a9968186e94602a643d9bf86459638",
+    "en": "Chloe",
+    "profile": 47
+  },
+  "0x89bad8c": {
+    "length": 19,
+    "sha1": "1165f281546d6ad70cf5e3fac1888d11f4d03d25",
+    "en": "Ricardo (Evil)",
+    "profile": 48
+  },
+  "0x89bada0": {
+    "length": 23,
+    "sha1": "05f7cc9273f70e1b2aa53f19e38d2bab935dcec8",
+    "en": "Soldier",
+    "profile": 49
+  },
+  "0x89badb8": {
+    "length": 19,
+    "sha1": "4d0019c025524728f45316e47ecceaeaf01d5a0a",
+    "en": "Screw Kid",
+    "profile": 50
+  },
+  "0x89badcc": {
+    "length": 11,
+    "sha1": "76f5d6814438bdee76bcef35b921343cfe0f8caf",
+    "en": "Kendaman",
+    "profile": 51
+  },
+  "0x89bae4c": {
+    "length": 15,
+    "sha1": "8c54db50c5c29768e18ab801d4bd40d868d7d941",
+    "en": "Mantaro Kinniku",
+    "profile": 1
+  },
+  "0x89bae5c": {
+    "length": 19,
+    "sha1": "4c994dc5079d277c9dce5728a57ade5aeaccf52d",
+    "en": "Terry the Kid",
+    "profile": 2
+  },
+  "0x89bae70": {
+    "length": 11,
+    "sha1": "013e31f2036c5cf76d95ad52bacf63f3b31ac895",
+    "en": "Seiuchin",
+    "profile": 3
+  },
+  "0x89bae7c": {
+    "length": 11,
+    "sha1": "ff1ee559c0da68f0c176aeebf97c3b0261728b82",
+    "en": "Gazelleman",
+    "profile": 4
+  },
+  "0x89bae88": {
+    "length": 15,
+    "sha1": "b6ab7a09575d8acecfa1beac791b6e8400dab536",
+    "en": "Kevin Mask",
+    "profile": 5
+  },
+  "0x89bae98": {
+    "length": 11,
+    "sha1": "a0cb36a02bf528b3d42a16a141168c0a42400fc0",
+    "en": "Jade",
+    "profile": 6
+  },
+  "0x89baea4": {
+    "length": 19,
+    "sha1": "2175c9bb72063cf02dac46a92ae1abb7c65a7bd0",
+    "en": "Check Mate",
+    "profile": 7
+  },
+  "0x89baeb8": {
+    "length": 15,
+    "sha1": "43025eaf5ceabacf7bbb26ce2e995ecb0cef7afe",
+    "en": "Scarface",
+    "profile": 8
+  },
+  "0x89baec8": {
+    "length": 11,
+    "sha1": "5a81d0584f4d6a1cc3bf0005a3d7fe714ef43daa",
+    "en": "Hanzo",
+    "profile": 9
+  },
+  "0x89baed4": {
+    "length": 19,
+    "sha1": "a9870e105d4c17365cee8e1ecdacade648b070cd",
+    "en": "Bone Cold",
+    "profile": 10
+  },
+  "0x89baee8": {
+    "length": 11,
+    "sha1": "5fbdb091cdeb0a808514f5436771024a723a8bd3",
+    "en": "Kinnikuman",
+    "profile": 11
+  },
+  "0x89baef4": {
+    "length": 11,
+    "sha1": "c8f2918dc48d1e94c0186268031371feaf769a27",
+    "en": "Terryman",
+    "profile": 12
+  },
+  "0x89baf00": {
+    "length": 15,
+    "sha1": "4fce050e5b42a1cb47f807434db7e6004c02e4c6",
+    "en": "Ramenman",
+    "profile": 13
+  },
+  "0x89baf10": {
+    "length": 19,
+    "sha1": "d1c08e5a1aecd621f894e0ca315c6027098e4457",
+    "en": "Buffaloman",
+    "profile": 14
+  },
+  "0x89baf24": {
+    "length": 15,
+    "sha1": "f9256bf872f5a536cdc9b92fe74852ec711874fb",
+    "en": "Robin Mask",
+    "profile": 15
+  },
+  "0x89baf34": {
+    "length": 15,
+    "sha1": "806518c8c07166db43660f31c062a4f574938ff3",
+    "en": "Brocken Jr.",
+    "profile": 16
+  },
+  "0x89baf44": {
+    "length": 15,
+    "sha1": "51992a6f21376fb4ca844a14dff677e92ef60edc",
+    "en": "Sunshine",
+    "profile": 17
+  },
+  "0x89baf54": {
+    "length": 15,
+    "sha1": "d07dce8108f145c38d105d3581a0bb9287b9ead2",
+    "en": "Warsman",
+    "profile": 18
+  },
+  "0x89baf64": {
+    "length": 15,
+    "sha1": "7fd2b471b3dd7b60f0d1a5ad43b6baa94d930a14",
+    "en": "The Ninja",
+    "profile": 19
+  },
+  "0x89baf74": {
+    "length": 11,
+    "sha1": "f58f7afc73f254a4d4063e6fa1f2320e8989f9db",
+    "en": "Kinkotsuman",
+    "profile": 20
+  },
+  "0x89baf80": {
+    "length": 15,
+    "sha1": "337f571ee0a05f816c2b485fc1a5ec5fb8a5cad6",
+    "en": "Ashuraman",
+    "profile": 21
+  },
+  "0x89baf90": {
+    "length": 19,
+    "sha1": "358a2c07f8db8ecbddc0469786dad79cbdb541c1",
+    "en": "Canadianman",
+    "profile": 22
+  },
+  "0x89bafa4": {
+    "length": 15,
+    "sha1": "204f4f72ee556afac241fd95801a4f2f8c814a31",
+    "en": "Specialman",
+    "profile": 23
+  },
+  "0x89bafb4": {
+    "length": 15,
+    "sha1": "da98c84e6756644f2d766520afbf42d6d1fc70fa",
+    "en": "Black Hole",
+    "profile": 24
+  },
+  "0x89bafc4": {
+    "length": 11,
+    "sha1": "951cacefedd66d7552c94cfb5ddad24d9110a306",
+    "en": "Pentagon",
+    "profile": 25
+  },
+  "0x89bafd0": {
+    "length": 11,
+    "sha1": "d5d64e4739dac886e12f56962ad6c204c22dd676",
+    "en": "Wolfman",
+    "profile": 26
+  },
+  "0x89bafdc": {
+    "length": 11,
+    "sha1": "b151ab50f8fdd582d624834b40d6f4b9e5669bb6",
+    "en": "Geronimo",
+    "profile": 27
+  },
+  "0x89bafe8": {
+    "length": 19,
+    "sha1": "04eab945bb534eec685e4c7997885701453e0be8",
+    "en": "Neptuneman",
+    "profile": 28
+  },
+  "0x89baffc": {
+    "length": 19,
+    "sha1": "eec58600ce8e22017fa147cc985bba2fba1faef4",
+    "en": "Big the Budo",
+    "profile": 29
+  },
+  "0x89bb010": {
+    "length": 11,
+    "sha1": "e614ae1006deac69885db8e86d76eae3c1daa426",
+    "en": "Kamehame",
+    "profile": 30
+  },
+  "0x89bb01c": {
+    "length": 11,
+    "sha1": "bfbda3942242d73b7c13d6a0aa989813f52a72b3",
+    "en": "AkumaShogun",
+    "profile": 31
+  },
+  "0x89bb028": {
+    "length": 15,
+    "sha1": "65b4a6e3134aacea5c9c1d570fc5bc6fb60abe19",
+    "en": "Great I",
+    "profile": 32
+  },
+  "0x89bb038": {
+    "length": 15,
+    "sha1": "31f762dee8d1bf2d46b3ecbac0d63d4424eb3335",
+    "en": "Great II",
+    "profile": 33
+  },
+  "0x89bb048": {
+    "length": 15,
+    "sha1": "bb79536688b260e6aef9e65026a303e09c278625",
+    "en": "Mongolman",
+    "profile": 34
+  },
+  "0x89bb058": {
+    "length": 11,
+    "sha1": "6c225e56d21f747de8619bc8c2ed95225ee24aaa",
+    "en": "Barracuda",
+    "profile": 35
+  },
+  "0x89bb064": {
+    "length": 15,
+    "sha1": "6f97950b0f19ec95885d19276bf8a41b149a8b6d",
+    "en": "Neptune King",
+    "profile": 36
+  },
+  "0x89bb074": {
+    "length": 19,
+    "sha1": "a232180266cf509e5444173d2379d1908e4ebd9f",
+    "en": "New Sunshine",
+    "profile": 37
+  },
+  "0x89bb088": {
+    "length": 15,
+    "sha1": "afac9525015dd49c38ac6a068d0942281377d82d",
+    "en": "Battle Suguru",
+    "profile": 38
+  },
+  "0x89bb098": {
+    "length": 7,
+    "sha1": "069480f9e9855525d33f244f26308d89a513d73f",
+    "en": "Quarrel",
+    "profile": 39
+  },
+  "0x89bb0a0": {
+    "length": 19,
+    "sha1": "b5fe119c8120dedcdff04205c9826b3d11717a74",
+    "en": "Possessed Buffalo",
+    "profile": 40
+  },
+  "0x89bb0b4": {
+    "length": 15,
+    "sha1": "86de7182dd94e475b9f857ebce3ac740de636a7d",
+    "en": "Goldman",
+    "profile": 41
+  },
+  "0x89bb0c4": {
+    "length": 11,
+    "sha1": "c64673b2dbaaccc20e48dcdda2001ff75111c64f",
+    "en": "Mayumi",
+    "profile": 42
+  },
+  "0x89bb0d0": {
+    "length": 7,
+    "sha1": "3ba83ac118392af0ac2e829f8fc8665e9e8e5e29",
+    "en": "Chair",
+    "profile": 43
+  },
+  "0x89bb0d8": {
+    "length": 15,
+    "sha1": "c1439931e98e7e315e06520935fdce1e37c3c950",
+    "en": "Ilyukhin",
+    "profile": 44
+  },
+  "0x89bb0e8": {
+    "length": 19,
+    "sha1": "d85f05bc816373a38a6f4a19c2b28eafe2488ffa",
+    "en": "Ricardo (Justice)",
+    "profile": 45
+  },
+  "0x89bb0fc": {
+    "length": 15,
+    "sha1": "e14acba6271aabc2f766aae67e9a0a93abdf2f8b",
+    "en": "New Mantaro",
+    "profile": 46
+  },
+  "0x89bb10c": {
+    "length": 7,
+    "sha1": "a3695ec6b2a9968186e94602a643d9bf86459638",
+    "en": "Chloe",
+    "profile": 47
+  },
+  "0x89bb114": {
+    "length": 19,
+    "sha1": "f1530f680535f81aa300472e09bc1a60c15edc90",
+    "en": "Ricardo (Evil)",
+    "profile": 48
+  },
+  "0x89bb128": {
+    "length": 11,
+    "sha1": "c257024f12cba46f589835102ea081fa917489b6",
+    "en": "Soldier",
+    "profile": 49
+  },
+  "0x89bb134": {
+    "length": 19,
+    "sha1": "4d0019c025524728f45316e47ecceaeaf01d5a0a",
+    "en": "Screw Kid",
+    "profile": 50
+  },
+  "0x89bb148": {
+    "length": 11,
+    "sha1": "76f5d6814438bdee76bcef35b921343cfe0f8caf",
+    "en": "Kendaman",
+    "profile": 51
+  },
+  "0x89bb30c": {
+    "length": 15,
+    "sha1": "8c54db50c5c29768e18ab801d4bd40d868d7d941",
+    "en": "Mantaro Kinniku",
+    "profile": 1
+  },
+  "0x89bb31c": {
+    "length": 19,
+    "sha1": "4c994dc5079d277c9dce5728a57ade5aeaccf52d",
+    "en": "Terry the Kid",
+    "profile": 2
+  },
+  "0x89bb330": {
+    "length": 11,
+    "sha1": "013e31f2036c5cf76d95ad52bacf63f3b31ac895",
+    "en": "Seiuchin",
+    "profile": 3
+  },
+  "0x89bb33c": {
+    "length": 11,
+    "sha1": "ff1ee559c0da68f0c176aeebf97c3b0261728b82",
+    "en": "Gazelleman",
+    "profile": 4
+  },
+  "0x89bb348": {
+    "length": 15,
+    "sha1": "b6ab7a09575d8acecfa1beac791b6e8400dab536",
+    "en": "Kevin Mask",
+    "profile": 5
+  },
+  "0x89bb358": {
+    "length": 11,
+    "sha1": "a0cb36a02bf528b3d42a16a141168c0a42400fc0",
+    "en": "Jade",
+    "profile": 6
+  },
+  "0x89bb364": {
+    "length": 19,
+    "sha1": "2175c9bb72063cf02dac46a92ae1abb7c65a7bd0",
+    "en": "Check Mate",
+    "profile": 7
+  },
+  "0x89bb378": {
+    "length": 15,
+    "sha1": "43025eaf5ceabacf7bbb26ce2e995ecb0cef7afe",
+    "en": "Scarface",
+    "profile": 8
+  },
+  "0x89bb388": {
+    "length": 11,
+    "sha1": "5a81d0584f4d6a1cc3bf0005a3d7fe714ef43daa",
+    "en": "Hanzo",
+    "profile": 9
+  },
+  "0x89bb394": {
+    "length": 19,
+    "sha1": "a9870e105d4c17365cee8e1ecdacade648b070cd",
+    "en": "Bone Cold",
+    "profile": 10
+  },
+  "0x89bb3a8": {
+    "length": 11,
+    "sha1": "5fbdb091cdeb0a808514f5436771024a723a8bd3",
+    "en": "Kinnikuman",
+    "profile": 11
+  },
+  "0x89bb3b4": {
+    "length": 11,
+    "sha1": "c8f2918dc48d1e94c0186268031371feaf769a27",
+    "en": "Terryman",
+    "profile": 12
+  },
+  "0x89bb3c0": {
+    "length": 15,
+    "sha1": "4fce050e5b42a1cb47f807434db7e6004c02e4c6",
+    "en": "Ramenman",
+    "profile": 13
+  },
+  "0x89bb3d0": {
+    "length": 19,
+    "sha1": "d1c08e5a1aecd621f894e0ca315c6027098e4457",
+    "en": "Buffaloman",
+    "profile": 14
+  },
+  "0x89bb3e4": {
+    "length": 15,
+    "sha1": "f9256bf872f5a536cdc9b92fe74852ec711874fb",
+    "en": "Robin Mask",
+    "profile": 15
+  },
+  "0x89bb3f4": {
+    "length": 15,
+    "sha1": "806518c8c07166db43660f31c062a4f574938ff3",
+    "en": "Brocken Jr.",
+    "profile": 16
+  },
+  "0x89bb404": {
+    "length": 15,
+    "sha1": "51992a6f21376fb4ca844a14dff677e92ef60edc",
+    "en": "Sunshine",
+    "profile": 17
+  },
+  "0x89bb414": {
+    "length": 15,
+    "sha1": "d07dce8108f145c38d105d3581a0bb9287b9ead2",
+    "en": "Warsman",
+    "profile": 18
+  },
+  "0x89bb424": {
+    "length": 15,
+    "sha1": "7fd2b471b3dd7b60f0d1a5ad43b6baa94d930a14",
+    "en": "The Ninja",
+    "profile": 19
+  },
+  "0x89bb434": {
+    "length": 11,
+    "sha1": "f58f7afc73f254a4d4063e6fa1f2320e8989f9db",
+    "en": "Kinkotsuman",
+    "profile": 20
+  },
+  "0x89bb440": {
+    "length": 15,
+    "sha1": "337f571ee0a05f816c2b485fc1a5ec5fb8a5cad6",
+    "en": "Ashuraman",
+    "profile": 21
+  },
+  "0x89bb450": {
+    "length": 19,
+    "sha1": "358a2c07f8db8ecbddc0469786dad79cbdb541c1",
+    "en": "Canadianman",
+    "profile": 22
+  },
+  "0x89bb464": {
+    "length": 15,
+    "sha1": "204f4f72ee556afac241fd95801a4f2f8c814a31",
+    "en": "Specialman",
+    "profile": 23
+  },
+  "0x89bb474": {
+    "length": 15,
+    "sha1": "da98c84e6756644f2d766520afbf42d6d1fc70fa",
+    "en": "Black Hole",
+    "profile": 24
+  },
+  "0x89bb484": {
+    "length": 11,
+    "sha1": "951cacefedd66d7552c94cfb5ddad24d9110a306",
+    "en": "Pentagon",
+    "profile": 25
+  },
+  "0x89bb490": {
+    "length": 11,
+    "sha1": "d5d64e4739dac886e12f56962ad6c204c22dd676",
+    "en": "Wolfman",
+    "profile": 26
+  },
+  "0x89bb49c": {
+    "length": 11,
+    "sha1": "b151ab50f8fdd582d624834b40d6f4b9e5669bb6",
+    "en": "Geronimo",
+    "profile": 27
+  },
+  "0x89bb4a8": {
+    "length": 19,
+    "sha1": "04eab945bb534eec685e4c7997885701453e0be8",
+    "en": "Neptuneman",
+    "profile": 28
+  },
+  "0x89bb4bc": {
+    "length": 19,
+    "sha1": "eec58600ce8e22017fa147cc985bba2fba1faef4",
+    "en": "Big the Budo",
+    "profile": 29
+  },
+  "0x89bb4d0": {
+    "length": 11,
+    "sha1": "e614ae1006deac69885db8e86d76eae3c1daa426",
+    "en": "Kamehame",
+    "profile": 30
+  },
+  "0x89bb4dc": {
+    "length": 11,
+    "sha1": "bfbda3942242d73b7c13d6a0aa989813f52a72b3",
+    "en": "AkumaShogun",
+    "profile": 31
+  },
+  "0x89bb4e8": {
+    "length": 15,
+    "sha1": "65b4a6e3134aacea5c9c1d570fc5bc6fb60abe19",
+    "en": "Great I",
+    "profile": 32
+  },
+  "0x89bb4f8": {
+    "length": 15,
+    "sha1": "31f762dee8d1bf2d46b3ecbac0d63d4424eb3335",
+    "en": "Great II",
+    "profile": 33
+  },
+  "0x89bb508": {
+    "length": 15,
+    "sha1": "bb79536688b260e6aef9e65026a303e09c278625",
+    "en": "Mongolman",
+    "profile": 34
+  },
+  "0x89bb518": {
+    "length": 11,
+    "sha1": "6c225e56d21f747de8619bc8c2ed95225ee24aaa",
+    "en": "Barracuda",
+    "profile": 35
+  },
+  "0x89bb524": {
+    "length": 15,
+    "sha1": "6f97950b0f19ec95885d19276bf8a41b149a8b6d",
+    "en": "Neptune King",
+    "profile": 36
+  },
+  "0x89bb534": {
+    "length": 19,
+    "sha1": "a232180266cf509e5444173d2379d1908e4ebd9f",
+    "en": "New Sunshine",
+    "profile": 37
+  },
+  "0x89bb548": {
+    "length": 15,
+    "sha1": "afac9525015dd49c38ac6a068d0942281377d82d",
+    "en": "Battle Suguru",
+    "profile": 38
+  },
+  "0x89bb558": {
+    "length": 7,
+    "sha1": "069480f9e9855525d33f244f26308d89a513d73f",
+    "en": "Quarrel",
+    "profile": 39
+  },
+  "0x89bb560": {
+    "length": 19,
+    "sha1": "b5fe119c8120dedcdff04205c9826b3d11717a74",
+    "en": "Possessed Buffalo",
+    "profile": 40
+  },
+  "0x89bb574": {
+    "length": 15,
+    "sha1": "86de7182dd94e475b9f857ebce3ac740de636a7d",
+    "en": "Goldman",
+    "profile": 41
+  },
+  "0x89bb584": {
+    "length": 11,
+    "sha1": "c64673b2dbaaccc20e48dcdda2001ff75111c64f",
+    "en": "Mayumi",
+    "profile": 42
+  },
+  "0x89bb590": {
+    "length": 7,
+    "sha1": "3ba83ac118392af0ac2e829f8fc8665e9e8e5e29",
+    "en": "Chair",
+    "profile": 43
+  },
+  "0x89bb598": {
+    "length": 15,
+    "sha1": "c1439931e98e7e315e06520935fdce1e37c3c950",
+    "en": "Ilyukhin",
+    "profile": 44
+  },
+  "0x89bb5a8": {
+    "length": 19,
+    "sha1": "d85f05bc816373a38a6f4a19c2b28eafe2488ffa",
+    "en": "Ricardo (Justice)",
+    "profile": 45
+  },
+  "0x89bb5bc": {
+    "length": 15,
+    "sha1": "e14acba6271aabc2f766aae67e9a0a93abdf2f8b",
+    "en": "New Mantaro",
+    "profile": 46
+  },
+  "0x89bb5cc": {
+    "length": 7,
+    "sha1": "a3695ec6b2a9968186e94602a643d9bf86459638",
+    "en": "Chloe",
+    "profile": 47
+  },
+  "0x89bb5d4": {
+    "length": 19,
+    "sha1": "f1530f680535f81aa300472e09bc1a60c15edc90",
+    "en": "Ricardo (Evil)",
+    "profile": 48
+  },
+  "0x89bb5e8": {
+    "length": 11,
+    "sha1": "c257024f12cba46f589835102ea081fa917489b6",
+    "en": "Soldier",
+    "profile": 49
+  },
+  "0x89bb5f4": {
+    "length": 19,
+    "sha1": "4d0019c025524728f45316e47ecceaeaf01d5a0a",
+    "en": "Screw Kid",
+    "profile": 50
+  },
+  "0x89bb608": {
+    "length": 11,
+    "sha1": "76f5d6814438bdee76bcef35b921343cfe0f8caf",
+    "en": "Kendaman",
+    "profile": 51
+  }
+}

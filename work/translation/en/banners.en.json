@@ -1,0 +1,109 @@
+{
+  "labels": [
+    "Wireless Mode|186",
+    "Victory Mode|194",
+    "Battle Mode|148",
+    "Dream Tag Tournament|253",
+    "Kinkeshi Collection|246",
+    "Options|125",
+    "Character Select|246",
+    "Settings|110",
+    "Elimination Battle|253",
+    "Bet Kinkeshi|168",
+    "Kinkeshi Info|157",
+    "Tournament Battle|211",
+    "Kinkeshi Won|168",
+    "Controls|110",
+    "Profiles|110",
+    "Bracket|164",
+    "Tournament Mode|211",
+    "Kinkeshi Card Won|240",
+    "Controller Setup|197"
+  ],
+  "textures": {
+    "/PSP_GAME/USRDIR/all/FEA00.bin": {
+      "member": "cm_101.gim",
+      "offset": 6080,
+      "size": 65880,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "source": "2043fa11345f9d73b657793f2af15c08307b0d75128ab1eebac3a9df3ee6da19",
+      "target": "7e38433bbc048c83e6fbbf27b5e6049f244d664b5c45ec06cefc3732652a880c"
+    },
+    "/PSP_GAME/USRDIR/assets/fe/texture/cm_101.gim": {
+      "member": "cm_101.gim",
+      "offset": 0,
+      "size": 65880,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        18,
+        14,
+        15
+      ],
+      "source": "ffe99f15a327b9bf3e8f25410a178069cce55ea168c834e5585a29e8205bb260",
+      "target": "b9d7e5f1a104befb4cc90ef3c538a19de1d30543d7333b66f300f159a0478d61"
+    },
+    "/PSP_GAME/USRDIR/all/FE300.bin": {
+      "member": "cm_102.gim",
+      "offset": 120512,
+      "size": 33112,
+      "ids": [
+        8,
+        9,
+        10,
+        16,
+        17,
+        18,
+        14,
+        15
+      ],
+      "source": "406b8132d43e4a0bb6a08ca0a7ea0a65571a3c27859595e2d81eb3c250a011f2",
+      "target": "fae6ffc91886165b9cf9d234f8837f59d503f8ea7291bd97ab80866191349eba"
+    },
+    "/PSP_GAME/USRDIR/assets/fe/texture/cm_102.gim": {
+      "member": "cm_102.gim",
+      "offset": 0,
+      "size": 33112,
+      "ids": [
+        8,
+        9,
+        10,
+        16,
+        17,
+        18,
+        14,
+        15
+      ],
+      "source": "406b8132d43e4a0bb6a08ca0a7ea0a65571a3c27859595e2d81eb3c250a011f2",
+      "target": "fae6ffc91886165b9cf9d234f8837f59d503f8ea7291bd97ab80866191349eba"
+    }
+  }
+}

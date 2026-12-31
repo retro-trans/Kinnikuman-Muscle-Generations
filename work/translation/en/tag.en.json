@@ -1,0 +1,7410 @@
+{
+  "0x89a25f8": {
+    "id": "T000",
+    "length": 23,
+    "sha1": "53a84ea1ead9a406c3eb34f9775718c070a62983",
+    "en": "C'mon, tag me in!",
+    "uses": [
+      {
+        "actor": 1,
+        "voice": "Mantaro Kinniku",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc5d0"
+      }
+    ]
+  },
+  "0x89a2610": {
+    "id": "T001",
+    "length": 31,
+    "sha1": "3988da7bca15b11d8d1f74d36ef587cbf99ec67f",
+    "en": "Hey, is it my turn yet?",
+    "uses": [
+      {
+        "actor": 1,
+        "voice": "Mantaro Kinniku",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc5dc"
+      }
+    ]
+  },
+  "0x89a2630": {
+    "id": "T002",
+    "length": 27,
+    "sha1": "c4d75153659164cec710cf5a25d679e1466c99f0",
+    "en": "Don't push it too hard!",
+    "uses": [
+      {
+        "actor": 1,
+        "voice": "Mantaro Kinniku",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc5e8"
+      }
+    ]
+  },
+  "0x89a264c": {
+    "id": "T003",
+    "length": 19,
+    "sha1": "70d08b16b956fc1c36879c11ff04d1febfa78a6d",
+    "en": "Leave it to me!",
+    "uses": [
+      {
+        "actor": 1,
+        "voice": "Mantaro Kinniku",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc5f4"
+      }
+    ]
+  },
+  "0x89a2660": {
+    "id": "T004",
+    "length": 15,
+    "sha1": "d99c1620f995b0447823db9ab64c47114ef7eb74",
+    "en": "Need a rest?",
+    "uses": [
+      {
+        "actor": 1,
+        "voice": "Mantaro Kinniku",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc600"
+      }
+    ]
+  },
+  "0x89a2670": {
+    "id": "T005",
+    "length": 31,
+    "sha1": "8833ca9e846b77c92174ff0155f633ec0f18ab85",
+    "en": "Hey, Kid! Tag me in!",
+    "uses": [
+      {
+        "actor": 1,
+        "voice": "Mantaro Kinniku",
+        "partner": 2,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cc60c"
+      }
+    ]
+  },
+  "0x89a2690": {
+    "id": "T006",
+    "length": 27,
+    "sha1": "04337d552effc200b10f71eb51638cb7b9ed4b48",
+    "en": "Grandpa, I've got this!",
+    "uses": [
+      {
+        "actor": 1,
+        "voice": "Mantaro Kinniku",
+        "partner": 42,
+        "condition": [
+          600,
+          1,
+          8,
+          6
+        ],
+        "entry": "0x89cc618"
+      }
+    ]
+  },
+  "0x89a26ac": {
+    "id": "T007",
+    "length": 31,
+    "sha1": "5cd2ab4e25eb75f6ec1558ab2ea8e636befc4e73",
+    "en": "Tag me in, Master Ramenman!",
+    "uses": [
+      {
+        "actor": 1,
+        "voice": "Mantaro Kinniku",
+        "partner": 13,
+        "condition": [
+          600,
+          4,
+          7,
+          7
+        ],
+        "entry": "0x89cc624"
+      }
+    ]
+  },
+  "0x89a26cc": {
+    "id": "T008",
+    "length": 23,
+    "sha1": "64f51c5eea994b74a59e72e38607478a76785095",
+    "en": "Dad! I'll do it!",
+    "uses": [
+      {
+        "actor": 1,
+        "voice": "Mantaro Kinniku",
+        "partner": 11,
+        "condition": [
+          1800,
+          8,
+          12,
+          15
+        ],
+        "entry": "0x89cc630"
+      }
+    ]
+  },
+  "0x89a26e4": {
+    "id": "T009",
+    "length": 23,
+    "sha1": "34d25cc2fd3dd42ae7eba68bdd92e9888d501292",
+    "en": "Kevin, I've got it!",
+    "uses": [
+      {
+        "actor": 1,
+        "voice": "Mantaro Kinniku",
+        "partner": 5,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cc63c"
+      }
+    ]
+  },
+  "0x89a2700": {
+    "id": "T010",
+    "length": 31,
+    "sha1": "b91c680974808981b42283b2f8196672189e2876",
+    "en": "My turn to take over!",
+    "uses": [
+      {
+        "actor": 2,
+        "voice": "Terry the Kid",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc654"
+      }
+    ]
+  },
+  "0x89a2720": {
+    "id": "T011",
+    "length": 27,
+    "sha1": "09c5a3f5cae8f6a26b74c43824a36196a80bd65a",
+    "en": "Let me show off a little!",
+    "uses": [
+      {
+        "actor": 2,
+        "voice": "Terry the Kid",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc660"
+      }
+    ]
+  },
+  "0x89a273c": {
+    "id": "T012",
+    "length": 31,
+    "sha1": "0ae230e7c6942f1a13ad07ccb1f9b7aa94ab7f81",
+    "en": "I'm gettin' rusty! Tag me!",
+    "uses": [
+      {
+        "actor": 2,
+        "voice": "Terry the Kid",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc66c"
+      }
+    ]
+  },
+  "0x89a275c": {
+    "id": "T013",
+    "length": 23,
+    "sha1": "443ce6104868a4b5b8cec3919671eb3bbb002cf8",
+    "en": "I'll handle this!",
+    "uses": [
+      {
+        "actor": 2,
+        "voice": "Terry the Kid",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc678"
+      }
+    ]
+  },
+  "0x89a2774": {
+    "id": "T014",
+    "length": 27,
+    "sha1": "102f7ca0fb7270e6844747b57488e11db403fd1e",
+    "en": "Get over here and rest!",
+    "uses": [
+      {
+        "actor": 2,
+        "voice": "Terry the Kid",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc684"
+      }
+    ]
+  },
+  "0x89a2790": {
+    "id": "T015",
+    "length": 27,
+    "sha1": "9d0d8187892b93489fc607469219fda3fa5520c4",
+    "en": "Pa! I'll figure it out!",
+    "uses": [
+      {
+        "actor": 2,
+        "voice": "Terry the Kid",
+        "partner": 12,
+        "condition": [
+          1800,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cc690"
+      }
+    ]
+  },
+  "0x89a27ac": {
+    "id": "T016",
+    "length": 23,
+    "sha1": "b07e9ac4d7a5955294a5cd39dc7f4253346063d0",
+    "en": "I'm up, Robin!",
+    "uses": [
+      {
+        "actor": 2,
+        "voice": "Terry the Kid",
+        "partner": 15,
+        "condition": [
+          600,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cc69c"
+      }
+    ]
+  },
+  "0x89a27c4": {
+    "id": "T017",
+    "length": 23,
+    "sha1": "559731e3ffb045a0e9806ca476bdf07920fcbb54",
+    "en": "Leave the rest to me!",
+    "uses": [
+      {
+        "actor": 3,
+        "voice": "Seiuchin",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cc6b4"
+      }
+    ]
+  },
+  "0x89a27dc": {
+    "id": "T018",
+    "length": 31,
+    "sha1": "2ed9731e6741a18af13fe76915670302b3c10f82",
+    "en": "Come on back and rest a spell!",
+    "uses": [
+      {
+        "actor": 3,
+        "voice": "Seiuchin",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cc6c0"
+      }
+    ]
+  },
+  "0x89a27fc": {
+    "id": "T019",
+    "length": 23,
+    "sha1": "34067b5352421553e4da7eadd6145d1cb6713cc9",
+    "en": "I'll show ya my power!",
+    "uses": [
+      {
+        "actor": 3,
+        "voice": "Seiuchin",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cc6cc"
+      }
+    ]
+  },
+  "0x89a2814": {
+    "id": "T020",
+    "length": 27,
+    "sha1": "4d3c13796a4bcff38b14734619eed09c604b048c",
+    "en": "Won't ya let me take over?",
+    "uses": [
+      {
+        "actor": 3,
+        "voice": "Seiuchin",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cc6d8"
+      }
+    ]
+  },
+  "0x89a2830": {
+    "id": "T021",
+    "length": 27,
+    "sha1": "a6860d893c744b1cbd1a50c12afd863f34e0f885",
+    "en": "Watch how I do it!",
+    "uses": [
+      {
+        "actor": 3,
+        "voice": "Seiuchin",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cc6e4"
+      }
+    ]
+  },
+  "0x89a284c": {
+    "id": "T022",
+    "length": 31,
+    "sha1": "ede51c8c664ed9c351b6fb24f9987034d32b2e6c",
+    "en": "Big bro Mantaro, I got this!",
+    "uses": [
+      {
+        "actor": 3,
+        "voice": "Seiuchin",
+        "partner": 1,
+        "condition": [
+          600,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cc6f0"
+      }
+    ]
+  },
+  "0x89a286c": {
+    "id": "T023",
+    "length": 15,
+    "sha1": "315932c2050a1bbc722b0b447d26e0cd0d6d2911",
+    "en": "Groggahhh!",
+    "uses": [
+      {
+        "actor": 3,
+        "voice": "Seiuchin",
+        "partner": 28,
+        "condition": [
+          1200,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cc6fc"
+      }
+    ]
+  },
+  "0x89a287c": {
+    "id": "T024",
+    "length": 27,
+    "sha1": "1dc43272874256a24b5a68a4a26e1c59041858a7",
+    "en": "Those moves won't cut it!",
+    "uses": [
+      {
+        "actor": 4,
+        "voice": "Gazelleman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc714"
+      }
+    ]
+  },
+  "0x89a2898": {
+    "id": "T025",
+    "length": 27,
+    "sha1": "653ee86cd7d7e24c50fa720c55da1bf2f2b1c967",
+    "en": "I'll crush 'em in no time!",
+    "uses": [
+      {
+        "actor": 4,
+        "voice": "Gazelleman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc720"
+      }
+    ]
+  },
+  "0x89a28b4": {
+    "id": "T026",
+    "length": 23,
+    "sha1": "35c3e8027cf930da9cf907f9393cb578e0829f2b",
+    "en": "Going solo? Bad boy!",
+    "uses": [
+      {
+        "actor": 4,
+        "voice": "Gazelleman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc72c"
+      }
+    ]
+  },
+  "0x89a28cc": {
+    "id": "T027",
+    "length": 23,
+    "sha1": "fcbe971f3786df48fb662d8834cf479b28af8dab",
+    "en": "Tired? I'll take over!",
+    "uses": [
+      {
+        "actor": 4,
+        "voice": "Gazelleman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc738"
+      }
+    ]
+  },
+  "0x89a28e4": {
+    "id": "T028",
+    "length": 27,
+    "sha1": "de3a4648bedb6328ad335d4a019398495acfce4d",
+    "en": "Isn't it my turn by now?",
+    "uses": [
+      {
+        "actor": 4,
+        "voice": "Gazelleman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc744"
+      }
+    ]
+  },
+  "0x89a2900": {
+    "id": "T029",
+    "length": 27,
+    "sha1": "3b5471a0278e951e221597d72ee7e2fca7dd356b",
+    "en": "The crowd wants to see me!",
+    "uses": [
+      {
+        "actor": 4,
+        "voice": "Gazelleman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc750"
+      }
+    ]
+  },
+  "0x89a291c": {
+    "id": "T030",
+    "length": 19,
+    "sha1": "24cf73f3ea387927fbfd94e74b448b6a8ed08d90",
+    "en": "My turn!",
+    "uses": [
+      {
+        "actor": 4,
+        "voice": "Gazelleman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc75c"
+      },
+      {
+        "actor": 44,
+        "voice": "Ilyukhin",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd6b0"
+      }
+    ]
+  },
+  "0x89a2930": {
+    "id": "T031",
+    "length": 27,
+    "sha1": "c97db40a78677493680c9aaaff02693785c9812b",
+    "en": "Pathetic! Tag me in!",
+    "uses": [
+      {
+        "actor": 5,
+        "voice": "Kevin Mask",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc774"
+      }
+    ]
+  },
+  "0x89a294c": {
+    "id": "T032",
+    "length": 27,
+    "sha1": "8429b7d345feadddd870cf56798cf78426fab4a8",
+    "en": "They all came to see me!",
+    "uses": [
+      {
+        "actor": 5,
+        "voice": "Kevin Mask",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc780"
+      }
+    ]
+  },
+  "0x89a2968": {
+    "id": "T033",
+    "length": 23,
+    "sha1": "470573ff1f56dae7b2690949339d4f25e6a71081",
+    "en": "Hah! Leave it to me!",
+    "uses": [
+      {
+        "actor": 5,
+        "voice": "Kevin Mask",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc78c"
+      }
+    ]
+  },
+  "0x89a2980": {
+    "id": "T034",
+    "length": 27,
+    "sha1": "b6d9746da4b93561afd8b492d6326cec6e433118",
+    "en": "Quit being stubborn! Tag!",
+    "uses": [
+      {
+        "actor": 5,
+        "voice": "Kevin Mask",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc798"
+      }
+    ]
+  },
+  "0x89a299c": {
+    "id": "T035",
+    "length": 31,
+    "sha1": "4d9dea4e8ceae94b39a6848c896dd954510c7a4f",
+    "en": "My Maelstrom's at full power!",
+    "uses": [
+      {
+        "actor": 5,
+        "voice": "Kevin Mask",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc7a4"
+      }
+    ]
+  },
+  "0x89a29bc": {
+    "id": "T036",
+    "length": 27,
+    "sha1": "3c1444bda43d860d5144947d933d62fc30ba9e9a",
+    "en": "Dad! Let me take over!",
+    "uses": [
+      {
+        "actor": 5,
+        "voice": "Kevin Mask",
+        "partner": 15,
+        "condition": [
+          1800,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cc7b0"
+      }
+    ]
+  },
+  "0x89a29d8": {
+    "id": "T037",
+    "length": 23,
+    "sha1": "b094ae461cda37dba9868768e8bf322802893ddf",
+    "en": "Tag me, Scar!",
+    "uses": [
+      {
+        "actor": 5,
+        "voice": "Kevin Mask",
+        "partner": 8,
+        "condition": [
+          1800,
+          1,
+          4,
+          5
+        ],
+        "entry": "0x89cc7bc"
+      }
+    ]
+  },
+  "0x89a29f0": {
+    "id": "T038",
+    "length": 27,
+    "sha1": "af7c84ee2d5a80a14102bec0e639ffef2d5f2ae5",
+    "en": "Hurry! Tag me, Mantaro!",
+    "uses": [
+      {
+        "actor": 5,
+        "voice": "Kevin Mask",
+        "partner": 1,
+        "condition": [
+          900,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cc7c8"
+      }
+    ]
+  },
+  "0x89a2a0c": {
+    "id": "T039",
+    "length": 27,
+    "sha1": "645136dffcf8c29bda6a77961c68585fdced5240",
+    "en": "Right! I'll take it now!",
+    "uses": [
+      {
+        "actor": 6,
+        "voice": "Jade",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc7e0"
+      }
+    ]
+  },
+  "0x89a2a28": {
+    "id": "T040",
+    "length": 23,
+    "sha1": "52aa0d4c5c1afe554a1d1f2989ae7c8541b7bbc4",
+    "en": "Leave the rest to me!",
+    "uses": [
+      {
+        "actor": 6,
+        "voice": "Jade",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc7ec"
+      }
+    ]
+  },
+  "0x89a2a40": {
+    "id": "T041",
+    "length": 19,
+    "sha1": "02a4bffef125bef5bb247619d87d2eae750255d2",
+    "en": "Right! Tag me!",
+    "uses": [
+      {
+        "actor": 6,
+        "voice": "Jade",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc7f8"
+      }
+    ]
+  },
+  "0x89a2a54": {
+    "id": "T042",
+    "length": 27,
+    "sha1": "25ff1d09f49a55cac60b1ac1d12ec1d6e502329a",
+    "en": "Tag me and take a breather!",
+    "uses": [
+      {
+        "actor": 6,
+        "voice": "Jade",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc804"
+      }
+    ]
+  },
+  "0x89a2a70": {
+    "id": "T043",
+    "length": 27,
+    "sha1": "7c3c9f5b171977bac4846ad76fbe41a230c16c9b",
+    "en": "Too dangerous! Tag out!",
+    "uses": [
+      {
+        "actor": 6,
+        "voice": "Jade",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc810"
+      }
+    ]
+  },
+  "0x89a2a8c": {
+    "id": "T044",
+    "length": 31,
+    "sha1": "488f4d3ac722d23067e34d306d037d3816efdc04",
+    "en": "Quit going solo! Tag me in!",
+    "uses": [
+      {
+        "actor": 6,
+        "voice": "Jade",
+        "partner": 8,
+        "condition": [
+          900,
+          6,
+          5,
+          14
+        ],
+        "entry": "0x89cc81c"
+      }
+    ]
+  },
+  "0x89a2aac": {
+    "id": "T045",
+    "length": 23,
+    "sha1": "1e92fb21fe1da57b7461b2e86f13df66fd10d232",
+    "en": "Lehrer, I'll take it!",
+    "uses": [
+      {
+        "actor": 6,
+        "voice": "Jade",
+        "partner": 16,
+        "condition": [
+          1800,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cc828"
+      }
+    ]
+  },
+  "0x89a2ac4": {
+    "id": "T046",
+    "length": 23,
+    "sha1": "3ed03e6e5de0494ac4ed0d2972c348b7a59f6ef6",
+    "en": "Leave it to me, please!",
+    "uses": [
+      {
+        "actor": 7,
+        "voice": "Check Mate",
+        "partner": 0,
+        "condition": [
+          300,
+          2,
+          8,
+          6
+        ],
+        "entry": "0x89cc840"
+      }
+    ]
+  },
+  "0x89a2adc": {
+    "id": "T047",
+    "length": 15,
+    "sha1": "b06a7362857188886654bf9bc1a7d0470ce8b796",
+    "en": "Take it easy!",
+    "uses": [
+      {
+        "actor": 7,
+        "voice": "Check Mate",
+        "partner": 0,
+        "condition": [
+          300,
+          2,
+          8,
+          6
+        ],
+        "entry": "0x89cc84c"
+      }
+    ]
+  },
+  "0x89a2aec": {
+    "id": "T048",
+    "length": 27,
+    "sha1": "732099f11ee3fb1faf712ecc690cf403462d9acb",
+    "en": "I'll turn this around!",
+    "uses": [
+      {
+        "actor": 7,
+        "voice": "Check Mate",
+        "partner": 0,
+        "condition": [
+          300,
+          2,
+          8,
+          6
+        ],
+        "entry": "0x89cc858"
+      }
+    ]
+  },
+  "0x89a2b08": {
+    "id": "T049",
+    "length": 27,
+    "sha1": "1b9d706ff00362656db74ab59b2b8cbfe22b3911",
+    "en": "Please take a good rest.",
+    "uses": [
+      {
+        "actor": 7,
+        "voice": "Check Mate",
+        "partner": 0,
+        "condition": [
+          300,
+          2,
+          8,
+          6
+        ],
+        "entry": "0x89cc864"
+      }
+    ]
+  },
+  "0x89a2b24": {
+    "id": "T050",
+    "length": 31,
+    "sha1": "75ef4af1505c47286c21f8a791ea28d37d298837",
+    "en": "Well fought! My turn now!",
+    "uses": [
+      {
+        "actor": 7,
+        "voice": "Check Mate",
+        "partner": 0,
+        "condition": [
+          300,
+          2,
+          8,
+          6
+        ],
+        "entry": "0x89cc870"
+      }
+    ]
+  },
+  "0x89a2b44": {
+    "id": "T051",
+    "length": 27,
+    "sha1": "396cd5181514791afd2dd4d2ac299e76650b3300",
+    "en": "Mantaro! Let's switch!",
+    "uses": [
+      {
+        "actor": 7,
+        "voice": "Check Mate",
+        "partner": 1,
+        "condition": [
+          1200,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cc87c"
+      }
+    ]
+  },
+  "0x89a2b60": {
+    "id": "T052",
+    "length": 27,
+    "sha1": "64939dc3aaf6a2cbeaeef3d17968165b57edc055",
+    "en": "Please leave it to me!",
+    "uses": [
+      {
+        "actor": 7,
+        "voice": "Check Mate",
+        "partner": 17,
+        "condition": [
+          1200,
+          5,
+          8,
+          6
+        ],
+        "entry": "0x89cc888"
+      }
+    ]
+  },
+  "0x89a2b7c": {
+    "id": "T053",
+    "length": 31,
+    "sha1": "60523d735c8d8d3b8067f2c414060af83da10886",
+    "en": "Guess I'll have to do it!",
+    "uses": [
+      {
+        "actor": 8,
+        "voice": "Scarface",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc8a0"
+      }
+    ]
+  },
+  "0x89a2b9c": {
+    "id": "T054",
+    "length": 23,
+    "sha1": "d1fdea848e83f4ca550a7bc810c387bcb278c694",
+    "en": "Let me at 'em already!",
+    "uses": [
+      {
+        "actor": 8,
+        "voice": "Scarface",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc8ac"
+      }
+    ]
+  },
+  "0x89a2bb4": {
+    "id": "T055",
+    "length": 31,
+    "sha1": "70f31e8c2466568d441053f9edd2447f79323b4e",
+    "en": "Gettin' tired, are we? Huh?",
+    "uses": [
+      {
+        "actor": 8,
+        "voice": "Scarface",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc8b8"
+      }
+    ]
+  },
+  "0x89a2bd4": {
+    "id": "T056",
+    "length": 23,
+    "sha1": "566bbb5dec78e8e0ac67a1add1a99eef606e310e",
+    "en": "Why not take five, eh?",
+    "uses": [
+      {
+        "actor": 8,
+        "voice": "Scarface",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc8c4"
+      }
+    ]
+  },
+  "0x89a2bec": {
+    "id": "T057",
+    "length": 27,
+    "sha1": "053cd56715cd826a605303ba8b00c5e494a61445",
+    "en": "Lucky you've got me!",
+    "uses": [
+      {
+        "actor": 8,
+        "voice": "Scarface",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc8d0"
+      }
+    ]
+  },
+  "0x89a2c08": {
+    "id": "T058",
+    "length": 27,
+    "sha1": "32109fd4e2e77676f783536631deb242d109f0b6",
+    "en": "Want to stay unbeaten, eh?",
+    "uses": [
+      {
+        "actor": 8,
+        "voice": "Scarface",
+        "partner": 5,
+        "condition": [
+          1800,
+          1,
+          7,
+          7
+        ],
+        "entry": "0x89cc8dc"
+      }
+    ]
+  },
+  "0x89a2c24": {
+    "id": "T059",
+    "length": 31,
+    "sha1": "37f8a27ce418b8e9f6e5e9a9afb907e5f613c975",
+    "en": "Totototo... I'll take over.",
+    "uses": [
+      {
+        "actor": 9,
+        "voice": "Hanzo",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc8f4"
+      }
+    ]
+  },
+  "0x89a2c44": {
+    "id": "T060",
+    "length": 27,
+    "sha1": "bb3d1726d22e4e68866c939a2aad358b346f10a9",
+    "en": "My Demon Blade aches! Tag!",
+    "uses": [
+      {
+        "actor": 9,
+        "voice": "Hanzo",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc900"
+      }
+    ]
+  },
+  "0x89a2c60": {
+    "id": "T061",
+    "length": 27,
+    "sha1": "1ccb29aab7edf738c02f4ae9cee7ab0cb4dc3141",
+    "en": "I'll claim my foe's mask!",
+    "uses": [
+      {
+        "actor": 9,
+        "voice": "Hanzo",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc90c"
+      }
+    ]
+  },
+  "0x89a2c7c": {
+    "id": "T062",
+    "length": 31,
+    "sha1": "9c40005ab12981c01b6dfa121cd610ae8aa01506",
+    "en": "Too soft. Watch and learn!",
+    "uses": [
+      {
+        "actor": 9,
+        "voice": "Hanzo",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc918"
+      }
+    ]
+  },
+  "0x89a2c9c": {
+    "id": "T063",
+    "length": 23,
+    "sha1": "2b8b2390604870b31fe6799424b214aea4f60851",
+    "en": "Fight like a fiend!",
+    "uses": [
+      {
+        "actor": 9,
+        "voice": "Hanzo",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cc924"
+      }
+    ]
+  },
+  "0x89a2cb4": {
+    "id": "T064",
+    "length": 23,
+    "sha1": "cff7205e948ecb8ab6eb09ca79c2726340e05a3a",
+    "en": "I'll bare my heart!",
+    "uses": [
+      {
+        "actor": 9,
+        "voice": "Hanzo",
+        "partner": 19,
+        "condition": [
+          900,
+          4,
+          7,
+          7
+        ],
+        "entry": "0x89cc930"
+      }
+    ]
+  },
+  "0x89a2ccc": {
+    "id": "T065",
+    "length": 19,
+    "sha1": "4340a4e564c262f4bb1453b37026a9e3bcd1a59c",
+    "en": "Time to tag out!",
+    "uses": [
+      {
+        "actor": 10,
+        "voice": "Bone Cold",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc948"
+      }
+    ]
+  },
+  "0x89a2ce0": {
+    "id": "T066",
+    "length": 31,
+    "sha1": "3b190322376ef136b213f6067436696c70a6db63",
+    "en": "Tag me and watch from outside.",
+    "uses": [
+      {
+        "actor": 10,
+        "voice": "Bone Cold",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc954"
+      }
+    ]
+  },
+  "0x89a2d00": {
+    "id": "T067",
+    "length": 27,
+    "sha1": "c4399bbe95a13d026bfb9bad63affddeffaa5f64",
+    "en": "Watch how I fight!",
+    "uses": [
+      {
+        "actor": 10,
+        "voice": "Bone Cold",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc960"
+      }
+    ]
+  },
+  "0x89a2d1c": {
+    "id": "T068",
+    "length": 27,
+    "sha1": "63651d838a31aec500e852d7d739761c3130e82b",
+    "en": "Looks like I'm up!",
+    "uses": [
+      {
+        "actor": 10,
+        "voice": "Bone Cold",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc96c"
+      }
+    ]
+  },
+  "0x89a2d38": {
+    "id": "T069",
+    "length": 31,
+    "sha1": "add7561a1c9fa23598637c6e53f70a66f7438c6f",
+    "en": "Weak offense. Tag me in!",
+    "uses": [
+      {
+        "actor": 10,
+        "voice": "Bone Cold",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cc978"
+      }
+    ]
+  },
+  "0x89a2d58": {
+    "id": "T070",
+    "length": 27,
+    "sha1": "04d915fc6769a1dcd49ed015029f150531ffa527",
+    "en": "Too much for you, Dad. Tag.",
+    "uses": [
+      {
+        "actor": 10,
+        "voice": "Bone Cold",
+        "partner": 20,
+        "condition": [
+          1200,
+          8,
+          12,
+          15
+        ],
+        "entry": "0x89cc984"
+      }
+    ]
+  },
+  "0x89a2d74": {
+    "id": "T071",
+    "length": 27,
+    "sha1": "18a3deb42aba91972c92dbba6d9cb9be73f613ae",
+    "en": "Hey! How about a tag?!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          5,
+          14
+        ],
+        "entry": "0x89cc99c"
+      }
+    ]
+  },
+  "0x89a2d90": {
+    "id": "T072",
+    "length": 31,
+    "sha1": "c0290b92375661c820f4c616d40116a0c72bd219",
+    "en": "Quit hogging the spotlight!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          5,
+          14
+        ],
+        "entry": "0x89cc9a8"
+      }
+    ]
+  },
+  "0x89a2db0": {
+    "id": "T073",
+    "length": 31,
+    "sha1": "3a16bbba2ffc6fb7e42c1d60bcbf2d73e4cb3df5",
+    "en": "Tag me! I'll turn this around!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          5,
+          14
+        ],
+        "entry": "0x89cc9b4"
+      }
+    ]
+  },
+  "0x89a2dd0": {
+    "id": "T074",
+    "length": 31,
+    "sha1": "f1e1e2465a836571264d1df20c31c09224ccdcb2",
+    "en": "Hurry up! Tag out and rest!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          5,
+          14
+        ],
+        "entry": "0x89cc9c0"
+      }
+    ]
+  },
+  "0x89a2df0": {
+    "id": "T075",
+    "length": 23,
+    "sha1": "3fa70af8e4bb4764b91194c0a4182557a6c26252",
+    "en": "It's my turn at last!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          5,
+          14
+        ],
+        "entry": "0x89cc9cc"
+      }
+    ]
+  },
+  "0x89a2e08": {
+    "id": "T076",
+    "length": 27,
+    "sha1": "6b0092251a0ebf6a0c7245613ecb8f4fd2c1a636",
+    "en": "Tag out, Kinkotsuman!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 20,
+        "condition": [
+          900,
+          7,
+          10,
+          14
+        ],
+        "entry": "0x89cc9d8"
+      }
+    ]
+  },
+  "0x89a2e24": {
+    "id": "T077",
+    "length": 27,
+    "sha1": "21108d86aa9aff9ebeb88bd5ee6e735a1364a491",
+    "en": "Go have some tea, Papa!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 42,
+        "condition": [
+          900,
+          5,
+          9,
+          6
+        ],
+        "entry": "0x89cc9e4"
+      }
+    ]
+  },
+  "0x89a2e40": {
+    "id": "T078",
+    "length": 31,
+    "sha1": "933763bbd10c7fccf150dbf6d3365d5a72025f26",
+    "en": "Leave it to me, Neptuneman!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 28,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cc9f0"
+      },
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 28,
+        "condition": [
+          1200,
+          6,
+          5,
+          14
+        ],
+        "entry": "0x89cd464"
+      }
+    ]
+  },
+  "0x89a2e60": {
+    "id": "T079",
+    "length": 27,
+    "sha1": "c23ffbd045c43ad951c87ba4de3b5e6d60a629e0",
+    "en": "Big bro! Tag me in!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 49,
+        "condition": [
+          1200,
+          8,
+          12,
+          15
+        ],
+        "entry": "0x89cc9fc"
+      }
+    ]
+  },
+  "0x89a2e7c": {
+    "id": "T080",
+    "length": 27,
+    "sha1": "179cf6775355cbc6c7ef074572a3e5d17cb83f15",
+    "en": "Master! Leave it to me!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 30,
+        "condition": [
+          900,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cca08"
+      }
+    ]
+  },
+  "0x89a2e98": {
+    "id": "T081",
+    "length": 31,
+    "sha1": "7d5100634234432fa17db7ba31e4c40479a52ce0",
+    "en": "Great! Tag me in!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 33,
+        "condition": [
+          900,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cca14"
+      }
+    ]
+  },
+  "0x89a2eb8": {
+    "id": "T082",
+    "length": 27,
+    "sha1": "d6e52741d8542afd050fa5217970a05a60c9aaea",
+    "en": "Mongol! Switch with me!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 34,
+        "condition": [
+          900,
+          1,
+          7,
+          7
+        ],
+        "entry": "0x89cca20"
+      }
+    ]
+  },
+  "0x89a2ed4": {
+    "id": "T083",
+    "length": 19,
+    "sha1": "eec402e5fdc931010ff0cedf679b4098cee18c79",
+    "en": "Terry! Tag me!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 12,
+        "condition": [
+          900,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cca2c"
+      },
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 12,
+        "condition": [
+          1200,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cd4a0"
+      }
+    ]
+  },
+  "0x89a2ee8": {
+    "id": "T084",
+    "length": 31,
+    "sha1": "48ad93888d92e1bbfd11a89bd564130517bf2290",
+    "en": "Hey, Mantaro! Tag out!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 1,
+        "condition": [
+          1200,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cca38"
+      }
+    ]
+  },
+  "0x89a2f08": {
+    "id": "T085",
+    "length": 31,
+    "sha1": "f1fca3cd6ee31bb8140defe3d8cdbd5089074810",
+    "en": "I'm your partner now, Master!",
+    "uses": [
+      {
+        "actor": 11,
+        "voice": "Kinnikuman",
+        "partner": 32,
+        "condition": [
+          1200,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cca44"
+      },
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 32,
+        "condition": [
+          1800,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cd4ac"
+      }
+    ]
+  },
+  "0x89a2f28": {
+    "id": "T086",
+    "length": 31,
+    "sha1": "26f9661856c40217a196fc2477310f79755145ab",
+    "en": "You're worn out. Tag me!",
+    "uses": [
+      {
+        "actor": 12,
+        "voice": "Terryman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cca5c"
+      }
+    ]
+  },
+  "0x89a2f48": {
+    "id": "T087",
+    "length": 31,
+    "sha1": "692fd1979981feb378a55d9261186dec19c8f6c6",
+    "en": "Best to tag out right now!",
+    "uses": [
+      {
+        "actor": 12,
+        "voice": "Terryman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cca68"
+      },
+      {
+        "actor": 33,
+        "voice": "Kinnikuman Great II",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd284"
+      }
+    ]
+  },
+  "0x89a2f68": {
+    "id": "T088",
+    "length": 31,
+    "sha1": "a1e3dda13ccfe5318f9cb46d85950e91cda32013",
+    "en": "Don't chase too far! Tag out!",
+    "uses": [
+      {
+        "actor": 12,
+        "voice": "Terryman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cca74"
+      },
+      {
+        "actor": 33,
+        "voice": "Kinnikuman Great II",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd290"
+      }
+    ]
+  },
+  "0x89a2f88": {
+    "id": "T089",
+    "length": 31,
+    "sha1": "1726e8f702aaf36e584e3e5c9884fa0dc1a01b84",
+    "en": "Get some rest! I'll take over!",
+    "uses": [
+      {
+        "actor": 12,
+        "voice": "Terryman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cca80"
+      },
+      {
+        "actor": 33,
+        "voice": "Kinnikuman Great II",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd278"
+      }
+    ]
+  },
+  "0x89a2fa8": {
+    "id": "T090",
+    "length": 31,
+    "sha1": "8394a7fb2a89a8f465dce2b91fbf916ae6887989",
+    "en": "Nice fight! Leave it to me!",
+    "uses": [
+      {
+        "actor": 12,
+        "voice": "Terryman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cca8c"
+      }
+    ]
+  },
+  "0x89a2fc8": {
+    "id": "T091",
+    "length": 23,
+    "sha1": "67f58b05048112ad820ba8711f5b0321bc776b67",
+    "en": "Easy, Kinnikuman!",
+    "uses": [
+      {
+        "actor": 12,
+        "voice": "Terryman",
+        "partner": 11,
+        "condition": [
+          900,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cca98"
+      },
+      {
+        "actor": 33,
+        "voice": "Kinnikuman Great II",
+        "partner": 11,
+        "condition": [
+          1800,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cd2a8"
+      }
+    ]
+  },
+  "0x89a2fe0": {
+    "id": "T092",
+    "length": 27,
+    "sha1": "536754551a339e0f45bb9942d7022235fa6bfed7",
+    "en": "Nice one, Kid! I've got it!",
+    "uses": [
+      {
+        "actor": 12,
+        "voice": "Terryman",
+        "partner": 2,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89ccaa4"
+      }
+    ]
+  },
+  "0x89a2ffc": {
+    "id": "T093",
+    "length": 27,
+    "sha1": "20a18d1635d1bdb4d84c6421e1e6c1955ab0c5fe",
+    "en": "Good job! I've got it!",
+    "uses": [
+      {
+        "actor": 12,
+        "voice": "Terryman",
+        "partner": 27,
+        "condition": [
+          1200,
+          4,
+          8,
+          6
+        ],
+        "entry": "0x89ccab0"
+      }
+    ]
+  },
+  "0x89a3018": {
+    "id": "T094",
+    "length": 27,
+    "sha1": "63c2f312e3e9d5f301d2fe802fdfcd2395f92e9f",
+    "en": "I'll take it from here!",
+    "uses": [
+      {
+        "actor": 13,
+        "voice": "Ramenman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccac8"
+      }
+    ]
+  },
+  "0x89a3034": {
+    "id": "T095",
+    "length": 27,
+    "sha1": "edc4836948031b81a2400c6fe8b48c522f8f4b7c",
+    "en": "Rest a while, my friend!",
+    "uses": [
+      {
+        "actor": 13,
+        "voice": "Ramenman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccad4"
+      }
+    ]
+  },
+  "0x89a3050": {
+    "id": "T096",
+    "length": 23,
+    "sha1": "8e55588bb59c36dbd39f42abe3c913093e781d2b",
+    "en": "I'll read their moves!",
+    "uses": [
+      {
+        "actor": 13,
+        "voice": "Ramenman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccae0"
+      }
+    ]
+  },
+  "0x89a3068": {
+    "id": "T097",
+    "length": 31,
+    "sha1": "b26c18efc66a0e9764fc98ec9d93b9452ae7c730",
+    "en": "Well-timed tags are vital!",
+    "uses": [
+      {
+        "actor": 13,
+        "voice": "Ramenman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccaec"
+      }
+    ]
+  },
+  "0x89a3088": {
+    "id": "T098",
+    "length": 31,
+    "sha1": "e057c35710ff4314793b2b1eb76c6f36aa9ab194",
+    "en": "Well done. I'll take over!",
+    "uses": [
+      {
+        "actor": 13,
+        "voice": "Ramenman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccaf8"
+      }
+    ]
+  },
+  "0x89a30a8": {
+    "id": "T099",
+    "length": 23,
+    "sha1": "f20d0f7d4bd466a605ab379cc803736e92d8e22c",
+    "en": "Tag out, Warsman!",
+    "uses": [
+      {
+        "actor": 13,
+        "voice": "Ramenman",
+        "partner": 18,
+        "condition": [
+          900,
+          6,
+          5,
+          14
+        ],
+        "entry": "0x89ccb04"
+      }
+    ]
+  },
+  "0x89a30c0": {
+    "id": "T100",
+    "length": 31,
+    "sha1": "0b360f4ee1fb8540f7d626ce8b053ec111fba738",
+    "en": "Time to use our battle drills!",
+    "uses": [
+      {
+        "actor": 13,
+        "voice": "Ramenman",
+        "partner": 1,
+        "condition": [
+          1200,
+          5,
+          8,
+          6
+        ],
+        "entry": "0x89ccb10"
+      }
+    ]
+  },
+  "0x89a30e0": {
+    "id": "T101",
+    "length": 27,
+    "sha1": "1292fc83330a0b457d4da67754d5588f236ee985",
+    "en": "All right! Leave it to me!",
+    "uses": [
+      {
+        "actor": 14,
+        "voice": "Buffaloman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccb28"
+      }
+    ]
+  },
+  "0x89a30fc": {
+    "id": "T102",
+    "length": 27,
+    "sha1": "381a8b210c91ba80569ffb8bf79c3128b762c105",
+    "en": "My Long Horns are itching!",
+    "uses": [
+      {
+        "actor": 14,
+        "voice": "Buffaloman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccb34"
+      }
+    ]
+  },
+  "0x89a3118": {
+    "id": "T103",
+    "length": 23,
+    "sha1": "4777633c14d8aaa34f40a13f2f1b0c49460e73a2",
+    "en": "Come on! Tag! Tag!",
+    "uses": [
+      {
+        "actor": 14,
+        "voice": "Buffaloman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccb40"
+      }
+    ]
+  },
+  "0x89a3130": {
+    "id": "T104",
+    "length": 27,
+    "sha1": "6115638609751a8568e541ddb82cf031ae3fee20",
+    "en": "My power's roaring!",
+    "uses": [
+      {
+        "actor": 14,
+        "voice": "Buffaloman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccb4c"
+      }
+    ]
+  },
+  "0x89a314c": {
+    "id": "T105",
+    "length": 19,
+    "sha1": "898b662e6a62fe94ccb325d22cc4362d8609ca25",
+    "en": "I'll handle it!",
+    "uses": [
+      {
+        "actor": 14,
+        "voice": "Buffaloman",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccb58"
+      }
+    ]
+  },
+  "0x89a3160": {
+    "id": "T106",
+    "length": 31,
+    "sha1": "ad1bd1d3860ff4cc2dbfda621ace4e4d7a8da121",
+    "en": "See my undying Chojin spirit!",
+    "uses": [
+      {
+        "actor": 14,
+        "voice": "Buffaloman",
+        "partner": 18,
+        "condition": [
+          1200,
+          4,
+          8,
+          6
+        ],
+        "entry": "0x89ccb64"
+      }
+    ]
+  },
+  "0x89a3180": {
+    "id": "T107",
+    "length": 23,
+    "sha1": "cc2e7095122ea5c2da88c16585064d70bdd29f79",
+    "en": "Tag me, Mongol!",
+    "uses": [
+      {
+        "actor": 14,
+        "voice": "Buffaloman",
+        "partner": 34,
+        "condition": [
+          1200,
+          1,
+          7,
+          7
+        ],
+        "entry": "0x89ccb70"
+      }
+    ]
+  },
+  "0x89a3198": {
+    "id": "T108",
+    "length": 27,
+    "sha1": "5fcb142cdf3b7b8ff0384e259420c090a68ca1bf",
+    "en": "Easy now. Tag out!",
+    "uses": [
+      {
+        "actor": 15,
+        "voice": "Robin Mask",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccb88"
+      }
+    ]
+  },
+  "0x89a31b4": {
+    "id": "T109",
+    "length": 27,
+    "sha1": "f60531096994c24e49e70d0d2a9229637685a569",
+    "en": "No grandstanding!",
+    "uses": [
+      {
+        "actor": 15,
+        "voice": "Robin Mask",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccb94"
+      }
+    ]
+  },
+  "0x89a31d0": {
+    "id": "T110",
+    "length": 19,
+    "sha1": "08214b9844593b1a7d30082103151d0e99fe60da",
+    "en": "Come on, tag me!",
+    "uses": [
+      {
+        "actor": 15,
+        "voice": "Robin Mask",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccba0"
+      }
+    ]
+  },
+  "0x89a31e4": {
+    "id": "T111",
+    "length": 27,
+    "sha1": "21495673cc77fa763a58172162c81436e9b8d296",
+    "en": "Study the way I fight!",
+    "uses": [
+      {
+        "actor": 15,
+        "voice": "Robin Mask",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccbac"
+      }
+    ]
+  },
+  "0x89a3200": {
+    "id": "T112",
+    "length": 23,
+    "sha1": "5f0e2b566da3d536f32a6bd87f6a6c1819f9901b",
+    "en": "It seems I'm up!",
+    "uses": [
+      {
+        "actor": 15,
+        "voice": "Robin Mask",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccbb8"
+      }
+    ]
+  },
+  "0x89a3218": {
+    "id": "T113",
+    "length": 31,
+    "sha1": "c5493cad64e156ce188bfbfce93e6596530d9931",
+    "en": "Kevin! You've much to learn!",
+    "uses": [
+      {
+        "actor": 15,
+        "voice": "Robin Mask",
+        "partner": 5,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89ccbc4"
+      }
+    ]
+  },
+  "0x89a3238": {
+    "id": "T114",
+    "length": 19,
+    "sha1": "58017d0229cbd6ac8da612773cc583b65553df03",
+    "en": "Quarrel! Tag me!",
+    "uses": [
+      {
+        "actor": 15,
+        "voice": "Robin Mask",
+        "partner": 39,
+        "condition": [
+          900,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89ccbd0"
+      }
+    ]
+  },
+  "0x89a324c": {
+    "id": "T115",
+    "length": 31,
+    "sha1": "2215fcf5c0a81af2c9ecfba2bcd1e011b3bc1257",
+    "en": "Tag me in, Neptuneman!",
+    "uses": [
+      {
+        "actor": 15,
+        "voice": "Robin Mask",
+        "partner": 28,
+        "condition": [
+          1200,
+          6,
+          5,
+          14
+        ],
+        "entry": "0x89ccbdc"
+      }
+    ]
+  },
+  "0x89a326c": {
+    "id": "T116",
+    "length": 23,
+    "sha1": "4ae765ce6c7fda2b8235e8ef4ff6e4ad52b896b2",
+    "en": "Let me in, Warsman!",
+    "uses": [
+      {
+        "actor": 15,
+        "voice": "Robin Mask",
+        "partner": 18,
+        "condition": [
+          900,
+          4,
+          7,
+          7
+        ],
+        "entry": "0x89ccbe8"
+      }
+    ]
+  },
+  "0x89a3284": {
+    "id": "T117",
+    "length": 27,
+    "sha1": "3d98ba20c9fbb374fb514570e75035e881c6b1c4",
+    "en": "I'll corner 'em!",
+    "uses": [
+      {
+        "actor": 16,
+        "voice": "Brocken Jr.",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccc00"
+      }
+    ]
+  },
+  "0x89a32a0": {
+    "id": "T118",
+    "length": 27,
+    "sha1": "9c7a46a7c6b1f43803f28a77ad1cbb6aca75c3dd",
+    "en": "Don't overdo it! Tag out!",
+    "uses": [
+      {
+        "actor": 16,
+        "voice": "Brocken Jr.",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccc0c"
+      }
+    ]
+  },
+  "0x89a32bc": {
+    "id": "T119",
+    "length": 23,
+    "sha1": "314c4431b313f4843b037facb6055aed0df262fe",
+    "en": "Take a breather!",
+    "uses": [
+      {
+        "actor": 16,
+        "voice": "Brocken Jr.",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccc18"
+      }
+    ]
+  },
+  "0x89a32d4": {
+    "id": "T120",
+    "length": 23,
+    "sha1": "5448f3678f00c989af3b99634ba3d1d63428addf",
+    "en": "Tag out! Take it easy!",
+    "uses": [
+      {
+        "actor": 16,
+        "voice": "Brocken Jr.",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccc24"
+      }
+    ]
+  },
+  "0x89a32ec": {
+    "id": "T121",
+    "length": 27,
+    "sha1": "05d15b6f0a5579d8660c0fc821b272f5c0a6bc83",
+    "en": "My turn from here on!",
+    "uses": [
+      {
+        "actor": 16,
+        "voice": "Brocken Jr.",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccc30"
+      }
+    ]
+  },
+  "0x89a3308": {
+    "id": "T122",
+    "length": 27,
+    "sha1": "32f987394449e6a0a510cbb24e25da92e3ffa3e9",
+    "en": "Jade! Get your wind back!",
+    "uses": [
+      {
+        "actor": 16,
+        "voice": "Brocken Jr.",
+        "partner": 6,
+        "condition": [
+          1200,
+          8,
+          12,
+          15
+        ],
+        "entry": "0x89ccc3c"
+      }
+    ]
+  },
+  "0x89a3324": {
+    "id": "T123",
+    "length": 27,
+    "sha1": "522816d0a765a8152b1c3ed7c69c7bba5c8aa2a6",
+    "en": "Ninja! Tag me in!",
+    "uses": [
+      {
+        "actor": 16,
+        "voice": "Brocken Jr.",
+        "partner": 19,
+        "condition": [
+          900,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89ccc48"
+      }
+    ]
+  },
+  "0x89a3340": {
+    "id": "T124",
+    "length": 27,
+    "sha1": "1dd8716eba5377e9bee9f403fc1a25b9754bd6dd",
+    "en": "Messiah... Trust me!",
+    "uses": [
+      {
+        "actor": 16,
+        "voice": "Brocken Jr.",
+        "partner": 34,
+        "condition": [
+          1200,
+          1,
+          7,
+          7
+        ],
+        "entry": "0x89ccc54"
+      }
+    ]
+  },
+  "0x89a335c": {
+    "id": "T125",
+    "length": 23,
+    "sha1": "a94d29cf845b4b8d60bd704b90f9c70734188ce3",
+    "en": "Tag me, Wolfman!",
+    "uses": [
+      {
+        "actor": 16,
+        "voice": "Brocken Jr.",
+        "partner": 26,
+        "condition": [
+          900,
+          5,
+          9,
+          6
+        ],
+        "entry": "0x89ccc60"
+      }
+    ]
+  },
+  "0x89a3374": {
+    "id": "T126",
+    "length": 31,
+    "sha1": "879793baa479bfa8694296a45a58b0f261769942",
+    "en": "Guohoho... My turn, then.",
+    "uses": [
+      {
+        "actor": 17,
+        "voice": "Sunshine",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccc78"
+      },
+      {
+        "actor": 37,
+        "voice": "New Sunshine",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          1,
+          13
+        ],
+        "entry": "0x89cd3c8"
+      }
+    ]
+  },
+  "0x89a3394": {
+    "id": "T127",
+    "length": 23,
+    "sha1": "18c4816c80332877252e294ab3e4861d3132bc9e",
+    "en": "Why not tag me in?",
+    "uses": [
+      {
+        "actor": 17,
+        "voice": "Sunshine",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccc84"
+      },
+      {
+        "actor": 37,
+        "voice": "New Sunshine",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          1,
+          13
+        ],
+        "entry": "0x89cd3d4"
+      }
+    ]
+  },
+  "0x89a33ac": {
+    "id": "T128",
+    "length": 27,
+    "sha1": "d5ea361f53039ef25177d199d02347bd63944df4",
+    "en": "I'll bury 'em in sand...",
+    "uses": [
+      {
+        "actor": 17,
+        "voice": "Sunshine",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccc90"
+      },
+      {
+        "actor": 37,
+        "voice": "New Sunshine",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          1,
+          13
+        ],
+        "entry": "0x89cd3e0"
+      }
+    ]
+  },
+  "0x89a33c8": {
+    "id": "T129",
+    "length": 27,
+    "sha1": "da825f18e386c9cf982d4eb27f7ddc4762db326a",
+    "en": "Don't strain yourself! Tag!",
+    "uses": [
+      {
+        "actor": 17,
+        "voice": "Sunshine",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccc9c"
+      },
+      {
+        "actor": 37,
+        "voice": "New Sunshine",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          1,
+          13
+        ],
+        "entry": "0x89cd3ec"
+      }
+    ]
+  },
+  "0x89a33e4": {
+    "id": "T130",
+    "length": 23,
+    "sha1": "500a00a81f9df3ac1eec9ee9ce0462ce9af731bd",
+    "en": "Shall I take over?",
+    "uses": [
+      {
+        "actor": 17,
+        "voice": "Sunshine",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccca8"
+      },
+      {
+        "actor": 37,
+        "voice": "New Sunshine",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          1,
+          13
+        ],
+        "entry": "0x89cd3f8"
+      }
+    ]
+  },
+  "0x89a33fc": {
+    "id": "T131",
+    "length": 23,
+    "sha1": "ac901496ee7316054bfa24e2e0f943e9eeeff375",
+    "en": "Ashura! Tag me!",
+    "uses": [
+      {
+        "actor": 17,
+        "voice": "Sunshine",
+        "partner": 21,
+        "condition": [
+          1200,
+          9,
+          1,
+          13
+        ],
+        "entry": "0x89cccb4"
+      },
+      {
+        "actor": 37,
+        "voice": "New Sunshine",
+        "partner": 21,
+        "condition": [
+          1200,
+          9,
+          1,
+          13
+        ],
+        "entry": "0x89cd410"
+      }
+    ]
+  },
+  "0x89a3414": {
+    "id": "T132",
+    "length": 27,
+    "sha1": "78c4e8cceafd95608e64db4ef4845428e1bd275c",
+    "en": "Why push it? Tag me in!",
+    "uses": [
+      {
+        "actor": 17,
+        "voice": "Sunshine",
+        "partner": 27,
+        "condition": [
+          600,
+          9,
+          2,
+          10
+        ],
+        "entry": "0x89cccc0"
+      },
+      {
+        "actor": 37,
+        "voice": "New Sunshine",
+        "partner": 27,
+        "condition": [
+          600,
+          9,
+          2,
+          10
+        ],
+        "entry": "0x89cd404"
+      }
+    ]
+  },
+  "0x89a3430": {
+    "id": "T133",
+    "length": 27,
+    "sha1": "bd5af6a5a9f2b754ada7e0409a281bfcc6d83bcc",
+    "en": "Tag out, Check!",
+    "uses": [
+      {
+        "actor": 17,
+        "voice": "Sunshine",
+        "partner": 7,
+        "condition": [
+          900,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89ccccc"
+      }
+    ]
+  },
+  "0x89a344c": {
+    "id": "T134",
+    "length": 23,
+    "sha1": "7f72b2fa01796abb1fd730d6e81cbd2412987978",
+    "en": "Ko-ho! Tag me!",
+    "uses": [
+      {
+        "actor": 18,
+        "voice": "Warsman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccce4"
+      }
+    ]
+  },
+  "0x89a3464": {
+    "id": "T135",
+    "length": 31,
+    "sha1": "21b4f4062518c8284b9c9417e37265a6f9cc6634",
+    "en": "Factor in our tag timing!",
+    "uses": [
+      {
+        "actor": 18,
+        "voice": "Warsman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cccf0"
+      }
+    ]
+  },
+  "0x89a3484": {
+    "id": "T136",
+    "length": 27,
+    "sha1": "8df5ac3b63bfb4abd87078ae494999351f13644f",
+    "en": "No overexertion! Tag out!",
+    "uses": [
+      {
+        "actor": 18,
+        "voice": "Warsman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cccfc"
+      }
+    ]
+  },
+  "0x89a34a0": {
+    "id": "T137",
+    "length": 27,
+    "sha1": "e8fc99f4ab4286ef21364ef288c1553dc2c15688",
+    "en": "I'll take it from here!",
+    "uses": [
+      {
+        "actor": 18,
+        "voice": "Warsman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccd08"
+      }
+    ]
+  },
+  "0x89a34bc": {
+    "id": "T138",
+    "length": 23,
+    "sha1": "bb23944a430f5d7f614a30dd71de879f6f4dea18",
+    "en": "I'll corner our foe!",
+    "uses": [
+      {
+        "actor": 18,
+        "voice": "Warsman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccd14"
+      }
+    ]
+  },
+  "0x89a34d4": {
+    "id": "T139",
+    "length": 19,
+    "sha1": "431306d280474e0de83bf2d51781d2ee28c2fb23",
+    "en": "Kevin! Tag out!",
+    "uses": [
+      {
+        "actor": 18,
+        "voice": "Warsman",
+        "partner": 5,
+        "condition": [
+          900,
+          7,
+          5,
+          14
+        ],
+        "entry": "0x89ccd20"
+      }
+    ]
+  },
+  "0x89a34e8": {
+    "id": "T140",
+    "length": 27,
+    "sha1": "d95155366077418b4473e6c82e340ec7246bc7cf",
+    "en": "Ramenman! Switch with me!",
+    "uses": [
+      {
+        "actor": 18,
+        "voice": "Warsman",
+        "partner": 13,
+        "condition": [
+          900,
+          6,
+          5,
+          14
+        ],
+        "entry": "0x89ccd2c"
+      }
+    ]
+  },
+  "0x89a3504": {
+    "id": "T141",
+    "length": 31,
+    "sha1": "ba29e765dabef5c62372070c675e042124bfabd9",
+    "en": "I'll follow up with a barrage!",
+    "uses": [
+      {
+        "actor": 18,
+        "voice": "Warsman",
+        "partner": 14,
+        "condition": [
+          1200,
+          5,
+          8,
+          6
+        ],
+        "entry": "0x89ccd38"
+      }
+    ]
+  },
+  "0x89a3524": {
+    "id": "T142",
+    "length": 27,
+    "sha1": "afdb42789442ffbd6fead2ebc8db4e05b8934a87",
+    "en": "Robin! Please, tag me in!",
+    "uses": [
+      {
+        "actor": 18,
+        "voice": "Warsman",
+        "partner": 15,
+        "condition": [
+          1200,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89ccd44"
+      }
+    ]
+  },
+  "0x89a3540": {
+    "id": "T143",
+    "length": 23,
+    "sha1": "011f19e1716ef89ac23827a44787a0695ac0ddce",
+    "en": "Entrust it to me!",
+    "uses": [
+      {
+        "actor": 19,
+        "voice": "The Ninja",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccd5c"
+      }
+    ]
+  },
+  "0x89a3558": {
+    "id": "T144",
+    "length": 19,
+    "sha1": "7d9163932d4616057cce2ec9242361d67b4905e2",
+    "en": "Don't chase them!",
+    "uses": [
+      {
+        "actor": 19,
+        "voice": "The Ninja",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccd68"
+      }
+    ]
+  },
+  "0x89a356c": {
+    "id": "T145",
+    "length": 27,
+    "sha1": "ae5e72d00771219c323391782d697b6a59741b06",
+    "en": "I shall take your place!",
+    "uses": [
+      {
+        "actor": 19,
+        "voice": "The Ninja",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccd74"
+      }
+    ]
+  },
+  "0x89a3588": {
+    "id": "T146",
+    "length": 31,
+    "sha1": "a0861295399954a36671af071021d5676be7eb90",
+    "en": "Watch how I fight.",
+    "uses": [
+      {
+        "actor": 19,
+        "voice": "The Ninja",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccd80"
+      }
+    ]
+  },
+  "0x89a35a8": {
+    "id": "T147",
+    "length": 31,
+    "sha1": "2f511ac455d88ec07f3fa1fd0746a63db01f6f4b",
+    "en": "My ninja arts will foil them!",
+    "uses": [
+      {
+        "actor": 19,
+        "voice": "The Ninja",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89ccd8c"
+      }
+    ]
+  },
+  "0x89a35c8": {
+    "id": "T148",
+    "length": 23,
+    "sha1": "8a1a8250ae31536a74a434e4334ae3baf982e793",
+    "en": "I shall follow you!",
+    "uses": [
+      {
+        "actor": 19,
+        "voice": "The Ninja",
+        "partner": 49,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89ccd98"
+      }
+    ]
+  },
+  "0x89a35e0": {
+    "id": "T149",
+    "length": 23,
+    "sha1": "bd5c8fc023ae6c4240bbc35bd510665ae2891132",
+    "en": "Mantaro! Tag out!",
+    "uses": [
+      {
+        "actor": 19,
+        "voice": "The Ninja",
+        "partner": 1,
+        "condition": [
+          1200,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89ccda4"
+      }
+    ]
+  },
+  "0x89a35f8": {
+    "id": "T150",
+    "length": 31,
+    "sha1": "d30a2d198e77638da0c76868508dd1dcb20fc521",
+    "en": "Teamwork comes first!",
+    "uses": [
+      {
+        "actor": 19,
+        "voice": "The Ninja",
+        "partner": 9,
+        "condition": [
+          1200,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89ccdb0"
+      }
+    ]
+  },
+  "0x89a3618": {
+    "id": "T151",
+    "length": 27,
+    "sha1": "7615579f3efaf96d22b40754a05e8b877ceb797c",
+    "en": "Hee hee! Tag me in!",
+    "uses": [
+      {
+        "actor": 20,
+        "voice": "Kinkotsuman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          10,
+          14
+        ],
+        "entry": "0x89ccdc8"
+      }
+    ]
+  },
+  "0x89a3634": {
+    "id": "T152",
+    "length": 27,
+    "sha1": "0862ad0d0d84a2dd0cfd9e0e9c04dcd63158e56c",
+    "en": "You'll burn out like that!",
+    "uses": [
+      {
+        "actor": 20,
+        "voice": "Kinkotsuman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          10,
+          14
+        ],
+        "entry": "0x89ccdd4"
+      }
+    ]
+  },
+  "0x89a3650": {
+    "id": "T153",
+    "length": 31,
+    "sha1": "d8f0b2dc610cbc07bb2478d8f9263d33ce68c5fd",
+    "en": "Tag out and take it easy!",
+    "uses": [
+      {
+        "actor": 20,
+        "voice": "Kinkotsuman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          10,
+          14
+        ],
+        "entry": "0x89ccde0"
+      }
+    ]
+  },
+  "0x89a3670": {
+    "id": "T154",
+    "length": 27,
+    "sha1": "dcd0732a82633084e35e2768d3ee255d56cb619e",
+    "en": "I'll fight in your place!",
+    "uses": [
+      {
+        "actor": 20,
+        "voice": "Kinkotsuman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          10,
+          14
+        ],
+        "entry": "0x89ccdec"
+      }
+    ]
+  },
+  "0x89a368c": {
+    "id": "T155",
+    "length": 31,
+    "sha1": "55c77e05dfaf49a1d60288b8447b7cfecc1692be",
+    "en": "They all wanna see me!",
+    "uses": [
+      {
+        "actor": 20,
+        "voice": "Kinkotsuman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          10,
+          14
+        ],
+        "entry": "0x89ccdf8"
+      }
+    ]
+  },
+  "0x89a36ac": {
+    "id": "T156",
+    "length": 27,
+    "sha1": "6b8c524d89a8347851129bc8b410c90a018b9f50",
+    "en": "Quit stealing the show!",
+    "uses": [
+      {
+        "actor": 20,
+        "voice": "Kinkotsuman",
+        "partner": 11,
+        "condition": [
+          1200,
+          6,
+          10,
+          14
+        ],
+        "entry": "0x89cce04"
+      }
+    ]
+  },
+  "0x89a36c8": {
+    "id": "T157",
+    "length": 23,
+    "sha1": "613899c59479c043cc8ce6ff12949debf0f19a84",
+    "en": "You can't pull it off!",
+    "uses": [
+      {
+        "actor": 20,
+        "voice": "Kinkotsuman",
+        "partner": 10,
+        "condition": [
+          1800,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cce10"
+      }
+    ]
+  },
+  "0x89a36e0": {
+    "id": "T158",
+    "length": 23,
+    "sha1": "915be82927ffc3f62b983f71f0c18033462a03db",
+    "en": "Time for a change...",
+    "uses": [
+      {
+        "actor": 21,
+        "voice": "Ashuraman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          1,
+          13
+        ],
+        "entry": "0x89cce28"
+      }
+    ]
+  },
+  "0x89a36f8": {
+    "id": "T159",
+    "length": 27,
+    "sha1": "5ab356625d01eef1b8a758c237e69e8e67ad52ee",
+    "en": "That's enough! Tag out!",
+    "uses": [
+      {
+        "actor": 21,
+        "voice": "Ashuraman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          1,
+          13
+        ],
+        "entry": "0x89cce34"
+      }
+    ]
+  },
+  "0x89a3714": {
+    "id": "T160",
+    "length": 27,
+    "sha1": "3488b5e8fb9878308d1b6b837db6eb662fae7869",
+    "en": "Ka ka ka! I can't watch.",
+    "uses": [
+      {
+        "actor": 21,
+        "voice": "Ashuraman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          1,
+          13
+        ],
+        "entry": "0x89cce40"
+      }
+    ]
+  },
+  "0x89a3730": {
+    "id": "T161",
+    "length": 27,
+    "sha1": "eb96196cfe4f29a2959a73b903fc077b9cbaca82",
+    "en": "You'll never win like that!",
+    "uses": [
+      {
+        "actor": 21,
+        "voice": "Ashuraman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          1,
+          13
+        ],
+        "entry": "0x89cce4c"
+      }
+    ]
+  },
+  "0x89a374c": {
+    "id": "T162",
+    "length": 27,
+    "sha1": "e601b1f56450b7eca8ff29ff142b4e4b38ba6bc4",
+    "en": "Watch how a Devil fights!",
+    "uses": [
+      {
+        "actor": 21,
+        "voice": "Ashuraman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          1,
+          13
+        ],
+        "entry": "0x89cce58"
+      }
+    ]
+  },
+  "0x89a3768": {
+    "id": "T163",
+    "length": 27,
+    "sha1": "babc3d4a1b9a50e3d859d39655c868b271b5f347",
+    "en": "Sunshine! Tag me in!",
+    "uses": [
+      {
+        "actor": 21,
+        "voice": "Ashuraman",
+        "partner": 37,
+        "condition": [
+          1800,
+          9,
+          1,
+          13
+        ],
+        "entry": "0x89cce64"
+      }
+    ]
+  },
+  "0x89a3784": {
+    "id": "T164",
+    "length": 15,
+    "sha1": "a51ba508fe329d4a7282a924441e0d43b4e81cce",
+    "en": "I've got it!",
+    "uses": [
+      {
+        "actor": 22,
+        "voice": "Canadianman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cce7c"
+      }
+    ]
+  },
+  "0x89a3794": {
+    "id": "T165",
+    "length": 23,
+    "sha1": "312ff319add32ab316e79bf171fc3b3a04654848",
+    "en": "Let me shine too!",
+    "uses": [
+      {
+        "actor": 22,
+        "voice": "Canadianman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cce88"
+      }
+    ]
+  },
+  "0x89a37ac": {
+    "id": "T166",
+    "length": 19,
+    "sha1": "334a6c1cd5c305b0a6f55ca9455b3e31683fdfc1",
+    "en": "Rest a little!",
+    "uses": [
+      {
+        "actor": 22,
+        "voice": "Canadianman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cce94"
+      }
+    ]
+  },
+  "0x89a37c0": {
+    "id": "T167",
+    "length": 31,
+    "sha1": "65dd7693045e6048ccc5284982cc2222bce62b1b",
+    "en": "I'm brimming with power! Tag!",
+    "uses": [
+      {
+        "actor": 22,
+        "voice": "Canadianman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccea0"
+      }
+    ]
+  },
+  "0x89a37e0": {
+    "id": "T168",
+    "length": 23,
+    "sha1": "ea1126fd3acd080f4901daf81f659a73a5683af8",
+    "en": "All right! Let's go!",
+    "uses": [
+      {
+        "actor": 22,
+        "voice": "Canadianman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cceac"
+      }
+    ]
+  },
+  "0x89a37f8": {
+    "id": "T169",
+    "length": 27,
+    "sha1": "3ea1100ba21f6043f45e70f612be703542ab02a4",
+    "en": "Specialman! Tag me!",
+    "uses": [
+      {
+        "actor": 22,
+        "voice": "Canadianman",
+        "partner": 23,
+        "condition": [
+          900,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cceb8"
+      }
+    ]
+  },
+  "0x89a3814": {
+    "id": "T170",
+    "length": 15,
+    "sha1": "37db2c48a2cd95fe8646c9a03fccf92dd49ade52",
+    "en": "Tag me in!",
+    "uses": [
+      {
+        "actor": 23,
+        "voice": "Specialman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cced0"
+      }
+    ]
+  },
+  "0x89a3824": {
+    "id": "T171",
+    "length": 27,
+    "sha1": "59d5bfe57e472023ea4844f9cbb390d3b61f3987",
+    "en": "Give me a chance to shine!",
+    "uses": [
+      {
+        "actor": 23,
+        "voice": "Specialman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccedc"
+      }
+    ]
+  },
+  "0x89a3840": {
+    "id": "T172",
+    "length": 23,
+    "sha1": "756cac0c74e192524e8993df8d950d4199145684",
+    "en": "Go ahead and rest!",
+    "uses": [
+      {
+        "actor": 23,
+        "voice": "Specialman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccee8"
+      }
+    ]
+  },
+  "0x89a3858": {
+    "id": "T173",
+    "length": 31,
+    "sha1": "77d6229c59908602c1632699d5e10747226eb5c8",
+    "en": "I'm bursting with power! Tag!",
+    "uses": [
+      {
+        "actor": 23,
+        "voice": "Specialman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccef4"
+      }
+    ]
+  },
+  "0x89a3878": {
+    "id": "T174",
+    "length": 23,
+    "sha1": "3e61de5b3f3b7f36cb2fc1497efebaa2bde89a3d",
+    "en": "All right! I'll do it!",
+    "uses": [
+      {
+        "actor": 23,
+        "voice": "Specialman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89ccf00"
+      }
+    ]
+  },
+  "0x89a3890": {
+    "id": "T175",
+    "length": 31,
+    "sha1": "e1b0e60aee260f7f156d8e7140c1255c12d91fcc",
+    "en": "Canadian! Switch with me!",
+    "uses": [
+      {
+        "actor": 23,
+        "voice": "Specialman",
+        "partner": 22,
+        "condition": [
+          900,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89ccf0c"
+      }
+    ]
+  },
+  "0x89a38b0": {
+    "id": "T176",
+    "length": 27,
+    "sha1": "5a900642f7699ab4c1b05c36cd913938c9a4fdcd",
+    "en": "Kara kara... Tired yet?",
+    "uses": [
+      {
+        "actor": 24,
+        "voice": "Black Hole",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          2,
+          10
+        ],
+        "entry": "0x89ccf24"
+      }
+    ]
+  },
+  "0x89a38cc": {
+    "id": "T177",
+    "length": 27,
+    "sha1": "3816295bf9545225336cd466ceb2461d55a57302",
+    "en": "Into the fourth dimension!",
+    "uses": [
+      {
+        "actor": 24,
+        "voice": "Black Hole",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          2,
+          10
+        ],
+        "entry": "0x89ccf30"
+      }
+    ]
+  },
+  "0x89a38e8": {
+    "id": "T178",
+    "length": 23,
+    "sha1": "92021e6a2dea5c63146dd65a3938d28a67edda59",
+    "en": "Better tag out!",
+    "uses": [
+      {
+        "actor": 24,
+        "voice": "Black Hole",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          2,
+          10
+        ],
+        "entry": "0x89ccf3c"
+      }
+    ]
+  },
+  "0x89a3900": {
+    "id": "T179",
+    "length": 31,
+    "sha1": "6765a4c6e382d3f311a1a104f9b238e1a7dfdeee",
+    "en": "Watch my 4-D fighting style!",
+    "uses": [
+      {
+        "actor": 24,
+        "voice": "Black Hole",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          2,
+          10
+        ],
+        "entry": "0x89ccf48"
+      }
+    ]
+  },
+  "0x89a3920": {
+    "id": "T180",
+    "length": 31,
+    "sha1": "b4d120107d475ec7a5916b4e2b42c1f37f62bd7e",
+    "en": "That's enough! It's my turn!",
+    "uses": [
+      {
+        "actor": 24,
+        "voice": "Black Hole",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          2,
+          10
+        ],
+        "entry": "0x89ccf54"
+      }
+    ]
+  },
+  "0x89a3940": {
+    "id": "T181",
+    "length": 31,
+    "sha1": "1709661b78f01ff159475492df933393d7278a2e",
+    "en": "All right! Tag me, Pentagon!",
+    "uses": [
+      {
+        "actor": 24,
+        "voice": "Black Hole",
+        "partner": 25,
+        "condition": [
+          1200,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89ccf60"
+      }
+    ]
+  },
+  "0x89a3960": {
+    "id": "T182",
+    "length": 23,
+    "sha1": "e91928790ca2009206bcbac662d6b44a90f6a696",
+    "en": "Heh heh. My turn?",
+    "uses": [
+      {
+        "actor": 25,
+        "voice": "Pentagon",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          3,
+          11
+        ],
+        "entry": "0x89ccf78"
+      }
+    ]
+  },
+  "0x89a3978": {
+    "id": "T183",
+    "length": 31,
+    "sha1": "ff10d76ca303a26fa582b37dfad0c7a41619d10b",
+    "en": "My aerial arts will dazzle 'em!",
+    "uses": [
+      {
+        "actor": 25,
+        "voice": "Pentagon",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          3,
+          11
+        ],
+        "entry": "0x89ccf84"
+      }
+    ]
+  },
+  "0x89a3998": {
+    "id": "T184",
+    "length": 23,
+    "sha1": "515dd64a7e03403df6ba0a78793b92f7e6cc3d4a",
+    "en": "Time for a tag!",
+    "uses": [
+      {
+        "actor": 25,
+        "voice": "Pentagon",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          3,
+          11
+        ],
+        "entry": "0x89ccf90"
+      }
+    ]
+  },
+  "0x89a39b0": {
+    "id": "T185",
+    "length": 31,
+    "sha1": "78fe5d1c6ae38af83d1b03dc319668861ef7940e",
+    "en": "Shall I take it from here?",
+    "uses": [
+      {
+        "actor": 25,
+        "voice": "Pentagon",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          3,
+          11
+        ],
+        "entry": "0x89ccf9c"
+      }
+    ]
+  },
+  "0x89a39d0": {
+    "id": "T186",
+    "length": 31,
+    "sha1": "03bf3c4287b8248649deac0f59002a2806f7b12c",
+    "en": "You look tired... I'll go!",
+    "uses": [
+      {
+        "actor": 25,
+        "voice": "Pentagon",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          3,
+          11
+        ],
+        "entry": "0x89ccfa8"
+      }
+    ]
+  },
+  "0x89a39f0": {
+    "id": "T187",
+    "length": 31,
+    "sha1": "47834b08f65418af3efaf8bd9be2455a001655c5",
+    "en": "Hey! Black! Tag me in!",
+    "uses": [
+      {
+        "actor": 25,
+        "voice": "Pentagon",
+        "partner": 24,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89ccfb4"
+      }
+    ]
+  },
+  "0x89a3a10": {
+    "id": "T188",
+    "length": 27,
+    "sha1": "4057ccd3ad3f06f1d08005ac786c09e7367e8cb2",
+    "en": "Dosukoi! My turn!",
+    "uses": [
+      {
+        "actor": 26,
+        "voice": "Wolfman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccfcc"
+      }
+    ]
+  },
+  "0x89a3a2c": {
+    "id": "T189",
+    "length": 27,
+    "sha1": "4c1e5a28739534176c0b8863b8188ae804abf3dc",
+    "en": "Behold these muscles!",
+    "uses": [
+      {
+        "actor": 26,
+        "voice": "Wolfman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccfd8"
+      }
+    ]
+  },
+  "0x89a3a48": {
+    "id": "T190",
+    "length": 15,
+    "sha1": "279d56ddc4315a9f50db9f6e31021217f0cf85f0",
+    "en": "Tag me in!",
+    "uses": [
+      {
+        "actor": 26,
+        "voice": "Wolfman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccfe4"
+      }
+    ]
+  },
+  "0x89a3a58": {
+    "id": "T191",
+    "length": 27,
+    "sha1": "77b67549f1274fbe2fd4367916fbbef613ec3a46",
+    "en": "Leave the big bout to me!",
+    "uses": [
+      {
+        "actor": 26,
+        "voice": "Wolfman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccff0"
+      }
+    ]
+  },
+  "0x89a3a74": {
+    "id": "T192",
+    "length": 23,
+    "sha1": "ace38e0234730c75ac979cdcb9698f3c727fe1cf",
+    "en": "I'll take it from here!",
+    "uses": [
+      {
+        "actor": 26,
+        "voice": "Wolfman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89ccffc"
+      }
+    ]
+  },
+  "0x89a3a8c": {
+    "id": "T193",
+    "length": 23,
+    "sha1": "c4f05035976be000c3ed1edcac3dc308d48911dc",
+    "en": "Brocken! Tag me!",
+    "uses": [
+      {
+        "actor": 26,
+        "voice": "Wolfman",
+        "partner": 16,
+        "condition": [
+          1200,
+          4,
+          7,
+          7
+        ],
+        "entry": "0x89cd008"
+      }
+    ]
+  },
+  "0x89a3aa4": {
+    "id": "T194",
+    "length": 27,
+    "sha1": "3a79edf3864ef9807b83d830c291ef571c9a9470",
+    "en": "Urara! It's my turn!",
+    "uses": [
+      {
+        "actor": 27,
+        "voice": "Geronimo",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd020"
+      }
+    ]
+  },
+  "0x89a3ac0": {
+    "id": "T195",
+    "length": 27,
+    "sha1": "6bf1d013fd73de871b788c598363d911acf7956d",
+    "en": "Leave the rest to me!",
+    "uses": [
+      {
+        "actor": 27,
+        "voice": "Geronimo",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd02c"
+      }
+    ]
+  },
+  "0x89a3adc": {
+    "id": "T196",
+    "length": 27,
+    "sha1": "632bbd9b83310265d3f33d9758400b72473f218c",
+    "en": "I'll show ya my new power!",
+    "uses": [
+      {
+        "actor": 27,
+        "voice": "Geronimo",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd038"
+      }
+    ]
+  },
+  "0x89a3af8": {
+    "id": "T197",
+    "length": 27,
+    "sha1": "3ee947313d1d0603932b9ccd856c18c0570791c5",
+    "en": "I'll take it from here!",
+    "uses": [
+      {
+        "actor": 27,
+        "voice": "Geronimo",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd044"
+      }
+    ]
+  },
+  "0x89a3b14": {
+    "id": "T198",
+    "length": 19,
+    "sha1": "231417681d80f8c14a4a5f0f9536e2b7109e79de",
+    "en": "Time to tag out!",
+    "uses": [
+      {
+        "actor": 27,
+        "voice": "Geronimo",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd050"
+      }
+    ]
+  },
+  "0x89a3b28": {
+    "id": "T199",
+    "length": 27,
+    "sha1": "aeba9d040e1be131d5603452a0dfcf423067c0f7",
+    "en": "Terry! Rest a spell!",
+    "uses": [
+      {
+        "actor": 27,
+        "voice": "Geronimo",
+        "partner": 12,
+        "condition": [
+          1800,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cd05c"
+      }
+    ]
+  },
+  "0x89a3b44": {
+    "id": "T200",
+    "length": 27,
+    "sha1": "2173a708ba1959052d950899e1390d171a8fc149",
+    "en": "Witness a perfect fight!",
+    "uses": [
+      {
+        "actor": 28,
+        "voice": "Neptuneman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd074"
+      }
+    ]
+  },
+  "0x89a3b60": {
+    "id": "T201",
+    "length": 27,
+    "sha1": "3c8f42a6b4db27e3c87a62357d3785f586097591",
+    "en": "I'll take it from here!",
+    "uses": [
+      {
+        "actor": 28,
+        "voice": "Neptuneman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd080"
+      },
+      {
+        "actor": 39,
+        "voice": "Quarrelman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd4dc"
+      }
+    ]
+  },
+  "0x89a3b7c": {
+    "id": "T202",
+    "length": 27,
+    "sha1": "e0e01bb349ec518d208ea895d5ca05a6394674df",
+    "en": "I'll show you a real fight!",
+    "uses": [
+      {
+        "actor": 28,
+        "voice": "Neptuneman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd08c"
+      },
+      {
+        "actor": 39,
+        "voice": "Quarrelman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd4e8"
+      }
+    ]
+  },
+  "0x89a3b98": {
+    "id": "T203",
+    "length": 19,
+    "sha1": "6d1a0e3f76dfcaa9be0c33b3c1a8f9d789d360a0",
+    "en": "I can fight alone!",
+    "uses": [
+      {
+        "actor": 28,
+        "voice": "Neptuneman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd098"
+      },
+      {
+        "actor": 36,
+        "voice": "Neptune King",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          3,
+          11
+        ],
+        "entry": "0x89cd3a4"
+      }
+    ]
+  },
+  "0x89a3bac": {
+    "id": "T204",
+    "length": 31,
+    "sha1": "b968498b7580e1e4af66a3f1405354b633ad1e6a",
+    "en": "Why push yourself? Tag out!",
+    "uses": [
+      {
+        "actor": 28,
+        "voice": "Neptuneman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd0a4"
+      },
+      {
+        "actor": 39,
+        "voice": "Quarrelman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd500"
+      }
+    ]
+  },
+  "0x89a3bcc": {
+    "id": "T205",
+    "length": 31,
+    "sha1": "f11556da10d749641c1f594add805687acb5256e",
+    "en": "Show our bond from Ganryu Isle!",
+    "uses": [
+      {
+        "actor": 28,
+        "voice": "Neptuneman",
+        "partner": 11,
+        "condition": [
+          1200,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cd0b0"
+      }
+    ]
+  },
+  "0x89a3bec": {
+    "id": "T206",
+    "length": 31,
+    "sha1": "c3bd624a52b6913cc350ca7e9218e48e20f2c8d6",
+    "en": "King, leave it to me!",
+    "uses": [
+      {
+        "actor": 28,
+        "voice": "Neptuneman",
+        "partner": 36,
+        "condition": [
+          1200,
+          9,
+          3,
+          11
+        ],
+        "entry": "0x89cd0bc"
+      }
+    ]
+  },
+  "0x89a3c0c": {
+    "id": "T207",
+    "length": 31,
+    "sha1": "ef78a270d597e06b311b4014693e951415f0502e",
+    "en": "Sloppy... Let me show you!",
+    "uses": [
+      {
+        "actor": 28,
+        "voice": "Neptuneman",
+        "partner": 50,
+        "condition": [
+          1200,
+          7,
+          5,
+          14
+        ],
+        "entry": "0x89cd0c8"
+      },
+      {
+        "actor": 28,
+        "voice": "Neptuneman",
+        "partner": 51,
+        "condition": [
+          1200,
+          6,
+          5,
+          14
+        ],
+        "entry": "0x89cd0d4"
+      }
+    ]
+  },
+  "0x89a3c2c": {
+    "id": "T208",
+    "length": 19,
+    "sha1": "fb2e222495e42f0148ac545556947798a20542b7",
+    "en": "Switch, Budo!",
+    "uses": [
+      {
+        "actor": 28,
+        "voice": "Neptuneman",
+        "partner": 29,
+        "condition": [
+          1200,
+          9,
+          3,
+          11
+        ],
+        "entry": "0x89cd0e0"
+      }
+    ]
+  },
+  "0x89a3c40": {
+    "id": "T209",
+    "length": 19,
+    "sha1": "c0d302f763ecf0944c04799c42bb65513bb1834a",
+    "en": "A tag, please...",
+    "uses": [
+      {
+        "actor": 29,
+        "voice": "Big the Budo",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd0f8"
+      }
+    ]
+  },
+  "0x89a3c54": {
+    "id": "T210",
+    "length": 27,
+    "sha1": "e4ba559572cc1c9780ae679013168ae343674f3d",
+    "en": "Leave the rest to me.",
+    "uses": [
+      {
+        "actor": 29,
+        "voice": "Big the Budo",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd104"
+      }
+    ]
+  },
+  "0x89a3c70": {
+    "id": "T211",
+    "length": 19,
+    "sha1": "ced94065099f763efb471dce7a7802617fd81413",
+    "en": "I'll handle it.",
+    "uses": [
+      {
+        "actor": 29,
+        "voice": "Big the Budo",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd110"
+      }
+    ]
+  },
+  "0x89a3c84": {
+    "id": "T212",
+    "length": 31,
+    "sha1": "a95353f060d71840e47a7f3bba1cf07d0297e7ca",
+    "en": "Tag out and study the battle.",
+    "uses": [
+      {
+        "actor": 29,
+        "voice": "Big the Budo",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd11c"
+      }
+    ]
+  },
+  "0x89a3ca4": {
+    "id": "T213",
+    "length": 23,
+    "sha1": "c2e73241c6d427f5eee0499bffd377df02ffa89f",
+    "en": "You're slowing down.",
+    "uses": [
+      {
+        "actor": 29,
+        "voice": "Big the Budo",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd128"
+      }
+    ]
+  },
+  "0x89a3cbc": {
+    "id": "T214",
+    "length": 31,
+    "sha1": "abb5d609dad19260a6b75793acae76ff0c8ac97e",
+    "en": "I can't watch... Stand aside!",
+    "uses": [
+      {
+        "actor": 29,
+        "voice": "Big the Budo",
+        "partner": 50,
+        "condition": [
+          1200,
+          7,
+          5,
+          14
+        ],
+        "entry": "0x89cd134"
+      },
+      {
+        "actor": 29,
+        "voice": "Big the Budo",
+        "partner": 51,
+        "condition": [
+          1200,
+          6,
+          5,
+          14
+        ],
+        "entry": "0x89cd140"
+      }
+    ]
+  },
+  "0x89a3cdc": {
+    "id": "T215",
+    "length": 27,
+    "sha1": "303eeebf004eca90b5f84417c35ba63b6cb8ade8",
+    "en": "Allow me to take over!",
+    "uses": [
+      {
+        "actor": 29,
+        "voice": "Big the Budo",
+        "partner": 28,
+        "condition": [
+          1200,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cd14c"
+      }
+    ]
+  },
+  "0x89a3cf8": {
+    "id": "T216",
+    "length": 31,
+    "sha1": "e568bfcbc1c94212abada2aa2b231ba167188fae",
+    "en": "Too much wasted motion! Rest.",
+    "uses": [
+      {
+        "actor": 30,
+        "voice": "Prince Kamehame",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd164"
+      }
+    ]
+  },
+  "0x89a3d18": {
+    "id": "T217",
+    "length": 27,
+    "sha1": "90095f934fefb5828f0eabb503c9bb6547f12703",
+    "en": "Leave it to me now.",
+    "uses": [
+      {
+        "actor": 30,
+        "voice": "Prince Kamehame",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd170"
+      }
+    ]
+  },
+  "0x89a3d34": {
+    "id": "T218",
+    "length": 27,
+    "sha1": "d4816fc7608b4b1e822e68f9e13db1c788c67da1",
+    "en": "I'll turn the tide!",
+    "uses": [
+      {
+        "actor": 30,
+        "voice": "Prince Kamehame",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd17c"
+      }
+    ]
+  },
+  "0x89a3d50": {
+    "id": "T219",
+    "length": 31,
+    "sha1": "f46cf69d7f5c1300b9c05a84b8423e9fef8b18f4",
+    "en": "Why not put your trust in me?",
+    "uses": [
+      {
+        "actor": 30,
+        "voice": "Prince Kamehame",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd188"
+      }
+    ]
+  },
+  "0x89a3d70": {
+    "id": "T220",
+    "length": 27,
+    "sha1": "4146f51da44278dd7a3f129f11c48e0c819c2354",
+    "en": "Youthful haste is risky!",
+    "uses": [
+      {
+        "actor": 30,
+        "voice": "Prince Kamehame",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd194"
+      }
+    ]
+  },
+  "0x89a3d8c": {
+    "id": "T221",
+    "length": 31,
+    "sha1": "3a28e972149c94f2ce79f42df83a2fec55dc94ad",
+    "en": "Don't overdo it, Kinnikuman!",
+    "uses": [
+      {
+        "actor": 30,
+        "voice": "Prince Kamehame",
+        "partner": 11,
+        "condition": [
+          1200,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cd1a0"
+      }
+    ]
+  },
+  "0x89a3dac": {
+    "id": "T222",
+    "length": 31,
+    "sha1": "f0db953ccdc6dd58ace33d679f172bbabbc017c6",
+    "en": "I alone am more than enough!",
+    "uses": [
+      {
+        "actor": 31,
+        "voice": "Akuma Shogun",
+        "partner": 0,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cd1b8"
+      }
+    ]
+  },
+  "0x89a3dcc": {
+    "id": "T223",
+    "length": 23,
+    "sha1": "43bad2260e71ff03f1c750057af0b1b0c6a5eea9",
+    "en": "Leave the rest to me!",
+    "uses": [
+      {
+        "actor": 31,
+        "voice": "Akuma Shogun",
+        "partner": 0,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cd1c4"
+      }
+    ]
+  },
+  "0x89a3de4": {
+    "id": "T224",
+    "length": 31,
+    "sha1": "6e110e2fa20e5f03bde20cc2a4becbaf5dddc895",
+    "en": "Think you can win without me?",
+    "uses": [
+      {
+        "actor": 31,
+        "voice": "Akuma Shogun",
+        "partner": 0,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cd1d0"
+      }
+    ]
+  },
+  "0x89a3e04": {
+    "id": "T225",
+    "length": 31,
+    "sha1": "ef3fdea8e2ad853725088782d62f9001005a25e1",
+    "en": "Watch from the sidelines!",
+    "uses": [
+      {
+        "actor": 31,
+        "voice": "Akuma Shogun",
+        "partner": 0,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cd1dc"
+      }
+    ]
+  },
+  "0x89a3e24": {
+    "id": "T226",
+    "length": 31,
+    "sha1": "f2322f39fbdac229d9ed9e0e917a28fd9101267f",
+    "en": "Learn from the way I fight!",
+    "uses": [
+      {
+        "actor": 31,
+        "voice": "Akuma Shogun",
+        "partner": 0,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cd1e8"
+      }
+    ]
+  },
+  "0x89a3e44": {
+    "id": "T227",
+    "length": 27,
+    "sha1": "9f4c16dbf64ca0265510ef9ea52c0321db13d948",
+    "en": "I'll crush 'em all at once!",
+    "uses": [
+      {
+        "actor": 31,
+        "voice": "Akuma Shogun",
+        "partner": 0,
+        "condition": [
+          1200,
+          10,
+          11,
+          15
+        ],
+        "entry": "0x89cd1f4"
+      }
+    ]
+  },
+  "0x89a3e60": {
+    "id": "T228",
+    "length": 27,
+    "sha1": "4730635d2e749479638909bae6e7dd10b55234a6",
+    "en": "Tag out for relief?",
+    "uses": [
+      {
+        "actor": 31,
+        "voice": "Akuma Shogun",
+        "partner": 0,
+        "condition": [
+          1200,
+          10,
+          11,
+          15
+        ],
+        "entry": "0x89cd200"
+      }
+    ]
+  },
+  "0x89a3e7c": {
+    "id": "T229",
+    "length": 31,
+    "sha1": "c0e757a0d7d137fb6d1a47b05efa022985698118",
+    "en": "Tag out as soon as you tire!",
+    "uses": [
+      {
+        "actor": 32,
+        "voice": "Kinnikuman Great I",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd218"
+      }
+    ]
+  },
+  "0x89a3e9c": {
+    "id": "T230",
+    "length": 27,
+    "sha1": "1fc2022a04951ac4b816018db6a6df280a649bc0",
+    "en": "Tag out and recover!",
+    "uses": [
+      {
+        "actor": 32,
+        "voice": "Kinnikuman Great I",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd224"
+      }
+    ]
+  },
+  "0x89a3eb8": {
+    "id": "T231",
+    "length": 15,
+    "sha1": "10d2cb5341937e9667b9d07ca6719381fc2e4161",
+    "en": "Trust me!",
+    "uses": [
+      {
+        "actor": 32,
+        "voice": "Kinnikuman Great I",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd230"
+      }
+    ]
+  },
+  "0x89a3ec8": {
+    "id": "T232",
+    "length": 31,
+    "sha1": "7935396af7b89d0bdd8100cda91d34442ccb8fea",
+    "en": "Our fate rests on our timing!",
+    "uses": [
+      {
+        "actor": 32,
+        "voice": "Kinnikuman Great I",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd23c"
+      }
+    ]
+  },
+  "0x89a3ee8": {
+    "id": "T233",
+    "length": 31,
+    "sha1": "b07586b6f812b35f3a95cb3833db4c3db3851373",
+    "en": "Good! One smooth tag now!",
+    "uses": [
+      {
+        "actor": 32,
+        "voice": "Kinnikuman Great I",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd248"
+      }
+    ]
+  },
+  "0x89a3f08": {
+    "id": "T234",
+    "length": 31,
+    "sha1": "eb5ae9b0cd0723606a3816c472e5064fd85928d1",
+    "en": "Tag out, Kinnikuman!",
+    "uses": [
+      {
+        "actor": 32,
+        "voice": "Kinnikuman Great I",
+        "partner": 11,
+        "condition": [
+          1800,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cd254"
+      }
+    ]
+  },
+  "0x89a3f28": {
+    "id": "T235",
+    "length": 19,
+    "sha1": "b69e292b62e379b8bf97eea7746eae14b9f20f65",
+    "en": "Hey! Tag me!",
+    "uses": [
+      {
+        "actor": 33,
+        "voice": "Kinnikuman Great II",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd26c"
+      }
+    ]
+  },
+  "0x89a3f3c": {
+    "id": "T236",
+    "length": 31,
+    "sha1": "0b2893262fd3a71f09fa5f2775ef0ebbf21a10a3",
+    "en": "Nice fight! I'll take it now!",
+    "uses": [
+      {
+        "actor": 33,
+        "voice": "Kinnikuman Great II",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd29c"
+      }
+    ]
+  },
+  "0x89a3f5c": {
+    "id": "T237",
+    "length": 27,
+    "sha1": "1bca7aa3dfb7d0dfbea8b479d539fe646f5c3eb9",
+    "en": "Let me have my moment!",
+    "uses": [
+      {
+        "actor": 34,
+        "voice": "Mongolman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd2c0"
+      }
+    ]
+  },
+  "0x89a3f78": {
+    "id": "T238",
+    "length": 27,
+    "sha1": "f7e41102bc78d9f4e76e3daf5b7aff2717650ada",
+    "en": "Enough risks. Tag me in!",
+    "uses": [
+      {
+        "actor": 34,
+        "voice": "Mongolman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd2cc"
+      }
+    ]
+  },
+  "0x89a3f94": {
+    "id": "T239",
+    "length": 23,
+    "sha1": "1b56147f985e8f43309ef102dea35c2061691db9",
+    "en": "I'll take it from here!",
+    "uses": [
+      {
+        "actor": 34,
+        "voice": "Mongolman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd2d8"
+      }
+    ]
+  },
+  "0x89a3fac": {
+    "id": "T240",
+    "length": 27,
+    "sha1": "c6f65977a17a52311404fd34b334db3ffd88aa4e",
+    "en": "Tag now! Throw them off!",
+    "uses": [
+      {
+        "actor": 34,
+        "voice": "Mongolman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd2e4"
+      }
+    ]
+  },
+  "0x89a3fc8": {
+    "id": "T241",
+    "length": 27,
+    "sha1": "eb0cfd3234c8e08a2bedd16e5fe65baeaf843751",
+    "en": "Getting tired? Tag me in!",
+    "uses": [
+      {
+        "actor": 34,
+        "voice": "Mongolman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd2f0"
+      }
+    ]
+  },
+  "0x89a3fe4": {
+    "id": "T242",
+    "length": 31,
+    "sha1": "0170e14c77c4666a9f6a5945e257b4bccd0b73ca",
+    "en": "Kinnikuman, leave it to me!",
+    "uses": [
+      {
+        "actor": 34,
+        "voice": "Mongolman",
+        "partner": 11,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cd2fc"
+      }
+    ]
+  },
+  "0x89a4004": {
+    "id": "T243",
+    "length": 31,
+    "sha1": "dea0a231ff1363f55e874d0f9aa23e67a7e8612b",
+    "en": "Leave the rest to me!",
+    "uses": [
+      {
+        "actor": 34,
+        "voice": "Mongolman",
+        "partner": 14,
+        "condition": [
+          900,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cd308"
+      }
+    ]
+  },
+  "0x89a4024": {
+    "id": "T244",
+    "length": 31,
+    "sha1": "bf3f60abe52048e54f8b6c4b4666f2246e6994a1",
+    "en": "Hmph. Sloppy moves. Tag me in!",
+    "uses": [
+      {
+        "actor": 35,
+        "voice": "Barracuda",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd320"
+      }
+    ]
+  },
+  "0x89a4044": {
+    "id": "T245",
+    "length": 27,
+    "sha1": "300e38994fad6a3b4f6abeb163fab9b3cc162460",
+    "en": "I'll teach you real combat!",
+    "uses": [
+      {
+        "actor": 35,
+        "voice": "Barracuda",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd32c"
+      }
+    ]
+  },
+  "0x89a4060": {
+    "id": "T246",
+    "length": 15,
+    "sha1": "44476c84b0ba4ee060811b7535dbeac8777f144a",
+    "en": "Watch outside!",
+    "uses": [
+      {
+        "actor": 35,
+        "voice": "Barracuda",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd338"
+      }
+    ]
+  },
+  "0x89a4070": {
+    "id": "T247",
+    "length": 31,
+    "sha1": "6ddaf3db85d8b3531c747df16a8a63bcfcc19528",
+    "en": "A tag would be such a relief.",
+    "uses": [
+      {
+        "actor": 35,
+        "voice": "Barracuda",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd344"
+      }
+    ]
+  },
+  "0x89a4090": {
+    "id": "T248",
+    "length": 23,
+    "sha1": "d57fd667600ea50e260a5a19a0d7466bb9c85ea2",
+    "en": "Go on, ask for a tag!",
+    "uses": [
+      {
+        "actor": 35,
+        "voice": "Barracuda",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd350"
+      }
+    ]
+  },
+  "0x89a40a8": {
+    "id": "T249",
+    "length": 31,
+    "sha1": "1add38e2daf584ae2c49c8654c19a5bf22e8a33e",
+    "en": "What are you doing?! Tag out!",
+    "uses": [
+      {
+        "actor": 35,
+        "voice": "Barracuda",
+        "partner": 18,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cd35c"
+      }
+    ]
+  },
+  "0x89a40c8": {
+    "id": "T250",
+    "length": 27,
+    "sha1": "ef9e5f1914745363e04dd5d5a0348d66828cb028",
+    "en": "Grororo... I can't watch!",
+    "uses": [
+      {
+        "actor": 36,
+        "voice": "Neptune King",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          3,
+          11
+        ],
+        "entry": "0x89cd374"
+      }
+    ]
+  },
+  "0x89a40e4": {
+    "id": "T251",
+    "length": 31,
+    "sha1": "74272881042fd22359bc55c70c44f340955c2d98",
+    "en": "No time to waste at ringside!",
+    "uses": [
+      {
+        "actor": 36,
+        "voice": "Neptune King",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          3,
+          11
+        ],
+        "entry": "0x89cd380"
+      }
+    ]
+  },
+  "0x89a4104": {
+    "id": "T252",
+    "length": 27,
+    "sha1": "ff20b2f8207171a7f8f8f4e72d6bad5f42d89b65",
+    "en": "Learn from my perfect form!",
+    "uses": [
+      {
+        "actor": 36,
+        "voice": "Neptune King",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          3,
+          11
+        ],
+        "entry": "0x89cd38c"
+      }
+    ]
+  },
+  "0x89a4120": {
+    "id": "T253",
+    "length": 27,
+    "sha1": "06a2e10c512829e6b5438ef994f9d4f98cd41b45",
+    "en": "Poor form! Tag out at once!",
+    "uses": [
+      {
+        "actor": 36,
+        "voice": "Neptune King",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          3,
+          11
+        ],
+        "entry": "0x89cd398"
+      }
+    ]
+  },
+  "0x89a413c": {
+    "id": "T254",
+    "length": 31,
+    "sha1": "d4763486fefc4a3199bad95fa1b711c745c2c378",
+    "en": "Neptuneman! Switch with me!",
+    "uses": [
+      {
+        "actor": 36,
+        "voice": "Neptune King",
+        "partner": 28,
+        "condition": [
+          1200,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cd3b0"
+      }
+    ]
+  },
+  "0x89a415c": {
+    "id": "T255",
+    "length": 19,
+    "sha1": "09ed786af3c2e554757efb65f0f0e12842bafea0",
+    "en": "Leave it to me!",
+    "uses": [
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          6,
+          12
+        ],
+        "entry": "0x89cd428"
+      }
+    ]
+  },
+  "0x89a4170": {
+    "id": "T256",
+    "length": 23,
+    "sha1": "6c4b21225f55a45b5ae8ceff7c5bdef28eff6df5",
+    "en": "I'll turn the tide!",
+    "uses": [
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          6,
+          12
+        ],
+        "entry": "0x89cd434"
+      }
+    ]
+  },
+  "0x89a4188": {
+    "id": "T257",
+    "length": 27,
+    "sha1": "2181f2ad1ecdf00fbeeb920ab2e07d4dfd9bf091",
+    "en": "Tag! I'll turn this around!",
+    "uses": [
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          6,
+          12
+        ],
+        "entry": "0x89cd440"
+      }
+    ]
+  },
+  "0x89a41a4": {
+    "id": "T258",
+    "length": 15,
+    "sha1": "1d91e0e6c8bb4f3895e45de903df35a9b798416b",
+    "en": "My turn!",
+    "uses": [
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          6,
+          12
+        ],
+        "entry": "0x89cd44c"
+      }
+    ]
+  },
+  "0x89a41b4": {
+    "id": "T259",
+    "length": 23,
+    "sha1": "d53dda8f647f8dab17b5437c18f18b84a9164641",
+    "en": "Come on, tag me!",
+    "uses": [
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          6,
+          12
+        ],
+        "entry": "0x89cd458"
+      }
+    ]
+  },
+  "0x89a41cc": {
+    "id": "T260",
+    "length": 31,
+    "sha1": "f63aa99da08392b2e2a4b020216f75e7ff8c4465",
+    "en": "Big bro! Leave it to me!",
+    "uses": [
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 49,
+        "condition": [
+          1200,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cd470"
+      }
+    ]
+  },
+  "0x89a41ec": {
+    "id": "T261",
+    "length": 27,
+    "sha1": "639aa7e3ced9a2e4467d71c1877e67d35afeef78",
+    "en": "Master! Let me handle it!",
+    "uses": [
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 30,
+        "condition": [
+          1200,
+          8,
+          12,
+          15
+        ],
+        "entry": "0x89cd47c"
+      }
+    ]
+  },
+  "0x89a4208": {
+    "id": "T262",
+    "length": 23,
+    "sha1": "ed66e08cd13fa7552eed898091d96978aa5283e1",
+    "en": "Great! I'll do it!",
+    "uses": [
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 33,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cd488"
+      }
+    ]
+  },
+  "0x89a4220": {
+    "id": "T263",
+    "length": 31,
+    "sha1": "fb9a8ea8db244b170c7fa4be29f2fa9f51639770",
+    "en": "Mongolman! Tag out!",
+    "uses": [
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 34,
+        "condition": [
+          900,
+          5,
+          7,
+          7
+        ],
+        "entry": "0x89cd494"
+      }
+    ]
+  },
+  "0x89a4240": {
+    "id": "T264",
+    "length": 27,
+    "sha1": "67ba4d7f828d2e967f0732f9b3f2d06f3204395a",
+    "en": "Mantaro! Stand back!",
+    "uses": [
+      {
+        "actor": 38,
+        "voice": "Kinnikuman (Battle)",
+        "partner": 46,
+        "condition": [
+          1800,
+          8,
+          12,
+          15
+        ],
+        "entry": "0x89cd4b8"
+      }
+    ]
+  },
+  "0x89a425c": {
+    "id": "T265",
+    "length": 15,
+    "sha1": "4123a1e1f605a48375be13fc3dc670c6bc096cde",
+    "en": "Tag me in!",
+    "uses": [
+      {
+        "actor": 39,
+        "voice": "Quarrelman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd4d0"
+      },
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 0,
+        "condition": [
+          1800,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd8c0"
+      }
+    ]
+  },
+  "0x89a426c": {
+    "id": "T266",
+    "length": 23,
+    "sha1": "e54fd586b89453163d78d9cb068a540af832bf04",
+    "en": "I can do this alone!",
+    "uses": [
+      {
+        "actor": 39,
+        "voice": "Quarrelman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd4f4"
+      }
+    ]
+  },
+  "0x89a4284": {
+    "id": "T267",
+    "length": 27,
+    "sha1": "e50ff38878a993602b9a8bccc18ac4678207b3a6",
+    "en": "Why not owe me one?",
+    "uses": [
+      {
+        "actor": 39,
+        "voice": "Quarrelman",
+        "partner": 15,
+        "condition": [
+          900,
+          9,
+          3,
+          11
+        ],
+        "entry": "0x89cd50c"
+      }
+    ]
+  },
+  "0x89a42a0": {
+    "id": "T268",
+    "length": 31,
+    "sha1": "66d48a5623eb39f83bee1ae1045137d3c3ec0576",
+    "en": "Graaah! Let me at 'em!",
+    "uses": [
+      {
+        "actor": 40,
+        "voice": "Possessed Buffaloman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          2,
+          10
+        ],
+        "entry": "0x89cd524"
+      }
+    ]
+  },
+  "0x89a42c0": {
+    "id": "T269",
+    "length": 31,
+    "sha1": "bd1c73165287a6c0f7d27418cdfcf100a76e435e",
+    "en": "Move! I'll smash you all!",
+    "uses": [
+      {
+        "actor": 40,
+        "voice": "Possessed Buffaloman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          2,
+          10
+        ],
+        "entry": "0x89cd530"
+      }
+    ]
+  },
+  "0x89a42e0": {
+    "id": "T270",
+    "length": 31,
+    "sha1": "12a66e4ce73ef991954c6e36b5d7828580e6e712",
+    "en": "Blood! I'll make 'em bleed!",
+    "uses": [
+      {
+        "actor": 40,
+        "voice": "Possessed Buffaloman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          2,
+          10
+        ],
+        "entry": "0x89cd53c"
+      }
+    ]
+  },
+  "0x89a4300": {
+    "id": "T271",
+    "length": 27,
+    "sha1": "d4eb31a9015182331120d6506e8fe6e50660f9ad",
+    "en": "Graaah... Tag me!",
+    "uses": [
+      {
+        "actor": 40,
+        "voice": "Possessed Buffaloman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          2,
+          10
+        ],
+        "entry": "0x89cd548"
+      }
+    ]
+  },
+  "0x89a431c": {
+    "id": "T272",
+    "length": 19,
+    "sha1": "d334a4f4686246079b83f82eccbe1b508bc55d10",
+    "en": "I alone am enough!",
+    "uses": [
+      {
+        "actor": 40,
+        "voice": "Possessed Buffaloman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          2,
+          10
+        ],
+        "entry": "0x89cd554"
+      }
+    ]
+  },
+  "0x89a4330": {
+    "id": "T273",
+    "length": 27,
+    "sha1": "06113fdcd130c0b7a50dc9e76656c249be083f41",
+    "en": "Lord Shogun! I'll take it!",
+    "uses": [
+      {
+        "actor": 40,
+        "voice": "Possessed Buffaloman",
+        "partner": 31,
+        "condition": [
+          1200,
+          8,
+          12,
+          15
+        ],
+        "entry": "0x89cd560"
+      }
+    ]
+  },
+  "0x89a434c": {
+    "id": "T274",
+    "length": 19,
+    "sha1": "caa982132d4f8f56a90c66337344a6ffb619095b",
+    "en": "Leave it to me.",
+    "uses": [
+      {
+        "actor": 41,
+        "voice": "Goldman",
+        "partner": 0,
+        "condition": [
+          1800,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cd578"
+      }
+    ]
+  },
+  "0x89a4360": {
+    "id": "T275",
+    "length": 31,
+    "sha1": "a1538e1d60c34d4b3d7feb581e34725f198d4f1f",
+    "en": "I'll take them all at once.",
+    "uses": [
+      {
+        "actor": 41,
+        "voice": "Goldman",
+        "partner": 0,
+        "condition": [
+          1800,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cd584"
+      }
+    ]
+  },
+  "0x89a4380": {
+    "id": "T276",
+    "length": 31,
+    "sha1": "79c35fd6a67883776dbda0005827c13c37b26899",
+    "en": "Just watch how I fight.",
+    "uses": [
+      {
+        "actor": 41,
+        "voice": "Goldman",
+        "partner": 0,
+        "condition": [
+          1800,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cd590"
+      }
+    ]
+  },
+  "0x89a43a0": {
+    "id": "T277",
+    "length": 27,
+    "sha1": "affc92d3dad0bc8bc351fefbd264f4f5e9e4a793",
+    "en": "Tag out for some relief.",
+    "uses": [
+      {
+        "actor": 41,
+        "voice": "Goldman",
+        "partner": 0,
+        "condition": [
+          1800,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cd59c"
+      }
+    ]
+  },
+  "0x89a43bc": {
+    "id": "T278",
+    "length": 23,
+    "sha1": "ae307f0cbc0fb5ccb73c7fb905f73b74c3066228",
+    "en": "Give me your hand!",
+    "uses": [
+      {
+        "actor": 41,
+        "voice": "Goldman",
+        "partner": 0,
+        "condition": [
+          1800,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cd5a8"
+      }
+    ]
+  },
+  "0x89a43d4": {
+    "id": "T279",
+    "length": 27,
+    "sha1": "22e4487a69776bb35eb6d42d9d7ac37d5b8179d9",
+    "en": "Hey there! Tag me in!",
+    "uses": [
+      {
+        "actor": 42,
+        "voice": "Mayumi Kinniku",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd5c0"
+      }
+    ]
+  },
+  "0x89a43f0": {
+    "id": "T280",
+    "length": 23,
+    "sha1": "694467095ba37b11faeef7bbc1571a754519352c",
+    "en": "Work with me, will you?",
+    "uses": [
+      {
+        "actor": 42,
+        "voice": "Mayumi Kinniku",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd5cc"
+      }
+    ]
+  },
+  "0x89a4408": {
+    "id": "T281",
+    "length": 27,
+    "sha1": "8c230fe20876259b5f4a95a781a8652ced70668a",
+    "en": "Tired? I'll lend a hand!",
+    "uses": [
+      {
+        "actor": 42,
+        "voice": "Mayumi Kinniku",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd5d8"
+      }
+    ]
+  },
+  "0x89a4424": {
+    "id": "T282",
+    "length": 27,
+    "sha1": "41ead4708fa1d61045274c1e8505577fb0b5f88e",
+    "en": "Give me a turn too!",
+    "uses": [
+      {
+        "actor": 42,
+        "voice": "Mayumi Kinniku",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd5e4"
+      }
+    ]
+  },
+  "0x89a4440": {
+    "id": "T283",
+    "length": 19,
+    "sha1": "b684f14208b7696a19e7424e210fb42b2c408a8d",
+    "en": "I've still got it!",
+    "uses": [
+      {
+        "actor": 42,
+        "voice": "Mayumi Kinniku",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd5f0"
+      }
+    ]
+  },
+  "0x89a4454": {
+    "id": "T284",
+    "length": 31,
+    "sha1": "babd5646c06fdf1fb91a296c88ce948c70962d46",
+    "en": "Chairman! Stop showing off!",
+    "uses": [
+      {
+        "actor": 42,
+        "voice": "Mayumi Kinniku",
+        "partner": 43,
+        "condition": [
+          1200,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cd5fc"
+      }
+    ]
+  },
+  "0x89a4474": {
+    "id": "T285",
+    "length": 23,
+    "sha1": "35a44b7b06d152fc0bd5957959fc1b9ca169f0f2",
+    "en": "Tag! Tag, I say!",
+    "uses": [
+      {
+        "actor": 43,
+        "voice": "Chairman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd614"
+      }
+    ]
+  },
+  "0x89a448c": {
+    "id": "T286",
+    "length": 23,
+    "sha1": "1e8886e2697495ea53ca0e189ed1762807084df9",
+    "en": "I'm the chairman!",
+    "uses": [
+      {
+        "actor": 43,
+        "voice": "Chairman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd620"
+      }
+    ]
+  },
+  "0x89a44a4": {
+    "id": "T287",
+    "length": 31,
+    "sha1": "67c8049a03f416f10d6209a8c586c50c98afc4a2",
+    "en": "Hey! Tag out once in a while!",
+    "uses": [
+      {
+        "actor": 43,
+        "voice": "Chairman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd62c"
+      }
+    ]
+  },
+  "0x89a44c4": {
+    "id": "T288",
+    "length": 23,
+    "sha1": "6a552c6cfe206ac6cf1d3bc22155a2d328ab06ca",
+    "en": "Getting tired, are we?",
+    "uses": [
+      {
+        "actor": 43,
+        "voice": "Chairman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd638"
+      }
+    ]
+  },
+  "0x89a44dc": {
+    "id": "T289",
+    "length": 27,
+    "sha1": "3b6590eea4139edb81b78a2d75eca18b510124ea",
+    "en": "I'll fight like I used to!",
+    "uses": [
+      {
+        "actor": 43,
+        "voice": "Chairman",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd644"
+      }
+    ]
+  },
+  "0x89a44f8": {
+    "id": "T290",
+    "length": 27,
+    "sha1": "45bf307320ffa13cb7f0ab14cb140a30ffc2ebb5",
+    "en": "Don't butt in!",
+    "uses": [
+      {
+        "actor": 43,
+        "voice": "Chairman",
+        "partner": 1,
+        "condition": [
+          900,
+          7,
+          10,
+          14
+        ],
+        "entry": "0x89cd650"
+      }
+    ]
+  },
+  "0x89a4514": {
+    "id": "T291",
+    "length": 27,
+    "sha1": "a5e124dae1dca0bacee81e83f22e1063138a8534",
+    "en": "Hmph! Fighting all alone...",
+    "uses": [
+      {
+        "actor": 43,
+        "voice": "Chairman",
+        "partner": 11,
+        "condition": [
+          900,
+          1,
+          9,
+          6
+        ],
+        "entry": "0x89cd65c"
+      }
+    ]
+  },
+  "0x89a4530": {
+    "id": "T292",
+    "length": 27,
+    "sha1": "66d6f1a15554d1938bd02d19c4b609585449c760",
+    "en": "Outshine your kid brother!",
+    "uses": [
+      {
+        "actor": 43,
+        "voice": "Chairman",
+        "partner": 49,
+        "condition": [
+          900,
+          5,
+          9,
+          6
+        ],
+        "entry": "0x89cd668"
+      }
+    ]
+  },
+  "0x89a454c": {
+    "id": "T293",
+    "length": 31,
+    "sha1": "12b9b13ce4d688b901fc5f812dc27dc826599be2",
+    "en": "No fair! Mayumi gets it all!",
+    "uses": [
+      {
+        "actor": 43,
+        "voice": "Chairman",
+        "partner": 42,
+        "condition": [
+          1200,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cd674"
+      }
+    ]
+  },
+  "0x89a456c": {
+    "id": "T294",
+    "length": 31,
+    "sha1": "fdfd0062b582d3b864403ee74d74995c42ae1bd2",
+    "en": "My moves will baffle them!",
+    "uses": [
+      {
+        "actor": 44,
+        "voice": "Ilyukhin",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd68c"
+      }
+    ]
+  },
+  "0x89a458c": {
+    "id": "T295",
+    "length": 15,
+    "sha1": "03bffe7026ccb7bf9f114e341437f7f1a7a3a5af",
+    "en": "Leave it to me!",
+    "uses": [
+      {
+        "actor": 44,
+        "voice": "Ilyukhin",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd698"
+      },
+      {
+        "actor": 50,
+        "voice": "Screw Kid",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd95c"
+      }
+    ]
+  },
+  "0x89a459c": {
+    "id": "T296",
+    "length": 27,
+    "sha1": "2489181554b60f5975b7ed3748eb40e4cef0b9e8",
+    "en": "Tag out and watch me!",
+    "uses": [
+      {
+        "actor": 44,
+        "voice": "Ilyukhin",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd6a4"
+      }
+    ]
+  },
+  "0x89a45b8": {
+    "id": "T297",
+    "length": 31,
+    "sha1": "312cbe29c3ee61ab4745d1153b2e3b8ea28687b4",
+    "en": "Behold the power of Mamalot!",
+    "uses": [
+      {
+        "actor": 44,
+        "voice": "Ilyukhin",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd6bc"
+      }
+    ]
+  },
+  "0x89a45d8": {
+    "id": "T298",
+    "length": 27,
+    "sha1": "74d30423e104e37971c211523913a029db584821",
+    "en": "Tag! I'll turn the tide!",
+    "uses": [
+      {
+        "actor": 44,
+        "voice": "Ilyukhin",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd6c8"
+      }
+    ]
+  },
+  "0x89a45f4": {
+    "id": "T299",
+    "length": 19,
+    "sha1": "b6fe3843fe079128ac867f8a9895a5d2871d1903",
+    "en": "Please, tag me in!",
+    "uses": [
+      {
+        "actor": 44,
+        "voice": "Ilyukhin",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd6d4"
+      }
+    ]
+  },
+  "0x89a4608": {
+    "id": "T300",
+    "length": 27,
+    "sha1": "50f952a8d0089499014d54814f0159cb0f9ac11d",
+    "en": "Tag out! I'll corner them!",
+    "uses": [
+      {
+        "actor": 45,
+        "voice": "Ricardo (Submission Artist)",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd6ec"
+      }
+    ]
+  },
+  "0x89a4624": {
+    "id": "T301",
+    "length": 27,
+    "sha1": "344fdf374a5c022d656199a1aea2dde2caa419ac",
+    "en": "You can't win like that!",
+    "uses": [
+      {
+        "actor": 45,
+        "voice": "Ricardo (Submission Artist)",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd6f8"
+      }
+    ]
+  },
+  "0x89a4640": {
+    "id": "T302",
+    "length": 31,
+    "sha1": "095d062e0c6aa003a15dae0f0bdc7aa16b1ae20a",
+    "en": "They all came to see me!",
+    "uses": [
+      {
+        "actor": 45,
+        "voice": "Ricardo (Submission Artist)",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd704"
+      }
+    ]
+  },
+  "0x89a4660": {
+    "id": "T303",
+    "length": 31,
+    "sha1": "f42f6b62401b6103622e9bce192d8da4db5e1296",
+    "en": "Tired? Want me to take over?",
+    "uses": [
+      {
+        "actor": 45,
+        "voice": "Ricardo (Submission Artist)",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd710"
+      }
+    ]
+  },
+  "0x89a4680": {
+    "id": "T304",
+    "length": 31,
+    "sha1": "48391ed5fe796266126499e2f49098c2a4ba672d",
+    "en": "Time for yours truly to shine!",
+    "uses": [
+      {
+        "actor": 45,
+        "voice": "Ricardo (Submission Artist)",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd71c"
+      }
+    ]
+  },
+  "0x89a46a0": {
+    "id": "T305",
+    "length": 23,
+    "sha1": "c93d0e81cf50067d483a2e836bc12ec08493a54c",
+    "en": "Go on! Ask for a tag!",
+    "uses": [
+      {
+        "actor": 45,
+        "voice": "Ricardo (Submission Artist)",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd728"
+      }
+    ]
+  },
+  "0x89a46b8": {
+    "id": "T306",
+    "length": 31,
+    "sha1": "a791e3cebd065256bd373705dae9ff269924457a",
+    "en": "See the Justice Chojin's power!",
+    "uses": [
+      {
+        "actor": 45,
+        "voice": "Ricardo (Submission Artist)",
+        "partner": 0,
+        "condition": [
+          900,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd734"
+      }
+    ]
+  },
+  "0x89a46d8": {
+    "id": "T307",
+    "length": 15,
+    "sha1": "3b1c2c59aa1a9cd05dd08b0ddaafc9cfe2343d04",
+    "en": "Tag me in!",
+    "uses": [
+      {
+        "actor": 46,
+        "voice": "Mantaro (New Outfit)",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          6,
+          12
+        ],
+        "entry": "0x89cd74c"
+      }
+    ]
+  },
+  "0x89a46e8": {
+    "id": "T308",
+    "length": 23,
+    "sha1": "fbffc527cc56fd52043d139b796e5bbcb55c55c1",
+    "en": "I'll take it from here!",
+    "uses": [
+      {
+        "actor": 46,
+        "voice": "Mantaro (New Outfit)",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          6,
+          12
+        ],
+        "entry": "0x89cd758"
+      }
+    ]
+  },
+  "0x89a4700": {
+    "id": "T309",
+    "length": 27,
+    "sha1": "0516a0da9cb4909f7fe693648e0d7df84fefcaee",
+    "en": "Don't push it! Tag me in!",
+    "uses": [
+      {
+        "actor": 46,
+        "voice": "Mantaro (New Outfit)",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          6,
+          12
+        ],
+        "entry": "0x89cd764"
+      }
+    ]
+  },
+  "0x89a471c": {
+    "id": "T310",
+    "length": 27,
+    "sha1": "ac626f43ace58759cb8428888957abf82399daa2",
+    "en": "Leave it to me and rest!",
+    "uses": [
+      {
+        "actor": 46,
+        "voice": "Mantaro (New Outfit)",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          6,
+          12
+        ],
+        "entry": "0x89cd770"
+      }
+    ]
+  },
+  "0x89a4738": {
+    "id": "T311",
+    "length": 27,
+    "sha1": "ed80fb7363c3d2cdcb8c90dbb237a796eb671d64",
+    "en": "I'll turn this around!",
+    "uses": [
+      {
+        "actor": 46,
+        "voice": "Mantaro (New Outfit)",
+        "partner": 0,
+        "condition": [
+          600,
+          2,
+          6,
+          12
+        ],
+        "entry": "0x89cd77c"
+      }
+    ]
+  },
+  "0x89a4754": {
+    "id": "T312",
+    "length": 31,
+    "sha1": "d29c0cec71fc6279142bdbc174b86b4f876131ce",
+    "en": "Dad! I've got your back!",
+    "uses": [
+      {
+        "actor": 46,
+        "voice": "Mantaro (New Outfit)",
+        "partner": 11,
+        "condition": [
+          1800,
+          8,
+          12,
+          15
+        ],
+        "entry": "0x89cd788"
+      }
+    ]
+  },
+  "0x89a4774": {
+    "id": "T313",
+    "length": 27,
+    "sha1": "dec6c2401e8f903b0d2447210423e686795f3070",
+    "en": "Grandpa Mayumi! I got it!",
+    "uses": [
+      {
+        "actor": 46,
+        "voice": "Mantaro (New Outfit)",
+        "partner": 42,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cd794"
+      }
+    ]
+  },
+  "0x89a4790": {
+    "id": "T314",
+    "length": 27,
+    "sha1": "39d9dd051aa6091a58c62c139b192e8b2e50b83e",
+    "en": "Please let me do it!",
+    "uses": [
+      {
+        "actor": 46,
+        "voice": "Mantaro (New Outfit)",
+        "partner": 13,
+        "condition": [
+          1200,
+          4,
+          7,
+          7
+        ],
+        "entry": "0x89cd7a0"
+      }
+    ]
+  },
+  "0x89a47ac": {
+    "id": "T315",
+    "length": 23,
+    "sha1": "c55f27b8b7f0033428f14b48ea2ab6a60af60a71",
+    "en": "Kevin! Leave it to me!",
+    "uses": [
+      {
+        "actor": 46,
+        "voice": "Mantaro (New Outfit)",
+        "partner": 5,
+        "condition": [
+          1200,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cd7ac"
+      }
+    ]
+  },
+  "0x89a47c4": {
+    "id": "T316",
+    "length": 19,
+    "sha1": "7456b5d2a0d9ac2f354b2101dbab6b5c5f4d2761",
+    "en": "Kid! Tag out!",
+    "uses": [
+      {
+        "actor": 46,
+        "voice": "Mantaro (New Outfit)",
+        "partner": 2,
+        "condition": [
+          1200,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cd7b8"
+      }
+    ]
+  },
+  "0x89a47d8": {
+    "id": "T317",
+    "length": 23,
+    "sha1": "91aae9a2768698a9630d20d97b6dd4833850a109",
+    "en": "Dad! Leave it to me!",
+    "uses": [
+      {
+        "actor": 46,
+        "voice": "Mantaro (New Outfit)",
+        "partner": 38,
+        "condition": [
+          1800,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cd7c4"
+      }
+    ]
+  },
+  "0x89a47f0": {
+    "id": "T318",
+    "length": 31,
+    "sha1": "57ae96b76f4ea90a7e2e004288f0379475fdb15f",
+    "en": "Don't mistime the tag!",
+    "uses": [
+      {
+        "actor": 47,
+        "voice": "Chloe",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd7dc"
+      }
+    ]
+  },
+  "0x89a4810": {
+    "id": "T319",
+    "length": 31,
+    "sha1": "e35fcea1bb10aab1736ca1b0d9b98c9320cc7f59",
+    "en": "Tag! Don't rush in alone!",
+    "uses": [
+      {
+        "actor": 47,
+        "voice": "Chloe",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd7e8"
+      }
+    ]
+  },
+  "0x89a4830": {
+    "id": "T320",
+    "length": 31,
+    "sha1": "092a7e0c295e8064bbebf1404aab7957866ed8e4",
+    "en": "You're slowing down... Tag out!",
+    "uses": [
+      {
+        "actor": 47,
+        "voice": "Chloe",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd7f4"
+      }
+    ]
+  },
+  "0x89a4850": {
+    "id": "T321",
+    "length": 31,
+    "sha1": "12a4bc49b1af6f16f04d6775032fb865a2523cda",
+    "en": "Watch me turn the tide!",
+    "uses": [
+      {
+        "actor": 47,
+        "voice": "Chloe",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd800"
+      }
+    ]
+  },
+  "0x89a4870": {
+    "id": "T322",
+    "length": 27,
+    "sha1": "27da6d578cb2764adafefc6e40115f2b73a42016",
+    "en": "Calculate your tag timing!",
+    "uses": [
+      {
+        "actor": 47,
+        "voice": "Chloe",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          7,
+          7
+        ],
+        "entry": "0x89cd80c"
+      }
+    ]
+  },
+  "0x89a488c": {
+    "id": "T323",
+    "length": 31,
+    "sha1": "48afc2492e0baaee3874302d273cdc875d938779",
+    "en": "Now's the time to tag out!",
+    "uses": [
+      {
+        "actor": 47,
+        "voice": "Chloe",
+        "partner": 5,
+        "condition": [
+          1200,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cd818"
+      }
+    ]
+  },
+  "0x89a48ac": {
+    "id": "T324",
+    "length": 31,
+    "sha1": "2b6e08199544f6aa3e154e1dcc3a81490e1d33f3",
+    "en": "Keh heh heh... Why not tag?",
+    "uses": [
+      {
+        "actor": 48,
+        "voice": "Ricardo (Lord of Darkness)",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd830"
+      }
+    ]
+  },
+  "0x89a48cc": {
+    "id": "T325",
+    "length": 27,
+    "sha1": "de2de5dc60fae9a63edc11c7b36a28fe8a5e2a01",
+    "en": "I'll show you a real fight!",
+    "uses": [
+      {
+        "actor": 48,
+        "voice": "Ricardo (Lord of Darkness)",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd83c"
+      }
+    ]
+  },
+  "0x89a48e8": {
+    "id": "T326",
+    "length": 23,
+    "sha1": "bc9b8ee0232ea461b5fb02e5db9037c8cbbdc3b8",
+    "en": "I'm getting rusty here!",
+    "uses": [
+      {
+        "actor": 48,
+        "voice": "Ricardo (Lord of Darkness)",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd848"
+      }
+    ]
+  },
+  "0x89a4900": {
+    "id": "T327",
+    "length": 23,
+    "sha1": "579bb87a8a4e7990ac89c64b9dfbc946c40490d9",
+    "en": "Figyura! Tag out!",
+    "uses": [
+      {
+        "actor": 48,
+        "voice": "Ricardo (Lord of Darkness)",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd854"
+      }
+    ]
+  },
+  "0x89a4918": {
+    "id": "T328",
+    "length": 27,
+    "sha1": "b4b4a48baf20b80d4e3af0cccc1ea069e4de5527",
+    "en": "That offense is too soft!",
+    "uses": [
+      {
+        "actor": 48,
+        "voice": "Ricardo (Lord of Darkness)",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd860"
+      }
+    ]
+  },
+  "0x89a4934": {
+    "id": "T329",
+    "length": 31,
+    "sha1": "94c4a471fb7144b1150b41ae4e188da4df920c80",
+    "en": "They won't cheer till I'm in!",
+    "uses": [
+      {
+        "actor": 48,
+        "voice": "Ricardo (Lord of Darkness)",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd86c"
+      }
+    ]
+  },
+  "0x89a4954": {
+    "id": "T330",
+    "length": 31,
+    "sha1": "8c0fbbff9c1952d7ae21ac1321915ed6a137f41c",
+    "en": "I'll do it myself!",
+    "uses": [
+      {
+        "actor": 48,
+        "voice": "Ricardo (Lord of Darkness)",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd878"
+      }
+    ]
+  },
+  "0x89a4974": {
+    "id": "T331",
+    "length": 15,
+    "sha1": "01f8bec593ff48bffd87b92cdad0c5e4aea7d8c8",
+    "en": "Tag me in!",
+    "uses": [
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 0,
+        "condition": [
+          1800,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd890"
+      }
+    ]
+  },
+  "0x89a4984": {
+    "id": "T332",
+    "length": 19,
+    "sha1": "1f2b9c5fdda7a082bd238894b9da0b55c1f3b1e9",
+    "en": "Leave it to me!",
+    "uses": [
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 0,
+        "condition": [
+          1800,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd89c"
+      }
+    ]
+  },
+  "0x89a4998": {
+    "id": "T333",
+    "length": 31,
+    "sha1": "c5dd58de66dbd6e0045a591493cdd2de985c8ecf",
+    "en": "Our tags decide the match!",
+    "uses": [
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 0,
+        "condition": [
+          1800,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd8a8"
+      }
+    ]
+  },
+  "0x89a49b8": {
+    "id": "T334",
+    "length": 31,
+    "sha1": "420a16a940c2f345c72aa295660f5ed938e577c4",
+    "en": "You're slowing down. Rest up!",
+    "uses": [
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 0,
+        "condition": [
+          1800,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd8b4"
+      }
+    ]
+  },
+  "0x89a49d8": {
+    "id": "T335",
+    "length": 27,
+    "sha1": "fad8a090547ff3c329fface5761f926f80333e93",
+    "en": "Tag me in, Suguru!",
+    "uses": [
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 11,
+        "condition": [
+          1200,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cd8cc"
+      }
+    ]
+  },
+  "0x89a49f4": {
+    "id": "T336",
+    "length": 31,
+    "sha1": "efb000e868a4089930df022660eea720d344c5f4",
+    "en": "Mantaro! Watch how I fight!",
+    "uses": [
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 1,
+        "condition": [
+          1200,
+          3,
+          12,
+          15
+        ],
+        "entry": "0x89cd8d8"
+      }
+    ]
+  },
+  "0x89a4a14": {
+    "id": "T337",
+    "length": 31,
+    "sha1": "7b4439d9518bb535aee41cf8254785182974d139",
+    "en": "Father! Don't strain yourself!",
+    "uses": [
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 42,
+        "condition": [
+          1200,
+          5,
+          8,
+          6
+        ],
+        "entry": "0x89cd8e4"
+      }
+    ]
+  },
+  "0x89a4a34": {
+    "id": "T338",
+    "length": 27,
+    "sha1": "b924fd788f8c445a61589efe58d936c4b4124939",
+    "en": "Tag out, Brocken!",
+    "uses": [
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 16,
+        "condition": [
+          1200,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cd8f0"
+      }
+    ]
+  },
+  "0x89a4a50": {
+    "id": "T339",
+    "length": 31,
+    "sha1": "ec273e94f5b55b845d7e65300dbff83e7401152c",
+    "en": "Buffaloman! Rest a little!",
+    "uses": [
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 14,
+        "condition": [
+          1200,
+          3,
+          11,
+          15
+        ],
+        "entry": "0x89cd8fc"
+      }
+    ]
+  },
+  "0x89a4a70": {
+    "id": "T340",
+    "length": 27,
+    "sha1": "ad652cb45b686d764b64cefe179ba8056f352df0",
+    "en": "Ninja! Tag me in!",
+    "uses": [
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 19,
+        "condition": [
+          1200,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cd908"
+      }
+    ]
+  },
+  "0x89a4a8c": {
+    "id": "T341",
+    "length": 31,
+    "sha1": "c7e5bf79d1520f7d910628fc58da939e0676a719",
+    "en": "Only I can keep you in check.",
+    "uses": [
+      {
+        "actor": 49,
+        "voice": "Kinnikuman Soldier",
+        "partner": 40,
+        "condition": [
+          1200,
+          8,
+          11,
+          15
+        ],
+        "entry": "0x89cd914"
+      }
+    ]
+  },
+  "0x89a4aac": {
+    "id": "T342",
+    "length": 31,
+    "sha1": "79dd437075cdd2d8614b861cf45ab031f197833a",
+    "en": "Watch a Perfect Chojin fight!",
+    "uses": [
+      {
+        "actor": 50,
+        "voice": "Screw Kid",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd92c"
+      }
+    ]
+  },
+  "0x89a4acc": {
+    "id": "T343",
+    "length": 23,
+    "sha1": "9e6032bd3c9a2f3261d5c0a8519a2cf8d5860c68",
+    "en": "Tag out! I'll do it!",
+    "uses": [
+      {
+        "actor": 50,
+        "voice": "Screw Kid",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd938"
+      }
+    ]
+  },
+  "0x89a4ae4": {
+    "id": "T344",
+    "length": 23,
+    "sha1": "33c207ab5fe4d9c84e15b3adf97517375b96274d",
+    "en": "I'll throw 'em off!",
+    "uses": [
+      {
+        "actor": 50,
+        "voice": "Screw Kid",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd944"
+      }
+    ]
+  },
+  "0x89a4afc": {
+    "id": "T345",
+    "length": 23,
+    "sha1": "ad30db69c5ae2a41db6ad404fddf1e5240921a32",
+    "en": "Good! Switch now!",
+    "uses": [
+      {
+        "actor": 50,
+        "voice": "Screw Kid",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          9,
+          6
+        ],
+        "entry": "0x89cd950"
+      }
+    ]
+  },
+  "0x89a4b14": {
+    "id": "T346",
+    "length": 23,
+    "sha1": "f7a34ccae41f69f2f6c6fc22ecbe6eec8ff74f6c",
+    "en": "Leave it to me, sir!",
+    "uses": [
+      {
+        "actor": 50,
+        "voice": "Screw Kid",
+        "partner": 29,
+        "condition": [
+          1200,
+          5,
+          8,
+          6
+        ],
+        "entry": "0x89cd968"
+      }
+    ]
+  },
+  "0x89a4b2c": {
+    "id": "T347",
+    "length": 31,
+    "sha1": "d1733c7f19d8b156fcbf9857ab10e70b55b21486",
+    "en": "Boss, leave this to me!",
+    "uses": [
+      {
+        "actor": 50,
+        "voice": "Screw Kid",
+        "partner": 28,
+        "condition": [
+          1200,
+          6,
+          5,
+          14
+        ],
+        "entry": "0x89cd974"
+      },
+      {
+        "actor": 51,
+        "voice": "Kendaman",
+        "partner": 28,
+        "condition": [
+          1200,
+          7,
+          5,
+          14
+        ],
+        "entry": "0x89cd9e0"
+      }
+    ]
+  },
+  "0x89a4b4c": {
+    "id": "T348",
+    "length": 27,
+    "sha1": "4617cb2d6871ceb1874a743ee3473d1f3bc3d6e1",
+    "en": "About time I got a turn!",
+    "uses": [
+      {
+        "actor": 50,
+        "voice": "Screw Kid",
+        "partner": 51,
+        "condition": [
+          1200,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cd980"
+      }
+    ]
+  },
+  "0x89a4b68": {
+    "id": "T349",
+    "length": 31,
+    "sha1": "b8fba320c5b8fc7b8cb322710e62513db85a817d",
+    "en": "Even our tags are perfect!",
+    "uses": [
+      {
+        "actor": 51,
+        "voice": "Kendaman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd998"
+      }
+    ]
+  },
+  "0x89a4b88": {
+    "id": "T350",
+    "length": 19,
+    "sha1": "90d270658daef4f682a9c19b50f3d7ff04906490",
+    "en": "Tag me now!",
+    "uses": [
+      {
+        "actor": 51,
+        "voice": "Kendaman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd9a4"
+      }
+    ]
+  },
+  "0x89a4b9c": {
+    "id": "T351",
+    "length": 31,
+    "sha1": "3a1ae1be5bd8b346a38c20d91899cd062aecd333",
+    "en": "Tag me in, then sit and watch!",
+    "uses": [
+      {
+        "actor": 51,
+        "voice": "Kendaman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd9b0"
+      }
+    ]
+  },
+  "0x89a4bbc": {
+    "id": "T352",
+    "length": 19,
+    "sha1": "5f402de19f4264de8fdc2256547cb965e3c3ae38",
+    "en": "Watch this!",
+    "uses": [
+      {
+        "actor": 51,
+        "voice": "Kendaman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd9bc"
+      }
+    ]
+  },
+  "0x89a4bd0": {
+    "id": "T353",
+    "length": 19,
+    "sha1": "835da228479b50430ab732cf790a128b1d9a3837",
+    "en": "I'll do it!",
+    "uses": [
+      {
+        "actor": 51,
+        "voice": "Kendaman",
+        "partner": 0,
+        "condition": [
+          1200,
+          2,
+          4,
+          5
+        ],
+        "entry": "0x89cd9c8"
+      }
+    ]
+  },
+  "0x89a4be4": {
+    "id": "T354",
+    "length": 15,
+    "sha1": "cb227872e3f8c5eb93239f65968e47e3cf832e0b",
+    "en": "Leave it to me!",
+    "uses": [
+      {
+        "actor": 51,
+        "voice": "Kendaman",
+        "partner": 29,
+        "condition": [
+          1200,
+          4,
+          8,
+          6
+        ],
+        "entry": "0x89cd9d4"
+      }
+    ]
+  },
+  "0x89a4bf4": {
+    "id": "T355",
+    "length": 27,
+    "sha1": "bb8325b55f48a4193c44dada193f0596dcaa15d9",
+    "en": "Screw! Give me a turn!",
+    "uses": [
+      {
+        "actor": 51,
+        "voice": "Kendaman",
+        "partner": 50,
+        "condition": [
+          1200,
+          10,
+          6,
+          12
+        ],
+        "entry": "0x89cd9ec"
+      }
+    ]
+  }
+}
