@@ -5,7 +5,7 @@ from PIL import Image
 d=Debug()
 assert Path(psutil.Process(int(PID.read_text())).exe())==EXE
 assert d.call('game.status')['game']['id']=='ULJS00046'
-base=ROOT/'work/ui/KMG-0.1.36'/sys.argv[1]
+base=ROOT/'work/ui/KMG-0.8.0'/sys.argv[1]
 base.mkdir(exist_ok=False)
 for j in range(145):
  a=struct.unpack('<4I',d.read(0x8a57f1c,16))

@@ -4,7 +4,7 @@ import sys
 d=Debug()
 buf=d.read(0x08800000,0x1800000)
 matches=[]
-with open(ROOT/'work/output/KMG-0.1.36.iso','rb') as f:
+with open(ROOT/'work/output/KMG-0.8.0.iso','rb') as f:
  for k,a,b in pics():
   f.seek(files[k].extent_location()*2048+a)
   out=f.read(len(b))

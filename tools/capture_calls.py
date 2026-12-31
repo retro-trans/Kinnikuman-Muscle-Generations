@@ -40,7 +40,7 @@ while time.monotonic()-start<70:
   count+=1
   shot=grab(wins[0])
   shot.paste(label,pos)
-  shot.resize((480,272)).save(f'work/ui/KMG-0.1.36/Live{count:02}.png')
+  shot.resize((480,272)).save(f'work/ui/KMG-0.8.0/Live{count:02}.png')
   print(pos)
   print(count,flush=True)
  time.sleep(.05)

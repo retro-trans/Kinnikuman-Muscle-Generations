@@ -3,7 +3,7 @@ from debug import *
 from hints import load
 import socket
 def boot():
- start(ROOT/'work/output/KMG-0.1.36.iso')
+ start(ROOT/'work/output/KMG-0.8.0.iso')
  deadline=time.monotonic()+20
  while time.monotonic()<deadline:
   with socket.socket() as s:

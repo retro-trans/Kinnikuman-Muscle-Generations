@@ -22,7 +22,7 @@ Place your clean Japanese ULJS-00046 v1.02 disc in work/output as `Kinnikuman - 
 python tools/story.py
 python tools/build.py --write
 python tools/portable.py --write
-python tools/verify_patch.py work/output/KMG-0.1.36.iso --verify
+python tools/verify_patch.py work/output/KMG-0.8.0.iso --verify
 ```
 
 The build extracts disc tables locally, reinserts translated data and writes the ISO and delta. The portable tool creates work/output/PPSSPP/PSP/Cheats/ULJS00046.ini. The verifier should print True and the rebuilt image hash. The [test guide](PLAY.md) lists baseline hashes. An edited disc can have a different hash. Runtime changes may affect only the INI or launcher data.

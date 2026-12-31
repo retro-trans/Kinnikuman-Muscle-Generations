@@ -8,22 +8,22 @@ Help us check wrestling terminology, character voices and the timing of battle c
 
 ## Play it
 
-**No patch has been published yet.** The current local test build is **0.1.36**. It covers menus, profiles, move lists, Dream Tag dialogue, Kinkeshi descriptions, credits, battle graphics and opening subtitles. The original voices remain in Japanese. An optional Windows launcher displays English captions during combat.
+Download [English v0.8.0](https://github.com/retro-trans/Kinnikuman-Muscle-Generations/releases/tag/v0.8.0), the first public release. It covers menus, profiles, move lists, Dream Tag dialogue, Kinkeshi descriptions, credits, battle graphics and opening subtitles. The original voices remain in Japanese. An optional Windows launcher displays English captions during combat.
 
 ### Apply
 
-If you have a locally built test kit, start from a clean ISO of your own game.
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), refresh the catalog, choose **Automatic**, select your clean ISO and choose **Latest**. Save to a new ISO. Then install [ULJS00046.ini](https://github.com/retro-trans/Kinnikuman-Muscle-Generations/releases/download/v0.8.0/ULJS00046.ini) as described below. For live captions, use the [Windows kit](https://github.com/retro-trans/Kinnikuman-Muscle-Generations/releases/download/v0.8.0/English-PPSSPP.zip) instead. It includes the patch and accepts a clean ISO.
 
-| Source | Local patch | Required runtime text |
+| Source | Manual patch | Required runtime text |
 | --- | --- | --- |
-| Japan, ULJS-00046 v1.02, 352,321,536 bytes | `KMG-0.1.36.xdelta` | `PPSSPP/PSP/Cheats/ULJS00046.ini` or the 0.1.36 launcher |
+| Japan, ULJS-00046 v1.02, 352,321,536 bytes | `KMG-0.8.0.xdelta` | `PSP/Cheats/ULJS00046.ini` or the 0.8.0 launcher |
 
 Source SHA-1 is `94006d5bcd537d26aa0015b9e1f9041f61a92dcd`. See the [installation guide](docs/PLAY.md) for SHA-256 checksums and Windows setup. No other edition or previously patched input has been verified.
 
-From the repository root after building the patch, run the following in PowerShell if you need to recreate the English ISO.
+For manual installation, download the [delta](https://github.com/retro-trans/Kinnikuman-Muscle-Generations/releases/download/v0.8.0/KMG-0.8.0.xdelta) and run this command with xdelta3.
 
 ```powershell
-python tools/prepare.py "work/output/Kinnikuman (Japan) (v1.02).iso"
+xdelta3 -d -s "clean.iso" KMG-0.8.0.xdelta KMG-0.8.0.iso
 ```
 
 Back up existing saves and any existing file named `ULJS00046.ini`. Copy the generated INI into `PSP/Cheats` on your PPSSPP memory stick, enable cheats and cold-boot the English ISO. The disc alone leaves some menus in Japanese. Builds 0.1.33 through 0.1.36 share the same disc bytes. Update the runtime text to get the latest fixes.
@@ -43,7 +43,7 @@ python tools/restore.py --write
 python tools/story.py
 python tools/build.py --write
 python tools/portable.py --write
-python tools/verify_patch.py work/output/KMG-0.1.36.iso --verify
+python tools/verify_patch.py work/output/KMG-0.8.0.iso --verify
 ```
 
 Restore once before editing generated working files. Repeating it overwrites local drafts. The build reads the original disc tables and checks the reinserted data. The verifier independently applies the delta and compares the output.

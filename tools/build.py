@@ -133,7 +133,7 @@ def main(write):
  save('work/glossary/profiles.json',gloss)
  save('work/translation/en/profiles.en.json',en)
  save('work/source/disc.json',{p:[r.extent_location(),r.data_length] for p,r in files.items()})
- out=Path('work/output/KMG-0.1.36.iso')
+ out=Path('work/output/KMG-0.8.0.iso')
  patch=out.with_suffix('.xdelta')
  patch.write_bytes(delta(Path(iso).stat().st_size,edits))
  shutil.copyfile(iso,out)

@@ -175,3 +175,6 @@
 
 ## Repository setup for 0.1.36
 - Added the contributor guide, noncommercial licenses and local launcher template. Verified the ISO, delta and PPSSPP text against a clean checkout. No game data or release package is included.
+
+## 0.8.0 - 2026-12-31
+- First public PSP release. Includes the verified 0.1.36 translation, a full ISO delta, PPSSPP runtime text and an optional Windows caption launcher. Added Retro Trans Automatic installation instructions.

@@ -1,7 +1,7 @@
 from debug import *
 from PIL import Image
 d=Debug()
-folder=ROOT/'work/ui/KMG-0.1.36'
+folder=ROOT/'work/ui/KMG-0.8.0'
 def shot():
  d.shot('bout')
  p=max((ROOT/'work/ui').glob('*_bout.png'))

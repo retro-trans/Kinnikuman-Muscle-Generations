@@ -4,7 +4,7 @@ from patch_codec import apply
 import hashlib,tempfile,sys
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'work/output'
-BUILD='KMG-0.1.36'
+BUILD='KMG-0.8.0'
 CLEAN='b5cfc0e4458739d48f8e05b7d2cceab601e4e3dc91a822666eecfcdf6568cc15'
 PATCH='392d0264ffd6a034d70795969394ee2c799bc2172fdc6df1f94cb92e5040eb1e'
 TARGET='70a096de6602f9c7d68edc8bcaaa342f11009c47104b7575ac00c5d795e5b980'

@@ -3,7 +3,7 @@ from hud import *
 from title_screen import letters
 from collections import defaultdict
 import json
-out=Path('work/output/KMG-0.1.36.iso')
+out=Path('work/output/KMG-0.8.0.iso')
 root=Path('work/ui')/out.stem
 target={f'tt_{j:02}.gim' for j in range(1,16)}|shop_labels.names
 copies=defaultdict(list)

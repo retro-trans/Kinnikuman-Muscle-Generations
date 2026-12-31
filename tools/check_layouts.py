@@ -5,7 +5,7 @@ import numpy as np,json
 from PIL import Image
 base=ROOT/'work/ui/KMG-0.1.32'
 r=files[key]
-with (ROOT/'work/output/KMG-0.1.36.iso').open('rb') as f:
+with (ROOT/'work/output/KMG-0.8.0.iso').open('rb') as f:
  f.seek(r.extent_location()*2048)
  groups=parse(f.read(r.data_length))
 rows=[]

@@ -1,7 +1,7 @@
 from pmf_info import *
 from pathlib import Path
 from hashlib import sha256
-f=Path('work/output/KMG-0.1.36.iso')
+f=Path('work/output/KMG-0.8.0.iso')
 with f.open('rb') as stream:
  stream.seek(files['/PSP_GAME/USRDIR/assets/niku_op.pmf'].extent_location()*2048)
  patched=stream.read(len(b))

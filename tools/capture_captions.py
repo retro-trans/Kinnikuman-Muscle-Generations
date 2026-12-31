@@ -32,7 +32,7 @@ while time.monotonic()-start<45:
   pos=win32gui.ScreenToClient(wins[0],win32gui.ClientToScreen(a,(0,0)))
   shot=grab(wins[0])
   shot.paste(grab(a),pos)
-  shot.resize((480,272)).save('work/ui/KMG-0.1.36/CaptionWindows.png')
+  shot.resize((480,272)).save('work/ui/KMG-0.8.0/CaptionWindows.png')
   print(pos)
   break
  time.sleep(.05)

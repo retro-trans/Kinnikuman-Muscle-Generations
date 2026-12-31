@@ -4,7 +4,7 @@ from prepare import apply,ROOT,OUT,sha,TARGET
 from effect_labels import arrows,labels
 from hashlib import sha256
 import sys
-new=OUT/'KMG-0.1.36.iso'
+new=OUT/'KMG-0.8.0.iso'
 assert sha(new)==TARGET
 old=bytearray(apply(open(iso,'rb').read(),(OUT/'KMG-0.1.32.xdelta').read_bytes()))
 assert sha256(old).hexdigest()=='410425e3e31b830fd8d65f61e83bff4c1ae7568c21e6088bc26322e4aa6f80b0'
@@ -47,6 +47,6 @@ for n,entries in labels.items():
    if at>=0:found.append((j,hex(0x08800000+at)))
  if '--ram' in sys.argv:print(n,found)
 assert count==22 and old==buf
-atlas.save(ROOT/'work/ui/KMG-0.1.36/effect-proof.png')
+atlas.save(ROOT/'work/ui/KMG-0.8.0/effect-proof.png')
 print(count,'frames. All other bytes identical.')
 
